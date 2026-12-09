@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:48:34.912Z",
+  "generatedAt": "2026-12-09T05:33:23.115Z",
   "sources": [
     {
       "id": "boulevard",
@@ -51,8 +51,493 @@
       "feedUrl": "https://www.segabg.com/rss/hot-news"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "sourceId": "bta",
+      "message": "Fetch failed: 403 Forbidden; curl fallback failed: Command failed: curl -fsSL -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36 -H Accept: application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8 -H Accept-Language: bg,en;q=0.9 https://www.bta.bg/bg/rss/free\ncurl: (22) The requested URL returned error: 403\n"
+    }
+  ],
   "items": [
+    {
+      "id": "https://bntnews.bg/news/melaniya-tramp-poseti-nacionalnata-detska-bolnica-vav-vashington-1426571news.html",
+      "title": "Мелания Тръмп посети Националната детска болница във Вашингтон",
+      "summary": "Мелания Тръмп посети Националната детска болница във Вашингтон. Така тя спази традицията да сподели коледното настроение с малките пациенти и техните семейства. Първата дама на Съединените щати...",
+      "link": "https://bntnews.bg/news/melaniya-tramp-poseti-nacionalnata-detska-bolnica-vav-vashington-1426571news.html",
+      "pubDate": "2026-12-09T05:29:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/ce3747852839698bfb1fd174dc03b6ea.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/melaniya-tramp-poseti-nacionalnata-detska-bolnica-vav-vashington-1426571news.html",
+      "importance": 37
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/09/562265/",
+      "title": "Варна е на челна позиция сред областите по заболеваемост от грип",
+      "summary": "Това показват данните на Националния център по заразни и паразитни болести",
+      "link": "https://nova.bg/news/view/2026/12/09/562265/%D0%B2%D0%B0%D1%80%D0%BD%D0%B0-%D0%B5-%D0%BD%D0%B0-%D1%87%D0%B5%D0%BB%D0%BD%D0%B0-%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F-%D1%81%D1%80%D0%B5%D0%B4-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE-%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D1%81%D1%82-%D0%BE%D1%82-%D0%B3%D1%80%D0%B8%D0%BF/",
+      "pubDate": "2026-12-09T05:27:09.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796793822.jpg",
+      "category": "science",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/09/562265/",
+      "importance": 32
+    },
+    {
+      "id": "https://bntnews.bg/news/nansi-pelosi-se-ottegli-ot-politikata-sled-40-godini-v-kongresa-1426570news.html",
+      "title": "Нанси Пелоси се оттегли от политиката след 40 години в Конгреса",
+      "summary": "Тя е първата жена - председател на Камарата на представителите",
+      "link": "https://bntnews.bg/news/nansi-pelosi-se-ottegli-ot-politikata-sled-40-godini-v-kongresa-1426570news.html",
+      "pubDate": "2026-12-09T05:15:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/36f7a781873ff5d5b500b666e86300e7.jpeg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/nansi-pelosi-se-ottegli-ot-politikata-sled-40-godini-v-kongresa-1426570news.html",
+      "importance": 36
+    },
+    {
+      "id": "https://dariknews.bg/novini/bylgariia/biudzhetyt-za-2027-g.-vliza-na-vtoro-chetene-v-parlamenta-2474163",
+      "title": "Бюджетът за 2027 г. влиза на второ четене в парламента",
+      "summary": "Второ гласуване на Законопроекта за държавния бюджет на Република България за 2027 г. е предвидено в проектопрограмата на Народното събрание за 11 декември. Законопроектът бе приет на първо четене на 25 ноември със 126 гласа „за\", 81 „против\" и без въздържали се.",
+      "link": "https://dariknews.bg/novini/bylgariia/biudzhetyt-za-2027-g.-vliza-na-vtoro-chetene-v-parlamenta-2474163",
+      "pubDate": "2026-12-09T05:12:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51413/51413508/990-552-biudzhet-2027-pari-evro.jpg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/biudzhetyt-za-2027-g.-vliza-na-vtoro-chetene-v-parlamenta-2474163",
+      "importance": 95
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/09/562262/",
+      "title": "Надзорният съвет на „Топлофикация” на изслушване в СОС",
+      "summary": "Това се случва след поредица от аварии по топлопреносната мрежа, които оставиха хиляди домакинства без отопление и топла вода",
+      "link": "https://nova.bg/news/view/2026/12/09/562262/%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80%D0%BD%D0%B8%D1%8F%D1%82-%D1%81%D1%8A%D0%B2%D0%B5%D1%82-%D0%BD%D0%B0-%D1%82%D0%BE%D0%BF%D0%BB%D0%BE%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%B8%D0%B7%D1%81%D0%BB%D1%83%D1%88%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B2-%D1%81%D0%BE%D1%81/",
+      "pubDate": "2026-12-09T05:10:08.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796793041.jpg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/sos-svikva-izvanredno-zasedanie-za-smyana-na-nadzorniya-savet-na-toplofikaciya-sofiya-1426482news.html",
+      "importance": 68
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/09/562263/",
+      "title": "Новините на NOVA (09.12.2026 - 7.00)",
+      "summary": "Гледайте цялата емисия",
+      "link": "https://nova.bg/news/view/2026/12/09/562263/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-nova-09122026-700/",
+      "pubDate": "2026-12-09T05:07:52.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796792940.jpg",
+      "category": "bulgaria",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/09/562263/",
+      "importance": 0
+    },
+    {
+      "id": "https://bntnews.bg/news/bansko-na-8-dekemvri-praznuvashti-studenti-i-zasileni-policeiski-proverki-1426569news.html",
+      "title": "Банско на 8 декември: Празнуващи студенти и засилени полицейски проверки",
+      "summary": "Почерпен младеж обърка хотела си, разби входната врата на едно от училищата в Банско и заспа",
+      "link": "https://bntnews.bg/news/bansko-na-8-dekemvri-praznuvashti-studenti-i-zasileni-policeiski-proverki-1426569news.html",
+      "pubDate": "2026-12-09T05:06:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/cc4723063df5fcb92f328ef3d5b2b9dc.jpeg",
+      "category": "incidents",
+      "storyId": "bnt:https://bntnews.bg/news/bansko-na-8-dekemvri-praznuvashti-studenti-i-zasileni-policeiski-proverki-1426569news.html",
+      "importance": 33
+    },
+    {
+      "id": "https://bntnews.bg/news/raste-broyat-na-bolnite-ot-tuberkuloza-v-ruse-1426567news.html",
+      "title": "Расте броят на болните от туберкулоза в Русе",
+      "summary": "Увеличават се случаите на болни от туберкулоза в русенско. Почти двойно са се увеличи случаите през тази година, в сравнение с предгодните. До момента заболелите са 27 души, а преди години средният им...",
+      "link": "https://bntnews.bg/news/raste-broyat-na-bolnite-ot-tuberkuloza-v-ruse-1426567news.html",
+      "pubDate": "2026-12-09T04:57:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/d8b9c812c56d9a1243f27245aabec715.jpeg",
+      "category": "science",
+      "storyId": "bnt:https://bntnews.bg/news/raste-broyat-na-bolnite-ot-tuberkuloza-v-ruse-1426567news.html",
+      "importance": 32
+    },
+    {
+      "id": "https://bntnews.bg/news/frenskoto-pravitelstvo-e-izpraveno-pred-vot-na-nedoverie-1426566news.html",
+      "title": "Френското правителство е изправено пред вот на недоверие",
+      "summary": "Френското правителство е изправено пред вот на недоверие, след като премиерът Себастиен Льокорню прокара част от бюджета без парламентарно гласуване. Вотът беше поискан от левицата и се очаква да се п...",
+      "link": "https://bntnews.bg/news/frenskoto-pravitelstvo-e-izpraveno-pred-vot-na-nedoverie-1426566news.html",
+      "pubDate": "2026-12-09T04:46:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/fcb217a76fb7ed1274ccba4b0f9cc9a5.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/frenskoto-pravitelstvo-e-izpraveno-pred-vot-na-nedoverie-1426566news.html",
+      "importance": 36
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/09/562261/",
+      "title": "Сблъсъци по време на антиправителствените протести в Албания",
+      "summary": "Демонстранти изстрелваха фойерверки срещу силите на реда, а полицията използва водни оръдия",
+      "link": "https://nova.bg/news/view/2026/12/09/562261/%D1%81%D0%B1%D0%BB%D1%8A%D1%81%D1%8A%D1%86%D0%B8-%D0%BF%D0%BE-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5-%D0%BD%D0%B0-%D0%B0%D0%BD%D1%82%D0%B8%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82%D0%B8-%D0%B2-%D0%B0%D0%BB%D0%B1%D0%B0%D0%BD%D0%B8%D1%8F/",
+      "pubDate": "2026-12-09T04:36:43.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796791066.jpg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/protestite-v-albaniya-sblasaci-mezhdu-demonstranti-i-policiya-v-tirana-1426551news.html",
+      "importance": 83
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/09/562260/",
+      "title": "Новините на NOVA (09.12.2026 - 6.00)",
+      "summary": "Гледайте цялата емисия",
+      "link": "https://nova.bg/news/view/2026/12/09/562260/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-nova-09122026-600/",
+      "pubDate": "2026-12-09T04:35:10.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796790964.jpg",
+      "category": "bulgaria",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/09/562260/",
+      "importance": 0
+    },
+    {
+      "id": "https://bntnews.bg/news/grizha-prez-zimata-srabsko-semeistvo-hrani-ptici-v-dvora-si-1426547news.html",
+      "title": "Грижа през зимата: Сръбско семейство храни птици в двора си",
+      "summary": "В мразовитите зимни дни някои хора се грижат за птиците навън. Такъв е примерът със семейство от сръбското село Жупа. Вместо да търсят храна на замръзнала земя и под снега през студените зимни дни,...",
+      "link": "https://bntnews.bg/news/grizha-prez-zimata-srabsko-semeistvo-hrani-ptici-v-dvora-si-1426547news.html",
+      "pubDate": "2026-12-09T04:35:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/6e79649d41957a9307a47d58afe74a61.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/grizha-prez-zimata-srabsko-semeistvo-hrani-ptici-v-dvora-si-1426547news.html",
+      "importance": 35
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-education/direktorut-na-fantomnoto-uchilishte-e-poluchil-bonus-za-rezultati",
+      "title": "Директорът на фантомното училище е получил бонус за резултати",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-education/direktorut-na-fantomnoto-uchilishte-e-poluchil-bonus-za-rezultati",
+      "pubDate": "2026-12-09T04:32:48.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2018/08/20180118-15-sega-18011822.jpg",
+      "category": "bulgaria",
+      "storyId": "sega:https://www.segabg.com/hot/category-education/direktorut-na-fantomnoto-uchilishte-e-poluchil-bonus-za-rezultati",
+      "importance": 34
+    },
+    {
+      "id": "https://dariknews.bg/novini/bylgariia/v-kakvi-sluchai-mogat-da-izvedat-deteto-ot-semejstvoto-i-da-ogranichat-roditelskite-prava-2474141",
+      "title": "В какви случаи могат да изведат детето от семейството и да ограничат родителските права",
+      "summary": "Случаят с 13-годишното момиче от столичния квартал „Люлин“, за което стана ясно, че е живяло близо 10 години в изолация, постави редица важни въпроси за ролята на институциите в отглеждането на деца. Сред тях е и този: при какви обстоятелства държавата може да се намеси в семейството и да отдели",
+      "link": "https://dariknews.bg/novini/bylgariia/v-kakvi-sluchai-mogat-da-izvedat-deteto-ot-semejstvoto-i-da-ogranichat-roditelskite-prava-2474141",
+      "pubDate": "2026-12-09T04:30:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51426/51426246/990-552-dete.jpg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/v-kakvi-sluchai-mogat-da-izvedat-deteto-ot-semejstvoto-i-da-ogranichat-roditelskite-prava-2474141",
+      "importance": 68
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-bulgaria/poluchavashtoto-miliardi-mvr-shte-spesti-edva-68-mln-evro",
+      "title": "Получаващото милиарди МВР ще спести едва 68 млн. евро",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-bulgaria/poluchavashtoto-miliardi-mvr-shte-spesti-edva-68-mln-evro",
+      "pubDate": "2026-12-09T04:28:14.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/08/1c8e687d-389c-4229-bb25-8b2a9244e0fa.jpeg",
+      "category": "incidents",
+      "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/poluchavashtoto-miliardi-mvr-shte-spesti-edva-68-mln-evro",
+      "importance": 31
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/09/562259/",
+      "title": "Генералният секретар на НАТО има пълно доверие в администрацията на Тръмп",
+      "summary": "Смятам, че член 5 е непоклатим, каза Марк Рюте",
+      "link": "https://nova.bg/news/view/2026/12/09/562259/%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D0%BD%D0%B8%D1%8F%D1%82-%D1%81%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%B0%D1%80-%D0%BD%D0%B0-%D0%BD%D0%B0%D1%82%D0%BE-%D0%B8%D0%BC%D0%B0-%D0%BF%D1%8A%D0%BB%D0%BD%D0%BE-%D0%B4%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D0%B5-%D0%B2-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%D1%82%D0%B0-%D0%BD%D0%B0-%D1%82%D1%80%D1%8A%D0%BC%D0%BF/",
+      "pubDate": "2026-12-09T04:28:10.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796790715.jpg",
+      "category": "world",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/09/562259/",
+      "importance": 34
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/09/562244/",
+      "title": "„Прозрачност без граници“ представя годишния си доклад за корупцията",
+      "summary": "Днес отбелязваме международния ден за борба с корупцията",
+      "link": "https://nova.bg/news/view/2026/12/09/562244/%D0%BF%D1%80%D0%BE%D0%B7%D1%80%D0%B0%D1%87%D0%BD%D0%BE%D1%81%D1%82-%D0%B1%D0%B5%D0%B7-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D1%8F-%D0%B3%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%B8%D1%8F-%D1%81%D0%B8-%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4-%D0%B7%D0%B0-%D0%BA%D0%BE%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F%D1%82%D0%B0/",
+      "pubDate": "2026-12-09T04:25:51.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1759753001.jpg",
+      "category": "bulgaria",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/09/562244/",
+      "importance": 34
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/09/562246/",
+      "title": "Министрите решават за отпускане на допълнителни пари за общини и министерства",
+      "summary": "Ще се обсъждат и промени в застраховката „Злополука“ за лицата, ползващи атракционни услуги",
+      "link": "https://nova.bg/news/view/2026/12/09/562246/%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%80%D0%B5%D1%88%D0%B0%D0%B2%D0%B0%D1%82-%D0%B7%D0%B0-%D0%BE%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BF%D1%8A%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%B8-%D0%BF%D0%B0%D1%80%D0%B8-%D0%B7%D0%B0-%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B8-%D0%B8-%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%B0/",
+      "pubDate": "2026-12-09T04:23:01.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1779262365.jpg",
+      "category": "bulgaria",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/09/562246/",
+      "importance": 34
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/09/562242/",
+      "title": "Бюджетите на ДОО и НЗОК за 2027 г. влизат на второ четене в парламента",
+      "summary": "Трите основни финансови закона предстои да бъдат приети окончателно в рамките на тази седмица",
+      "link": "https://nova.bg/news/view/2026/12/09/562242/%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BE-%D0%B8-%D0%BD%D0%B7%D0%BE%D0%BA-%D0%B7%D0%B0-2027-%D0%B3-%D0%B2%D0%BB%D0%B8%D0%B7%D0%B0%D1%82-%D0%BD%D0%B0-%D0%B2%D1%82%D0%BE%D1%80%D0%BE-%D1%87%D0%B5%D1%82%D0%B5%D0%BD%D0%B5-%D0%B2-%D0%BF%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%B0/",
+      "pubDate": "2026-12-09T04:20:57.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796751542.jpg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/biudzhetyt-za-2027-g.-vliza-na-vtoro-chetene-v-parlamenta-2474163",
+      "importance": 95
+    },
+    {
+      "id": "https://bntnews.bg/news/13-dushi-byaha-raneni-sled-udar-po-nebostargach-v-riyad-1426565news.html",
+      "title": "13 души бяха ранени след удар по небостъргач в Рияд",
+      "summary": "13 души са били ранени при удара по емблематичен небостъргач в Рияд. Нанесени са материални щети на високия 302 метра \"Кингдъм Сентър\". По-рано йеменските бунтовници хути заплашиха да нападнат сгра...",
+      "link": "https://bntnews.bg/news/13-dushi-byaha-raneni-sled-udar-po-nebostargach-v-riyad-1426565news.html",
+      "pubDate": "2026-12-09T04:19:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/269458034a516f4ff82ead2bfb6cc444.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/13-dushi-byaha-raneni-sled-udar-po-nebostargach-v-riyad-1426565news.html",
+      "importance": 35
+    },
+    {
+      "id": "https://dariknews.bg/novini/bylgariia/prouchvane-vseki-treti-rabotodatel-v-bylgariia-planira-da-namali-personala-si-do-mart-2027-g-2474142",
+      "title": "Проучване: Всеки трети работодател в България планира да намали персонала си до март 2027 г.",
+      "summary": "18% от компаниите възнамеряват да разширят екипите си",
+      "link": "https://dariknews.bg/novini/bylgariia/prouchvane-vseki-treti-rabotodatel-v-bylgariia-planira-da-namali-personala-si-do-mart-2027-g-2474142",
+      "pubDate": "2026-12-09T04:15:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/50937/50937841/990-552-ofis.jpg",
+      "category": "economy",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/prouchvane-vseki-treti-rabotodatel-v-bylgariia-planira-da-namali-personala-si-do-mart-2027-g-2474142",
+      "importance": 64
+    },
+    {
+      "id": "https://dariknews.bg/regioni/plovdiv/plovdivskiiat-maraton-se-zavryshta-2474145",
+      "title": "Пловдивският маратон се завръща",
+      "summary": "След дълга пауза Пловдивският маратон се завръща в града под Тепетата. Днес официално стартираха ранните записвания за надпреварата, която ще носи името Plovdiv Run и ще се проведе между 16 и 18 април 2027 година. Маратонът на Пловдив ще се проведе кат",
+      "link": "https://dariknews.bg/regioni/plovdiv/plovdivskiiat-maraton-se-zavryshta-2474145",
+      "pubDate": "2026-12-09T04:14:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/46721/46721951/990-552-maraton-tichane.jpg",
+      "category": "sport",
+      "storyId": "darik:https://dariknews.bg/regioni/plovdiv/plovdivskiiat-maraton-se-zavryshta-2474145",
+      "importance": 30
+    },
+    {
+      "id": "https://bntnews.bg/news/nikola-burgazliev-za-parvi-pat-s-obyasneniya-pred-sada-za-katastrofata-s-atv-v-slanchev-bryag-1426564news.html",
+      "title": "Никола Бургазлиев за първи път с обяснения пред съда за катастрофата с АТВ в Слънчев бряг",
+      "summary": "Очаква се днес за първи път Никола Бургазлиев да даде обяснения пред съда за тежкия инцидент с АТВ в Слънчев бряг. Преди началото на заседанието близките на загиналата Христина отново ще излязат на...",
+      "link": "https://bntnews.bg/news/nikola-burgazliev-za-parvi-pat-s-obyasneniya-pred-sada-za-katastrofata-s-atv-v-slanchev-bryag-1426564news.html",
+      "pubDate": "2026-12-09T04:10:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/7a911658f83636e9231dedfa855969e9.jpeg",
+      "category": "incidents",
+      "storyId": "bnt:https://bntnews.bg/news/nikola-burgazliev-za-parvi-pat-s-obyasneniya-pred-sada-za-katastrofata-s-atv-v-slanchev-bryag-1426564news.html",
+      "importance": 31
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/09/523823/",
+      "title": "100 години Route 66 - пътят, който се превърна в икона на американската поп култура (СНИМКИ)",
+      "summary": "Магистралата е обявена за национално съкровище",
+      "link": "https://nova.bg/news/view/2026/12/09/523823/100-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8-route-66-%D0%BF%D1%8A%D1%82%D1%8F%D1%82-%D0%BA%D0%BE%D0%B9%D1%82%D0%BE-%D1%81%D0%B5-%D0%BF%D1%80%D0%B5%D0%B2%D1%8A%D1%80%D0%BD%D0%B0-%D0%B2-%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%82%D0%B0-%D0%BF%D0%BE%D0%BF-%D0%BA%D1%83%D0%BB%D1%82%D1%83%D1%80%D0%B0-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%B8/",
+      "pubDate": "2026-12-09T04:05:34.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1782737505.jpg",
+      "category": "world",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/09/523823/",
+      "importance": 33
+    },
+    {
+      "id": "https://bntnews.bg/news/izslushvat-nadzora-na-toplofikaciya-v-komisiyata-po-ikonomika-kam-sos-1426563news.html",
+      "title": "Изслушват надзора на \"Топлофикация\" в Комисията по икономика към СОС",
+      "summary": "И към кризата с топлоподаването в София. Днес Надзорният съвет на столичната \"Топлофикация\" ще бъде изслушван на заседание на Комисията по икономика към Столичния общински съвет. Изслушването се пров...",
+      "link": "https://bntnews.bg/news/izslushvat-nadzora-na-toplofikaciya-v-komisiyata-po-ikonomika-kam-sos-1426563news.html",
+      "pubDate": "2026-12-09T04:01:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/c36a6b7c582e7d129f51c4b46ded6820.jpeg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/sos-svikva-izvanredno-zasedanie-za-smyana-na-nadzorniya-savet-na-toplofikaciya-sofiya-1426482news.html",
+      "importance": 68
+    },
+    {
+      "id": "https://bntnews.bg/news/deputatite-glasuvat-na-vtoro-chetene-parite-za-zdrave-i-pensii-1426562news.html",
+      "title": "Депутатите гласуват на второ четене парите за здраве и пенсии",
+      "summary": "Бюджетите на здравната каса и на общественото осигуряване влизат за окончателно гласуване в парламента. Между двете четения бяха внесени около 20 писма с предложения от различните партии. На бюджетна...",
+      "link": "https://bntnews.bg/news/deputatite-glasuvat-na-vtoro-chetene-parite-za-zdrave-i-pensii-1426562news.html",
+      "pubDate": "2026-12-09T03:57:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/4ac9e42638cb9c21fa34774689d4876e.JPG",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/biudzhetyt-za-2027-g.-vliza-na-vtoro-chetene-v-parlamenta-2474163",
+      "importance": 95
+    },
+    {
+      "id": "https://bntnews.bg/news/slanchevo-vreme-sas-sutreshni-magli-i-v-sryada-1426546news.html",
+      "title": "Слънчево време със сутрешни мъгли и в сряда",
+      "summary": "Сутринта на места, главно в котловините от Югозападна България, видимостта ще бъде намалена. Минималните температури ще са между минус 7° и минус 0°, в София – около минус 5°. През деня облачността...",
+      "link": "https://bntnews.bg/news/slanchevo-vreme-sas-sutreshni-magli-i-v-sryada-1426546news.html",
+      "pubDate": "2026-12-09T03:45:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/b7c4d8bbc42158c442c78c258e7b8915.jpeg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/slynchevi-lychi-i-shtipka-zimen-stud-mrazovita-sutrin-i-temperaturi-do-6-gradusa-v-sriada-2474144",
+      "importance": 66
+    },
+    {
+      "id": "https://dariknews.bg/novini/liubopitno/sveta-anna-zakrilnica-na-majkite-kakvo-ne-triabva-da-praviat-zhenite-na-9-dekemvri-2474157",
+      "title": "Света Анна - закрилница на майките: Какво не трябва да правят жените на 9 декември?",
+      "summary": "На 9 декември църквата почита зачатието на света Анна – майка на Богородица и баба на Иисус Христос. Света Анна се смята за покровител на брака, семейството, майчинството, закрилница на девиците, вдовиците и бременните жени. Според неканоничното еванге",
+      "link": "https://dariknews.bg/novini/liubopitno/sveta-anna-zakrilnica-na-majkite-kakvo-ne-triabva-da-praviat-zhenite-na-9-dekemvri-2474157",
+      "pubDate": "2026-12-09T03:00:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/41003/41003970/990-552-sveta-anna.jpg",
+      "category": "culture",
+      "storyId": "darik:https://dariknews.bg/novini/liubopitno/sveta-anna-zakrilnica-na-majkite-kakvo-ne-triabva-da-praviat-zhenite-na-9-dekemvri-2474157",
+      "importance": 26
+    },
+    {
+      "id": "https://dariknews.bg/regioni/veliko-tyrnovo/hiliadi-brimki-stotici-syrca-i-10-metra-dobro-veliko-tyrnovo-sbydna-unikalna-koledna-prikazka-snimkivideo-2474100",
+      "title": "Хиляди бримки, стотици сърца и 10 метра добро: Велико Търново сбъдна уникална коледна приказка (СНИМКИ/ВИДЕО)",
+      "summary": "Има коледни чудеса, които не се случват с магическа пръчка, а се създават с човешки ръце, търпение, обич и сърце. Бримка по бримка, нишка по нишка, стотици хора доказаха, че доброто няма възраст, няма граници и е още по-красиво, когато го създа",
+      "link": "https://dariknews.bg/regioni/veliko-tyrnovo/hiliadi-brimki-stotici-syrca-i-10-metra-dobro-veliko-tyrnovo-sbydna-unikalna-koledna-prikazka-snimkivideo-2474100",
+      "pubDate": "2026-12-09T03:00:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51426/51426059/990-552-elha-veliko-tyrnovo.jpg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/regioni/veliko-tyrnovo/hiliadi-brimki-stotici-syrca-i-10-metra-dobro-veliko-tyrnovo-sbydna-unikalna-koledna-prikazka-snimkivideo-2474100",
+      "importance": 32
+    },
+    {
+      "id": "https://dariknews.bg/novini/bylgariia/slynchevi-lychi-i-shtipka-zimen-stud-mrazovita-sutrin-i-temperaturi-do-6-gradusa-v-sriada-2474144",
+      "title": "Слънчеви лъчи и щипка зимен студ: Мразовита сутрин и температури до 6 градуса в сряда",
+      "summary": "В сряда (9 декември) облачността ще се разкъса и ще намалее до предимно слънчево време, съобщиха от Националния институт по метеорология и хидрология (НИМХ). Ще духа умерен до силен вятър от запад-северозапад. Максималните температури",
+      "link": "https://dariknews.bg/novini/bylgariia/slynchevi-lychi-i-shtipka-zimen-stud-mrazovita-sutrin-i-temperaturi-do-6-gradusa-v-sriada-2474144",
+      "pubDate": "2026-12-09T02:32:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51036/51036487/990-552-stud-sniag-vremeto-zima-kuche.jpg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/slynchevi-lychi-i-shtipka-zimen-stud-mrazovita-sutrin-i-temperaturi-do-6-gradusa-v-sriada-2474144",
+      "importance": 66
+    },
+    {
+      "id": "https://bntnews.bg/news/ekstremnoto-vreme-e-struvalo-na-evropa-112-mlrd-evro-prez-lyatoto-zagubite-mozhe-da-narasnat-do-304-mlrd-do-2030-g-1426445news.html",
+      "title": "Екстремното време е струвало на Европа 112 млрд. евро през лятото, загубите може да нараснат до 304 млрд. до 2030 г.",
+      "summary": "Рекордните горещини през изминалото лято не само отнеха живота на хиляди хора. Според ново проучване жегите, сушите и наводненията са нанесли и огромни щети на икономиките в Европа. В Германия особено силно засегната е Бавария",
+      "link": "https://bntnews.bg/news/ekstremnoto-vreme-e-struvalo-na-evropa-112-mlrd-evro-prez-lyatoto-zagubite-mozhe-da-narasnat-do-304-mlrd-do-2030-g-1426445news.html",
+      "pubDate": "2026-12-08T23:16:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/4bc6ec0011e282c7842daf6fc12db8db.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/ekstremnoto-vreme-e-struvalo-na-evropa-112-mlrd-evro-prez-lyatoto-zagubite-mozhe-da-narasnat-do-304-mlrd-do-2030-g-1426445news.html",
+      "importance": 26
+    },
+    {
+      "id": "https://bntnews.bg/news/makron-planira-oshte-osem-yadreni-reaktora-no-proektat-za-shestte-chaka-odobrenie-ot-bryuksel-1426480news.html",
+      "title": "Макрон планира още осем ядрени реактора, но проектът за шестте чака одобрение от Брюксел",
+      "summary": "Франция подготвя разширяване на ядрената си програма, но Европейската комисия все още проверява схемата за държавно финансиране на проекта",
+      "link": "https://bntnews.bg/news/makron-planira-oshte-osem-yadreni-reaktora-no-proektat-za-shestte-chaka-odobrenie-ot-bryuksel-1426480news.html",
+      "pubDate": "2026-12-08T22:24:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/7fab29b036b96da4da242ba071573297.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/makron-planira-oshte-osem-yadreni-reaktora-no-proektat-za-shestte-chaka-odobrenie-ot-bryuksel-1426480news.html",
+      "importance": 25
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-sport/bayern-se-srina-shampionskata-liga",
+      "title": "\"Байерн\" се срина в Шампионската лига",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-sport/bayern-se-srina-shampionskata-liga",
+      "pubDate": "2026-12-08T22:21:36.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/olise.jpeg",
+      "category": "sport",
+      "storyId": "sega:https://www.segabg.com/hot/category-sport/bayern-se-srina-shampionskata-liga",
+      "importance": 19
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-economy/rekorden-broy-platformi-po-sveta-sondirat-za-neft-i-gaz",
+      "title": "Рекорден брой платформи по света сондират за нефт и газ",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-economy/rekorden-broy-platformi-po-sveta-sondirat-za-neft-i-gaz",
+      "pubDate": "2026-12-08T21:35:06.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/sondazhna_platforma_2_2.jpg",
+      "category": "economy",
+      "storyId": "sega:https://www.segabg.com/hot/category-economy/rekorden-broy-platformi-po-sveta-sondirat-za-neft-i-gaz",
+      "importance": 22
+    },
+    {
+      "id": "https://bntnews.bg/news/zimna-feeriya-v-tokio-1426548news.html",
+      "title": "Зимна феерия в Токио",
+      "summary": "На истинска зимна феерия могат да се наслаждават жителите и гостите на Токио дни преди настъпването на Новата година. От тази седмица различни части в и около японската столица започнаха да се освет...",
+      "link": "https://bntnews.bg/news/zimna-feeriya-v-tokio-1426548news.html",
+      "pubDate": "2026-12-08T21:29:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/16170ac64611c7e41eebfdb2ec113412.jpeg",
+      "category": "culture",
+      "storyId": "bnt:https://bntnews.bg/news/zimna-feeriya-v-tokio-1426548news.html",
+      "importance": 18
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-bulgaria/gdbop-atakuva-lyulin-mnogo-aresti-zaradi-narkomrezha-za-uchenici",
+      "title": "ГДБОП атакува \"Люлин\" с много арести заради наркомрежа за ученици",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-bulgaria/gdbop-atakuva-lyulin-mnogo-aresti-zaradi-narkomrezha-za-uchenici",
+      "pubDate": "2026-12-08T21:23:27.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/viber_image_2026-12-08_23-15-41-836_0.jpg",
+      "category": "science",
+      "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/gdbop-atakuva-lyulin-mnogo-aresti-zaradi-narkomrezha-za-uchenici",
+      "importance": 19
+    },
+    {
+      "id": "https://bntnews.bg/news/obhodnite-patishta-pomagat-na-gruziya-da-namali-zamarsyavaneto-na-vazduha-1426457news.html",
+      "title": "Обходните пътища помагат на Грузия да намали замърсяването на въздуха",
+      "summary": "Броят на градовете с превишени норми за замърсяване е намалял от десет на седем през 2025 г.",
+      "link": "https://bntnews.bg/news/obhodnite-patishta-pomagat-na-gruziya-da-namali-zamarsyavaneto-na-vazduha-1426457news.html",
+      "pubDate": "2026-12-08T21:13:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/248d73589e741162aa89c5ca20bc51cf.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/obhodnite-patishta-pomagat-na-gruziya-da-namali-zamarsyavaneto-na-vazduha-1426457news.html",
+      "importance": 23
+    },
+    {
+      "id": "https://dariknews.bg/regioni/sofiia/mashtabna-akciia-na-gdbop-v-liulin-zadyrzhaha-21-dushi-i-razbiha-narkodepo-2474161",
+      "title": "Мащабна акция на ГДБОП в Люлин: Задържаха 21 души и разбиха наркодепо",
+      "summary": "При мащабна акция тази вечер ГДБОП разби мрежа за наркоразпространение - предимно сред подрастващите, в софийския квартал \"Люлин\". \"Разбито е едно депо, в което са били подготвяни наркотични вещества от така наречените едри дилъри, които впоследствие ги продават на уличните разпростран",
+      "link": "https://dariknews.bg/regioni/sofiia/mashtabna-akciia-na-gdbop-v-liulin-zadyrzhaha-21-dushi-i-razbiha-narkodepo-2474161",
+      "pubDate": "2026-12-08T21:13:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51273/51273573/990-552-gdbop.jpg",
+      "category": "incidents",
+      "storyId": "darik:https://dariknews.bg/regioni/sofiia/mashtabna-akciia-na-gdbop-v-liulin-zadyrzhaha-21-dushi-i-razbiha-narkodepo-2474161",
+      "importance": 53
+    },
+    {
+      "id": "https://bntnews.bg/news/akciya-na-gdbop-sreshtu-narkorazprostranenieto-v-stolichniya-raion-lyulin-snimki-1426555news.html",
+      "title": "Акция на ГДБОП срещу наркоразпространението в столичния район \"Люлин\" (СНИМКИ)",
+      "summary": "Акция на ГДБОП срещу наркоразпространението се провежда в столичния район \"Люлин\". 17 души са задържани. Сред тях има и трима непълнолетни на 17 години. Полицията в София разби цяла мрежа за разпрос...",
+      "link": "https://bntnews.bg/news/akciya-na-gdbop-sreshtu-narkorazprostranenieto-v-stolichniya-raion-lyulin-snimki-1426555news.html",
+      "pubDate": "2026-12-08T21:00:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/3661b0fc29514643b5a21ee8dc2480a2.jpeg",
+      "category": "incidents",
+      "storyId": "darik:https://dariknews.bg/regioni/sofiia/mashtabna-akciia-na-gdbop-v-liulin-zadyrzhaha-21-dushi-i-razbiha-narkodepo-2474161",
+      "importance": 53
+    },
+    {
+      "id": "https://bntnews.bg/news/policeiski-proverki-v-bansko-navrah-studentskiya-praznik-1426556news.html",
+      "title": "Полицейски проверки в Банско навръх студентския празник",
+      "summary": "Навръх студентския празник – проверки на полицията в София и в Банско. Банско е пълно с празнуващи студенти, но има и полицаи и жандармеристи, които следят за безпроблемното протичане на празника. В...",
+      "link": "https://bntnews.bg/news/policeiski-proverki-v-bansko-navrah-studentskiya-praznik-1426556news.html",
+      "pubDate": "2026-12-08T20:46:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/e04c6f6d1ffc5ac1d83a686ccb2e1121.jpeg",
+      "category": "incidents",
+      "storyId": "bnt:https://bntnews.bg/news/policeiski-proverki-v-bansko-navrah-studentskiya-praznik-1426556news.html",
+      "importance": 20
+    },
     {
       "id": "https://bntnews.bg/news/protesti-v-germaniya-sreshtu-izbiraneto-na-krainodesen-za-regionalen-premier-na-provinciya-saksoniya-anhalt-1426552news.html",
       "title": "Протести в Германия срещу избирането на крайнодесен за регионален премиер на провинция Саксония-Анхалт",
@@ -60,34 +545,10 @@
       "link": "https://bntnews.bg/news/protesti-v-germaniya-sreshtu-izbiraneto-na-krainodesen-za-regionalen-premier-na-provinciya-saksoniya-anhalt-1426552news.html",
       "pubDate": "2026-12-08T20:37:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/71b0ce2af238a420b989039b291a904b.jpg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/71b0ce2af238a420b989039b291a904b.jpg",
       "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/protesti-v-germaniya-sreshtu-izbiraneto-na-krainodesen-za-regionalen-premier-na-provinciya-saksoniya-anhalt-1426552news.html",
-      "importance": 95
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562253/",
-      "title": "Стотици протестираха в Берлин след избирането на премиер от „Алтернатива за Германия“ в провинция Саксония-Анхалт",
-      "summary": "Протести имаше и в други германски градове",
-      "link": "https://nova.bg/news/view/2026/12/08/562253/%D1%81%D1%82%D0%BE%D1%82%D0%B8%D1%86%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%B0%D1%85%D0%B0-%D0%B2-%D0%B1%D0%B5%D1%80%D0%BB%D0%B8%D0%BD-%D1%81%D0%BB%D0%B5%D0%B4-%D0%B8%D0%B7%D0%B1%D0%B8%D1%80%D0%B0%D0%BD%D0%B5%D1%82%D0%BE-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D0%BC%D0%B8%D0%B5%D1%80-%D0%BE%D1%82-%D0%B0%D0%BB%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%B0-%D0%B7%D0%B0-%D0%B3%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B2-%D0%BF%D1%80%D0%BE%D0%B2%D0%B8%D0%BD%D1%86%D0%B8%D1%8F-%D1%81%D0%B0%D0%BA%D1%81%D0%BE%D0%BD%D0%B8%D1%8F-%D0%B0%D0%BD%D1%85%D0%B0%D0%BB%D1%82/",
-      "pubDate": "2026-12-08T20:26:21.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796759018.jpg",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/protesti-v-germaniya-sreshtu-izbiraneto-na-krainodesen-za-regionalen-premier-na-provinciya-saksoniya-anhalt-1426552news.html",
-      "importance": 95
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562257/",
-      "title": "Директорът по комуникациите на Белия дом обяви, че напуска",
-      "summary": "Стивън Чунг напуска поста си в началото на 2027 г.",
-      "link": "https://nova.bg/news/view/2026/12/08/562257/%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D1%8A%D1%82-%D0%BF%D0%BE-%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%B1%D0%B5%D0%BB%D0%B8%D1%8F-%D0%B4%D0%BE%D0%BC-%D0%BE%D0%B1%D1%8F%D0%B2%D0%B8-%D1%87%D0%B5-%D0%BD%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0/",
-      "pubDate": "2026-12-08T20:26:11.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796761509.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562257/",
-      "importance": 35
+      "storyId": "bnt:https://bntnews.bg/news/probiv-v-saksoniya-anhalt-germanskata-provinciya-ima-krainodesen-premier-1426466news.html",
+      "importance": 71
     },
     {
       "id": "https://bntnews.bg/news/parlamentat-okonchatelno-prie-na-vtoro-chetene-promenite-v-zakona-za-hazarta-1426532news.html",
@@ -96,22 +557,10 @@
       "link": "https://bntnews.bg/news/parlamentat-okonchatelno-prie-na-vtoro-chetene-promenite-v-zakona-za-hazarta-1426532news.html",
       "pubDate": "2026-12-08T20:20:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/27f5be8a8b2f148836923777e87bfe1a.jpeg",
-      "category": "economy",
-      "storyId": "bnt:https://bntnews.bg/news/parlamentat-okonchatelno-prie-na-vtoro-chetene-promenite-v-zakona-za-hazarta-1426532news.html",
-      "importance": 66
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562248/",
-      "title": "Онлайн галерия представя картини на британския крал Чарлз III",
-      "summary": "Творбите носят подписа на 78-годишния британски монарх и се предлагат със сертификат за автентичност",
-      "link": "https://nova.bg/news/view/2026/12/08/562248/%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%B3%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D1%8F-%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B8-%D0%BD%D0%B0-%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D1%8F-%D0%BA%D1%80%D0%B0%D0%BB-%D1%87%D0%B0%D1%80%D0%BB%D0%B7-iii/",
-      "pubDate": "2026-12-08T20:16:59.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1765554997.jpg",
-      "category": "world",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562248/",
-      "importance": 35
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/27f5be8a8b2f148836923777e87bfe1a.jpeg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/biudzhetyt-za-2027-g.-vliza-na-vtoro-chetene-v-parlamenta-2474163",
+      "importance": 95
     },
     {
       "id": "https://bntnews.bg/news/parite-za-vtora-pensiya-–-kak-se-nasledyava-natrupanata-suma-1426554news.html",
@@ -120,22 +569,10 @@
       "link": "https://bntnews.bg/news/parite-za-vtora-pensiya-–-kak-se-nasledyava-natrupanata-suma-1426554news.html",
       "pubDate": "2026-12-08T20:11:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/771365212a09268e4a9ccf9d35b13eb7.jpeg",
-      "category": "economy",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/771365212a09268e4a9ccf9d35b13eb7.jpeg",
+      "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/parite-za-vtora-pensiya-–-kak-se-nasledyava-natrupanata-suma-1426554news.html",
-      "importance": 67
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562256/",
-      "title": "Протестиращи и полиция в сблъсък по време на протести в Тирана",
-      "summary": "Демонстранти хвърляха камъни и коктейли „Молотов“, а полицията отговори с водни оръдия и сълзотворен газ",
-      "link": "https://nova.bg/news/view/2026/12/08/562256/%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%B0%D1%89%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B8%D1%8F-%D0%B2-%D1%81%D0%B1%D0%BB%D1%8A%D1%81%D1%8A%D0%BA-%D0%BF%D0%BE-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5-%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82%D0%B8-%D0%B2-%D1%82%D0%B8%D1%80%D0%B0%D0%BD%D0%B0/",
-      "pubDate": "2026-12-08T20:09:51.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796760452.jpg",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/protestite-v-albaniya-sblasaci-mezhdu-demonstranti-i-policiya-v-tirana-1426551news.html",
-      "importance": 84
+      "importance": 23
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/novi-pravila-za-zhilishtnite-krediti-bnb-sviva-maksimalnoto-bankovo-finansirane-2474159",
@@ -147,7 +584,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51149/51149107/990-552-zhilishten-kredit.jpg",
       "category": "economy",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/novi-pravila-za-zhilishtnite-krediti-bnb-sviva-maksimalnoto-bankovo-finansirane-2474159",
-      "importance": 67
+      "importance": 22
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/protestite-albaniya-ryazko-eskaliraha",
@@ -159,7 +596,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/whatsapp-image-2026-12-08-at-15.05.12-1-1068x712-1.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/protestite-v-albaniya-sblasaci-mezhdu-demonstranti-i-policiya-v-tirana-1426551news.html",
-      "importance": 84
+      "importance": 83
     },
     {
       "id": "https://bntnews.bg/news/protestite-v-albaniya-sblasaci-mezhdu-demonstranti-i-policiya-v-tirana-1426551news.html",
@@ -168,22 +605,22 @@
       "link": "https://bntnews.bg/news/protestite-v-albaniya-sblasaci-mezhdu-demonstranti-i-policiya-v-tirana-1426551news.html",
       "pubDate": "2026-12-08T19:56:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/729a37ed69e7b9d13d84dc0a97658fce.jpg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/729a37ed69e7b9d13d84dc0a97658fce.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/protestite-v-albaniya-sblasaci-mezhdu-demonstranti-i-policiya-v-tirana-1426551news.html",
-      "importance": 84
+      "importance": 83
     },
     {
-      "id": "http://nova.bg/news/view/2026/12/08/562252/",
-      "title": "Френското правителство е изправено пред вот на недоверие заради бюджета",
-      "summary": "Премиерът Льокорню прокара през парламента раздела за социалните помощи без гласуване",
-      "link": "https://nova.bg/news/view/2026/12/08/562252/%D1%84%D1%80%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D1%82%D0%BE-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%BE-%D0%B5-%D0%B8%D0%B7%D0%BF%D1%80%D0%B0%D0%B2%D0%B5%D0%BD%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4-%D0%B2%D0%BE%D1%82-%D0%BD%D0%B0-%D0%BD%D0%B5%D0%B4%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D0%B5-%D0%B7%D0%B0%D1%80%D0%B0%D0%B4%D0%B8-%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82%D0%B0/",
-      "pubDate": "2026-12-08T19:55:19.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796758922.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562252/",
-      "importance": 35
+      "id": "https://bntnews.bg/news/zatvornici-v-estoniya-shte-prodavat-izdeliyata-si-chrez-onlain-magazin-1426488news.html",
+      "title": "Затворници в Естония ще продават изделията си чрез онлайн магазин",
+      "summary": "Новата платформа предлага продукти, изработени в затворите, и създава допълнителни възможности за трудова заетост и придобиване на професионални умения",
+      "link": "https://bntnews.bg/news/zatvornici-v-estoniya-shte-prodavat-izdeliyata-si-chrez-onlain-magazin-1426488news.html",
+      "pubDate": "2026-12-08T19:54:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/8f2fba016e5c006f279eb64faf8e1c68.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/zatvornici-v-estoniya-shte-prodavat-izdeliyata-si-chrez-onlain-magazin-1426488news.html",
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/prokuraturata-predlaga-po-strogi-nakazaniya-za-proizvodstvoto-i-onlain-prodazhbata-na-falshivi-lekarstva-i-dobavki-1426549news.html",
@@ -192,46 +629,10 @@
       "link": "https://bntnews.bg/news/prokuraturata-predlaga-po-strogi-nakazaniya-za-proizvodstvoto-i-onlain-prodazhbata-na-falshivi-lekarstva-i-dobavki-1426549news.html",
       "pubDate": "2026-12-08T19:42:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/76e53c47fe9c1189cc2acb9a091a2393.JPG",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/76e53c47fe9c1189cc2acb9a091a2393.JPG",
       "category": "science",
       "storyId": "bnt:https://bntnews.bg/news/prokuraturata-predlaga-po-strogi-nakazaniya-za-proizvodstvoto-i-onlain-prodazhbata-na-falshivi-lekarstva-i-dobavki-1426549news.html",
-      "importance": 31
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562251/",
-      "title": "Повдигнаха обвинения на българин в САЩ за опит за убийството на майка му",
-      "summary": "Сънародникът ни остава в ареста до следващото съдебно заседание по делото",
-      "link": "https://nova.bg/news/view/2026/12/08/562251/%D0%BF%D0%BE%D0%B2%D0%B4%D0%B8%D0%B3%D0%BD%D0%B0%D1%85%D0%B0-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D0%BD-%D0%B2-%D1%81%D0%B0%D1%89-%D0%B7%D0%B0-%D0%BE%D0%BF%D0%B8%D1%82-%D0%B7%D0%B0-%D1%83%D0%B1%D0%B8%D0%B9%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B9%D0%BA%D0%B0-%D0%BC%D1%83/",
-      "pubDate": "2026-12-08T19:41:07.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796758678.jpg",
-      "category": "incidents",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562251/",
-      "importance": 31
-    },
-    {
-      "id": "https://dariknews.bg/novini/sviat/netaniahu-svikva-protest-sreshtu-novoto-pravitelstvo-na-izrael-2474156",
-      "title": "Нетаняху свиква протест срещу новото правителство на Израел",
-      "summary": "Изпълняващият длъжността премиер на Израел Бенямин Нетаняху призова привържениците си да се включат в протест пред Кнесета на 9 декември срещу съставянето на правителство, оглавявано от Гади Айзенкот. Нетаняху заяви, че лично ще",
-      "link": "https://dariknews.bg/novini/sviat/netaniahu-svikva-protest-sreshtu-novoto-pravitelstvo-na-izrael-2474156",
-      "pubDate": "2026-12-08T19:32:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51350/51350748/990-552-beniamin-netaniahu.jpg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/netaniahu-svikva-protest-sreshtu-novoto-pravitelstvo-na-izrael-2474156",
-      "importance": 67
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562172/",
-      "title": "Какво представлява Коледната звезда, която вече грее на небесния хоризонт",
-      "summary": "Как учените обясняват появата ѝ",
-      "link": "https://nova.bg/news/view/2026/12/08/562172/%D0%BA%D0%B0%D0%BA%D0%B2%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D1%8F%D0%B2%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%BD%D0%B0%D1%82%D0%B0-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0-%D0%BA%D0%BE%D1%8F%D1%82%D0%BE-%D0%B2%D0%B5%D1%87%D0%B5-%D0%B3%D1%80%D0%B5%D0%B5-%D0%BD%D0%B0-%D0%BD%D0%B5%D0%B1%D0%B5%D1%81%D0%BD%D0%B8%D1%8F-%D1%85%D0%BE%D1%80%D0%B8%D0%B7%D0%BE%D0%BD%D1%82/",
-      "pubDate": "2026-12-08T19:31:05.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796730987.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562172/",
-      "importance": 33
+      "importance": 18
     },
     {
       "id": "https://bntnews.bg/news/v-referendum-bez-parno-v-ledenite-dni-i-rekordno-potreblenie-na-tok-–-kakvi-sa-resheniyata-1426500news.html",
@@ -240,22 +641,10 @@
       "link": "https://bntnews.bg/news/v-referendum-bez-parno-v-ledenite-dni-i-rekordno-potreblenie-na-tok-–-kakvi-sa-resheniyata-1426500news.html",
       "pubDate": "2026-12-08T19:27:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/e114428a3f6cbd56149ddc7d341ab85d.png",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/e114428a3f6cbd56149ddc7d341ab85d.png",
       "category": "economy",
       "storyId": "bnt:https://bntnews.bg/news/v-referendum-bez-parno-v-ledenite-dni-i-rekordno-potreblenie-na-tok-–-kakvi-sa-resheniyata-1426500news.html",
-      "importance": 33
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562250/",
-      "title": "Нетаняху призова за протест срещу Айзенкот в сряда вечерта пред парламента",
-      "summary": "Премиерът обеща лично да се включи в демонстрацията",
-      "link": "https://nova.bg/news/view/2026/12/08/562250/%D0%BD%D0%B5%D1%82%D0%B0%D0%BD%D1%8F%D1%85%D1%83-%D0%BF%D1%80%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82-%D1%81%D1%80%D0%B5%D1%89%D1%83-%D0%B0%D0%B9%D0%B7%D0%B5%D0%BD%D0%BA%D0%BE%D1%82-%D0%B2-%D1%81%D1%80%D1%8F%D0%B4%D0%B0-%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D1%82%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4-%D0%BF%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%B0/",
-      "pubDate": "2026-12-08T19:22:51.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796757395.jpg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/netaniahu-svikva-protest-sreshtu-novoto-pravitelstvo-na-izrael-2474156",
-      "importance": 67
+      "importance": 21
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/britanci-stroyat-bunkeri-na-granicata-mezhdu-estoniya-i-rusiya",
@@ -267,7 +656,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2024/10/2024-10-09_15.41.01.jpg",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/britanci-stroyat-bunkeri-na-granicata-mezhdu-estoniya-i-rusiya",
-      "importance": 33
+      "importance": 21
     },
     {
       "id": "https://bntnews.bg/news/povishenie-temperaturite-v-blizkite-dni-novo-zastudyavane-prez-uikenda-1426543news.html",
@@ -276,22 +665,10 @@
       "link": "https://bntnews.bg/news/povishenie-temperaturite-v-blizkite-dni-novo-zastudyavane-prez-uikenda-1426543news.html",
       "pubDate": "2026-12-08T19:15:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/7438518602e51f31a040bad3b1554a82.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/7438518602e51f31a040bad3b1554a82.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/povishenie-temperaturite-v-blizkite-dni-novo-zastudyavane-prez-uikenda-1426543news.html",
-      "importance": 34
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562129/",
-      "title": "Вселената в невиждани досега детайли – първите снимки от телескопа „Нанси Грейс Роман“ (ВИДЕО+СНИМКИ)",
-      "summary": "300 милиона звезди в един кадър в сърцето на Млечния път, разкрива \"Роман\"",
-      "link": "https://nova.bg/news/view/2026/12/08/562129/%D0%B2%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0%D1%82%D0%B0-%D0%B2-%D0%BD%D0%B5%D0%B2%D0%B8%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8-%D0%B4%D0%BE%D1%81%D0%B5%D0%B3%D0%B0-%D0%B4%D0%B5%D1%82%D0%B0%D0%B9%D0%BB%D0%B8-%D0%BF%D1%8A%D1%80%D0%B2%D0%B8%D1%82%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%B8-%D0%BE%D1%82-%D1%82%D0%B5%D0%BB%D0%B5%D1%81%D0%BA%D0%BE%D0%BF%D0%B0-%D0%BD%D0%B0%D0%BD%D1%81%D0%B8-%D0%B3%D1%80%D0%B5%D0%B9%D1%81-%D1%80%D0%BE%D0%BC%D0%B0%D0%BD-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%B8/",
-      "pubDate": "2026-12-08T19:12:06.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796711357.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562129/",
-      "importance": 33
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/koledno-nastroenie-vav-vidin-1426542news.html",
@@ -300,34 +677,22 @@
       "link": "https://bntnews.bg/news/koledno-nastroenie-vav-vidin-1426542news.html",
       "pubDate": "2026-12-08T19:06:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/debe37af5884c384f84ad472a7676671.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/debe37af5884c384f84ad472a7676671.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/koledno-nastroenie-vav-vidin-1426542news.html",
-      "importance": 34
+      "importance": 22
     },
     {
-      "id": "https://dariknews.bg/novini/sviat/dzhared-kyshnyr-predstoiat-kliuchovi-razgovori-v-briuksel-za-sigurnostta-na-ukrajna-2474155",
-      "title": "Джаред Къшнър: Предстоят ключови разговори в Брюксел за сигурността на Украйна",
-      "summary": "Специални представители на САЩ, Украйна, водещи европейски държави и НАТО ще се срещнат в Брюксел „през следващите дни“ за разговори относно войната в Украйна. Това заяви специалният пратеник на САЩ Джаред Къшнър. Целт",
-      "link": "https://dariknews.bg/novini/sviat/dzhared-kyshnyr-predstoiat-kliuchovi-razgovori-v-briuksel-za-sigurnostta-na-ukrajna-2474155",
-      "pubDate": "2026-12-08T19:00:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/32709/32709493/990-552-dzhared-kyshnyr.jpg",
+      "id": "https://bntnews.bg/news/estoniya-deportira-parviya-ruski-grazhdanin-sled-zatvaryaneto-na-granicata-1426443news.html",
+      "title": "Естония депортира първия руски гражданин след затварянето на границата",
+      "summary": "Естонският Департамент на полицията и граничната охрана (PPA) е депортирал руски гражданин в Русия миналия петък, след като той е изтърпял присъда в Естония. „На 4 декември руски гражданин беше екс...",
+      "link": "https://bntnews.bg/news/estoniya-deportira-parviya-ruski-grazhdanin-sled-zatvaryaneto-na-granicata-1426443news.html",
+      "pubDate": "2026-12-08T19:03:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/2f2a2b58ba8ceecdddb94d37fe1e9b15.png",
       "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/dzhared-kyshnyr-predstoiat-kliuchovi-razgovori-v-briuksel-za-sigurnostta-na-ukrajna-2474155",
-      "importance": 33
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562249/",
-      "title": "Къшнър и Уиткоф обсъдиха със съветник на Кремъл нова размяна на военнопленници между Москва и Киев",
-      "summary": "Това обяви зетят на Тръмп в социалната мрежа X",
-      "link": "https://nova.bg/news/view/2026/12/08/562249/%D0%BA%D1%8A%D1%88%D0%BD%D1%8A%D1%80-%D0%B8-%D1%83%D0%B8%D1%82%D0%BA%D0%BE%D1%84-%D0%BE%D0%B1%D1%81%D1%8A%D0%B4%D0%B8%D1%85%D0%B0-%D1%81%D1%8A%D1%81-%D1%81%D1%8A%D0%B2%D0%B5%D1%82%D0%BD%D0%B8%D0%BA-%D0%BD%D0%B0-%D0%BA%D1%80%D0%B5%D0%BC%D1%8A%D0%BB-%D0%BD%D0%BE%D0%B2%D0%B0-%D1%80%D0%B0%D0%B7%D0%BC%D1%8F%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D0%B8%D1%86%D0%B8-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83-%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0-%D0%B8-%D0%BA%D0%B8%D0%B5%D0%B2/",
-      "pubDate": "2026-12-08T18:58:47.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796756235.jpg",
-      "category": "world",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562249/",
-      "importance": 32
+      "storyId": "bnt:https://bntnews.bg/news/estoniya-deportira-parviya-ruski-grazhdanin-sled-zatvaryaneto-na-granicata-1426443news.html",
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/balgarki-v-chikago-sabraha-7000-dolara-za-hora-v-neravnostoino-polzhenie-1426515news.html",
@@ -336,22 +701,10 @@
       "link": "https://bntnews.bg/news/balgarki-v-chikago-sabraha-7000-dolara-za-hora-v-neravnostoino-polzhenie-1426515news.html",
       "pubDate": "2026-12-08T18:55:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/bd26d6b2c14d9d2fef0f9cbee76ee1bd.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/bd26d6b2c14d9d2fef0f9cbee76ee1bd.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/balgarki-v-chikago-sabraha-7000-dolara-za-hora-v-neravnostoino-polzhenie-1426515news.html",
-      "importance": 33
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562195/",
-      "title": "Как се подготвят добрите учители за предизвикателствата в класната стая",
-      "summary": "„Нов път в преподаването“ отваря кандидатстването за безплатна програма за бъдещи учители",
-      "link": "https://nova.bg/news/view/2026/12/08/562195/%D0%BA%D0%B0%D0%BA-%D1%81%D0%B5-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%B2%D1%8F%D1%82-%D0%B4%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B5-%D1%83%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D0%B8-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D0%B8%D0%B7%D0%B2%D0%B8%D0%BA%D0%B0%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%B0%D1%82%D0%B0-%D0%B2-%D0%BA%D0%BB%D0%B0%D1%81%D0%BD%D0%B0%D1%82%D0%B0-%D1%81%D1%82%D0%B0%D1%8F/",
-      "pubDate": "2026-12-08T18:52:07.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796737613.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562195/",
-      "importance": 32
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/stanislava-ot-petrich-e-edno-ot-decata-na-balgarskata-koleda-1426537news.html",
@@ -360,10 +713,10 @@
       "link": "https://bntnews.bg/news/stanislava-ot-petrich-e-edno-ot-decata-na-balgarskata-koleda-1426537news.html",
       "pubDate": "2026-12-08T18:47:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/701a55ebfb838f055092c0f434ab8fc4.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/701a55ebfb838f055092c0f434ab8fc4.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/stanislava-ot-petrich-e-edno-ot-decata-na-balgarskata-koleda-1426537news.html",
-      "importance": 33
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/kashta-gorya-blizo-do-centralnata-gara-v-ruse-snimki-1426540news.html",
@@ -372,10 +725,10 @@
       "link": "https://bntnews.bg/news/kashta-gorya-blizo-do-centralnata-gara-v-ruse-snimki-1426540news.html",
       "pubDate": "2026-12-08T18:42:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/985ce8345e71cc395d0469d148083403.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/985ce8345e71cc395d0469d148083403.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/kashta-gorya-blizo-do-centralnata-gara-v-ruse-snimki-1426540news.html",
-      "importance": 33
+      "importance": 21
     },
     {
       "id": "https://bntnews.bg/news/novi-prognozi-za-frenski-prezident-david-lisnar-s-shansove-da-pobedi-marin-lyo-pen-1426522news.html",
@@ -384,22 +737,10 @@
       "link": "https://bntnews.bg/news/novi-prognozi-za-frenski-prezident-david-lisnar-s-shansove-da-pobedi-marin-lyo-pen-1426522news.html",
       "pubDate": "2026-12-08T18:39:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/08bf7c9b1f23c9b8049f85a7ceb8bc2a.jpg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/08bf7c9b1f23c9b8049f85a7ceb8bc2a.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/novi-prognozi-za-frenski-prezident-david-lisnar-s-shansove-da-pobedi-marin-lyo-pen-1426522news.html",
-      "importance": 33
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562210/",
-      "title": "\"Отвъд стените\": Писатели влизат в затворите за литературни четения с лишените от свобода",
-      "summary": "Инциатива на \"Глобални библиотеки-България\" превръща литературата в пространство за размисъл, знание и ново начало",
-      "link": "https://nova.bg/news/view/2026/12/08/562210/%D0%BE%D1%82%D0%B2%D1%8A%D0%B4-%D1%81%D1%82%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B5%D0%BB%D0%B8-%D0%B2%D0%BB%D0%B8%D0%B7%D0%B0%D1%82-%D0%B2-%D0%B7%D0%B0%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5-%D0%B7%D0%B0-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D0%B8-%D1%87%D0%B5%D1%82%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81-%D0%BB%D0%B8%D1%88%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D0%BE%D1%82-%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0/",
-      "pubDate": "2026-12-08T18:33:51.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796739185.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562210/",
-      "importance": 32
+      "importance": 53
     },
     {
       "id": "https://dariknews.bg/novini/sviat/otide-si-frank-milyr-geniiat-kojto-promeni-istoriiata-na-batman-2474154",
@@ -411,7 +752,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51426/51426296/990-552-frank-milyr.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/otide-si-frank-milyr-geniiat-kojto-promeni-istoriiata-na-batman-2474154",
-      "importance": 65
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/dans-ne-e-ustanovila-kitaiski-kompanii-da-sa-poluchavali-dostap-do-amerikanski-tehnologii-izpolzvani-ot-insait-1426536news.html",
@@ -420,10 +761,10 @@
       "link": "https://bntnews.bg/news/dans-ne-e-ustanovila-kitaiski-kompanii-da-sa-poluchavali-dostap-do-amerikanski-tehnologii-izpolzvani-ot-insait-1426536news.html",
       "pubDate": "2026-12-08T18:31:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/8770d44ab03915154c7591663c2f1807.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/8770d44ab03915154c7591663c2f1807.jpeg",
       "category": "economy",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/dans-ne-e-ustanoven-dostyp-na-kitajski-kompanii-do-tehnologiite-na-insait-2474134",
-      "importance": 80
+      "storyId": "bnt:https://bntnews.bg/news/dans-ne-e-ustanovila-kitaiski-kompanii-da-sa-poluchavali-dostap-do-amerikanski-tehnologii-izpolzvani-ot-insait-1426536news.html",
+      "importance": 20
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/sudut-otmeni-prekratyavaneto-na-mandata-na-blagomir-kocev",
@@ -435,7 +776,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/10/4bb59508-11fe-40c3-8f44-54c14086e62b.jpeg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/varna/kmetyt-na-varna-blagomir-kocev-ostava-na-posta-si-2474140",
-      "importance": 97
+      "importance": 80
     },
     {
       "id": "https://bntnews.bg/news/chetiri-uchilishta-v-sofiya-bez-parno-deca-uchat-onlain-ili-v-malki-stai-s-klimatici-1426512news.html",
@@ -444,34 +785,10 @@
       "link": "https://bntnews.bg/news/chetiri-uchilishta-v-sofiya-bez-parno-deca-uchat-onlain-ili-v-malki-stai-s-klimatici-1426512news.html",
       "pubDate": "2026-12-08T18:24:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/5a84b33d30c32f729ff91af040fa3f26.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/5a84b33d30c32f729ff91af040fa3f26.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/chetiri-uchilishta-v-sofiya-bez-parno-deca-uchat-onlain-ili-v-malki-stai-s-klimatici-1426512news.html",
-      "importance": 32
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562243/",
-      "title": "Ипотечният кредит не трябва да бъде самоцел, а е важно да се избере правилният имот, съветва кредитен консултант",
-      "summary": "Ако договорът бъде подписан до края на януари, ще важат сегашните условия, подчерта Петър Илиев",
-      "link": "https://nova.bg/news/view/2026/12/08/562243/%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D1%87%D0%BD%D0%B8%D1%8F%D1%82-%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82-%D0%BD%D0%B5-%D1%82%D1%80%D1%8F%D0%B1%D0%B2%D0%B0-%D0%B4%D0%B0-%D0%B1%D1%8A%D0%B4%D0%B5-%D1%81%D0%B0%D0%BC%D0%BE%D1%86%D0%B5%D0%BB-%D0%B0-%D0%B5-%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-%D0%B4%D0%B0-%D1%81%D0%B5-%D0%B8%D0%B7%D0%B1%D0%B5%D1%80%D0%B5-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D1%8F%D1%82-%D0%B8%D0%BC%D0%BE%D1%82-%D1%81%D1%8A%D0%B2%D0%B5%D1%82%D0%B2%D0%B0-%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%B5%D0%BD-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D1%82/",
-      "pubDate": "2026-12-08T18:20:25.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796753162.jpg",
-      "category": "economy",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562243/",
-      "importance": 30
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562234/",
-      "title": "Новините на NOVA (08.12.2026 - централна)",
-      "summary": "Гледайте цялата емисия",
-      "link": "https://nova.bg/news/view/2026/12/08/562234/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-nova-08122026-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D0%BD%D0%B0/",
-      "pubDate": "2026-12-08T18:12:04.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796751573.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562234/",
-      "importance": 0
+      "importance": 21
     },
     {
       "id": "https://dariknews.bg/regioni/vidin/mnozhestvo-avtomobili-na-edno-ime-glavniiat-prokuror-razporedi-reviziia-vyv-vidin-2474152",
@@ -483,19 +800,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51398/51398833/990-552-kola.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/vidin/mnozhestvo-avtomobili-na-edno-ime-glavniiat-prokuror-razporedi-reviziia-vyv-vidin-2474152",
-      "importance": 32
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562247/",
-      "title": "Над сто училища в Гърция са без отопление",
-      "summary": "В края на седмицата в страната отново се очаква влошаване на метеорологичната обстановка",
-      "link": "https://nova.bg/news/view/2026/12/08/562247/%D0%BD%D0%B0%D0%B4-%D1%81%D1%82%D0%BE-%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B0-%D0%B2-%D0%B3%D1%8A%D1%80%D1%86%D0%B8%D1%8F-%D1%81%D0%B0-%D0%B1%D0%B5%D0%B7-%D0%BE%D1%82%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5/",
-      "pubDate": "2026-12-08T18:11:50.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796624866.jpg",
-      "category": "world",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562247/",
-      "importance": 31
+      "importance": 21
     },
     {
       "id": "https://bntnews.bg/news/armiyata-pomaga-na-toplofikaciya-sofiya-avariite-v-stolicata-prodalzhavat-1426521news.html",
@@ -504,10 +809,10 @@
       "link": "https://bntnews.bg/news/armiyata-pomaga-na-toplofikaciya-sofiya-avariite-v-stolicata-prodalzhavat-1426521news.html",
       "pubDate": "2026-12-08T18:00:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/6a05775a6363b0ab3e057bc0ba653735.png",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/6a05775a6363b0ab3e057bc0ba653735.png",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/armiyata-pomaga-na-toplofikaciya-sofiya-avariite-v-stolicata-prodalzhavat-1426521news.html",
-      "importance": 31
+      "importance": 20
     },
     {
       "id": "https://www.segabg.com/hot/category-sport/sindarov-unishtozhi-shampiona-za-33-hoda-i-dokosva-svetovnata-titla",
@@ -519,7 +824,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/c965fa67-a13a-40e1-adf8-5bb2923655e2.jpeg",
       "category": "sport",
       "storyId": "sega:https://www.segabg.com/hot/category-sport/sindarov-unishtozhi-shampiona-za-33-hoda-i-dokosva-svetovnata-titla",
-      "importance": 25
+      "importance": 15
     },
     {
       "id": "https://bntnews.bg/news/otnovo-visoko-potreblenie-na-tok-v-stranata-za-poslednite-24-chasa-1426534news.html",
@@ -528,10 +833,10 @@
       "link": "https://bntnews.bg/news/otnovo-visoko-potreblenie-na-tok-v-stranata-za-poslednite-24-chasa-1426534news.html",
       "pubDate": "2026-12-08T17:52:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/5af7d32ccb584c348a588e02e2dd46d4.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/5af7d32ccb584c348a588e02e2dd46d4.jpeg",
       "category": "economy",
       "storyId": "bnt:https://bntnews.bg/news/otnovo-visoko-potreblenie-na-tok-v-stranata-za-poslednite-24-chasa-1426534news.html",
-      "importance": 30
+      "importance": 20
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/pravosudniyat-ministur-e-gotov-da-nominira-glaven-prokuror-no-nyama-kogo",
@@ -543,19 +848,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/1493a27f-2d63-45f8-a0b1-66e04d4a9000.jpeg",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/pravosudniyat-ministur-e-gotov-da-nominira-glaven-prokuror-no-nyama-kogo",
-      "importance": 30
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562235/",
-      "title": "„Челюсти“: Защо спада рейтингът на правителството",
-      "summary": "Обуславя ли политическата ситуация в България понижаването на доверието у хората",
-      "link": "https://nova.bg/news/view/2026/12/08/562235/%D1%87%D0%B5%D0%BB%D1%8E%D1%81%D1%82%D0%B8-%D0%B7%D0%B0%D1%89%D0%BE-%D1%81%D0%BF%D0%B0%D0%B4%D0%B0-%D1%80%D0%B5%D0%B9%D1%82%D0%B8%D0%BD%D0%B3%D1%8A%D1%82-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE/",
-      "pubDate": "2026-12-08T17:44:31.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796752954.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562235/",
-      "importance": 30
+      "importance": 19
     },
     {
       "id": "https://bntnews.bg/news/sled-signal-prokuraturata-se-sezira-za-nelegalen-dom-v-gorublyane-1426533news.html",
@@ -564,10 +857,10 @@
       "link": "https://bntnews.bg/news/sled-signal-prokuraturata-se-sezira-za-nelegalen-dom-v-gorublyane-1426533news.html",
       "pubDate": "2026-12-08T17:44:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/f39f5b7b210662eee82d59cca5d23154.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/f39f5b7b210662eee82d59cca5d23154.jpeg",
       "category": "incidents",
       "storyId": "bnt:https://bntnews.bg/news/sled-signal-prokuraturata-se-sezira-za-nelegalen-dom-v-gorublyane-1426533news.html",
-      "importance": 60
+      "importance": 18
     },
     {
       "id": "https://bntnews.bg/news/bls-predlaga-obshtestvenite-porachki-za-onkolekarstva-v-bolnicite-da-se-organizirat-ot-nzok-1426519news.html",
@@ -576,34 +869,10 @@
       "link": "https://bntnews.bg/news/bls-predlaga-obshtestvenite-porachki-za-onkolekarstva-v-bolnicite-da-se-organizirat-ot-nzok-1426519news.html",
       "pubDate": "2026-12-08T17:37:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/1ac62e48bda5e827951577a740eff11e.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/1ac62e48bda5e827951577a740eff11e.jpeg",
       "category": "science",
       "storyId": "bnt:https://bntnews.bg/news/bls-predlaga-obshtestvenite-porachki-za-onkolekarstva-v-bolnicite-da-se-organizirat-ot-nzok-1426519news.html",
-      "importance": 59
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562241/",
-      "title": "Почина Франк Милър – легендата на комиксите, която промени образа на Батман",
-      "summary": "Американският художник и сценарист стои зад емблематични произведения като „Град на греха“, „300“ и „Батман: Завръщането на Черния рицар“",
-      "link": "https://nova.bg/news/view/2026/12/08/562241/%D0%BF%D0%BE%D1%87%D0%B8%D0%BD%D0%B0-%D1%84%D1%80%D0%B0%D0%BD%D0%BA-%D0%BC%D0%B8%D0%BB%D1%8A%D1%80-%D0%BB%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BC%D0%B8%D0%BA%D1%81%D0%B8%D1%82%D0%B5-%D0%BA%D0%BE%D1%8F%D1%82%D0%BE-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B0-%D0%BD%D0%B0-%D0%B1%D0%B0%D1%82%D0%BC%D0%B0%D0%BD/",
-      "pubDate": "2026-12-08T17:30:36.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796751250.jpg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/otide-si-frank-milyr-geniiat-kojto-promeni-istoriiata-na-batman-2474154",
-      "importance": 65
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562240/",
-      "title": "Пентагонът подготвя спиране на помощта за Украйна и изтегляне на войски от Европа при бюджетна блокада",
-      "summary": "Крайният срок за постигане на споразумение за финансирането на американската администрация изтича на 11 декември",
-      "link": "https://nova.bg/news/view/2026/12/08/562240/%D0%BF%D0%B5%D0%BD%D1%82%D0%B0%D0%B3%D0%BE%D0%BD%D1%8A%D1%82-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%B2%D1%8F-%D1%81%D0%BF%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%82%D0%B0-%D0%B7%D0%B0-%D1%83%D0%BA%D1%80%D0%B0%D0%B9%D0%BD%D0%B0-%D0%B8-%D0%B8%D0%B7%D1%82%D0%B5%D0%B3%D0%BB%D1%8F%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B9%D1%81%D0%BA%D0%B8-%D0%BE%D1%82-%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B0-%D0%BF%D1%80%D0%B8-%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82%D0%BD%D0%B0-%D0%B1%D0%BB%D0%BE%D0%BA%D0%B0%D0%B4%D0%B0/",
-      "pubDate": "2026-12-08T17:28:43.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1793175151.jpg",
-      "category": "world",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562240/",
-      "importance": 30
+      "importance": 17
     },
     {
       "id": "https://bntnews.bg/news/misteriya-s-poleti-amerikanski-samolet-kaca-dva-pati-v-moskva-za-tri-dni-1426529news.html",
@@ -612,22 +881,10 @@
       "link": "https://bntnews.bg/news/misteriya-s-poleti-amerikanski-samolet-kaca-dva-pati-v-moskva-za-tri-dni-1426529news.html",
       "pubDate": "2026-12-08T17:26:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/a71b4043423458d3d86685e1fb6708af.jpg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/a71b4043423458d3d86685e1fb6708af.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/misteriya-s-poleti-amerikanski-samolet-kaca-dva-pati-v-moskva-za-tri-dni-1426529news.html",
-      "importance": 30
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562233/",
-      "title": "По-голямо самоучастие и по-ниски месечни вноски – как новите мерки на БНБ ще се отразят на купувачите на жилища",
-      "summary": "По-строгите условия за ипотечно кредитиране ще засегнат най-вече младите семейства и хората с ограничени спестявания",
-      "link": "https://nova.bg/news/view/2026/12/08/562233/%D0%BF%D0%BE-%D0%B3%D0%BE%D0%BB%D1%8F%D0%BC%D0%BE-%D1%81%D0%B0%D0%BC%D0%BE%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%B5-%D0%B8-%D0%BF%D0%BE-%D0%BD%D0%B8%D1%81%D0%BA%D0%B8-%D0%BC%D0%B5%D1%81%D0%B5%D1%87%D0%BD%D0%B8-%D0%B2%D0%BD%D0%BE%D1%81%D0%BA%D0%B8-%D0%BA%D0%B0%D0%BA-%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D0%BC%D0%B5%D1%80%D0%BA%D0%B8-%D0%BD%D0%B0-%D0%B1%D0%BD%D0%B1-%D1%89%D0%B5-%D1%81%D0%B5-%D0%BE%D1%82%D1%80%D0%B0%D0%B7%D1%8F%D1%82-%D0%BD%D0%B0-%D0%BA%D1%83%D0%BF%D1%83%D0%B2%D0%B0%D1%87%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%B6%D0%B8%D0%BB%D0%B8%D1%89%D0%B0/",
-      "pubDate": "2026-12-08T17:16:55.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796748112.jpg",
-      "category": "economy",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/novi-pravila-za-zhilishtnite-krediti-bnb-sviva-maksimalnoto-bankovo-finansirane-2474159",
-      "importance": 67
+      "importance": 52
     },
     {
       "id": "https://bntnews.bg/news/darzhavata-osiguryava-bezplatni-insulinovi-sistemi-za-339-deca-s-diabet-1426524news.html",
@@ -636,22 +893,10 @@
       "link": "https://bntnews.bg/news/darzhavata-osiguryava-bezplatni-insulinovi-sistemi-za-339-deca-s-diabet-1426524news.html",
       "pubDate": "2026-12-08T17:16:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/acc9b79526cc721ef629d8683e5e1529.jpeg",
-      "category": "bulgaria",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/acc9b79526cc721ef629d8683e5e1529.jpeg",
+      "category": "science",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/bez-doplashtane-ot-roditelite-radev-obiavi-4-godishna-programa-za-deca-s-diabet-2474130",
-      "importance": 78
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562237/",
-      "title": "Депутатите приеха на второ четене промените в Закона за хазарта",
-      "summary": "България въвежда едни от най-строгите ограничения на рекламата на хазарт в ЕС",
-      "link": "https://nova.bg/news/view/2026/12/08/562237/%D0%B4%D0%B5%D0%BF%D1%83%D1%82%D0%B0%D1%82%D0%B8%D1%82%D0%B5-%D0%BF%D1%80%D0%B8%D0%B5%D1%85%D0%B0-%D0%BD%D0%B0-%D0%B2%D1%82%D0%BE%D1%80%D0%BE-%D1%87%D0%B5%D1%82%D0%B5%D0%BD%D0%B5-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D0%B2-%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0-%D0%B7%D0%B0-%D1%85%D0%B0%D0%B7%D0%B0%D1%80%D1%82%D0%B0/",
-      "pubDate": "2026-12-08T17:14:08.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796748968.jpg",
-      "category": "economy",
-      "storyId": "bnt:https://bntnews.bg/news/parlamentat-okonchatelno-prie-na-vtoro-chetene-promenite-v-zakona-za-hazarta-1426532news.html",
-      "importance": 66
+      "importance": 48
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50229",
@@ -663,7 +908,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg2NjAxLCJwdXIiOiJibG9iX2lkIn19--60bcf9e143b2a491044a37244e2a1c8e55d8c32a/Screenshot-2026-12-08-190627.jpg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/maya-manolova-zhalbi-do-toplofikaciya-v-45-dneven-srok-pri-greshni-smetki-abonatite-imat-pravo-na-neustoiki-1426525news.html",
-      "importance": 62
+      "importance": 52
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/dans-proveri-insait-i-ne-otkri-problemi",
@@ -675,31 +920,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2023/12/insait.jpg",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/dans-proveri-insait-i-ne-otkri-problemi",
-      "importance": 29
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562239/",
-      "title": "Европейски неонацистки лидер със забрана да влиза в България е участвал в ММА турнир в Нидерландия",
-      "summary": "Ограниченията са свързани с дейността му като организатор на турнири, привличащи крайнодесни екстремисти",
-      "link": "https://nova.bg/news/view/2026/12/08/562239/%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%B8-%D0%BD%D0%B5%D0%BE%D0%BD%D0%B0%D1%86%D0%B8%D1%81%D1%82%D0%BA%D0%B8-%D0%BB%D0%B8%D0%B4%D0%B5%D1%80-%D1%81%D1%8A%D1%81-%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D0%BD%D0%B0-%D0%B4%D0%B0-%D0%B2%D0%BB%D0%B8%D0%B7%D0%B0-%D0%B2-%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F-%D0%B5-%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B2%D0%B0%D0%BB-%D0%B2-%D0%BC%D0%BC%D0%B0-%D1%82%D1%83%D1%80%D0%BD%D0%B8%D1%80-%D0%B2-%D0%BD%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F/",
-      "pubDate": "2026-12-08T17:02:47.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796749672.jpg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/neonacistki-lider-sys-zabrana-da-vliza-v-bylgariia-rykovodil-mma-boeve-v-niderlandiia-2474150",
-      "importance": 62
-    },
-    {
-      "id": "https://dariknews.bg/novini/sviat/neonacistki-lider-sys-zabrana-da-vliza-v-bylgariia-rykovodil-mma-boeve-v-niderlandiia-2474150",
-      "title": "Неонацистки лидер със забрана да влиза в България ръководил ММА боеве в Нидерландия",
-      "summary": "Един от най-важните европейски неонацистки лидери е бил съдия на крайнодесни боеве в клетка (ММА) в Нидерландия миналото лято. Според експерт това доказва, че нидерландски боен клуб заема централно място в международната неонацистка сцена, пише",
-      "link": "https://dariknews.bg/novini/sviat/neonacistki-lider-sys-zabrana-da-vliza-v-bylgariia-rykovodil-mma-boeve-v-niderlandiia-2474150",
-      "pubDate": "2026-12-08T17:00:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51210/51210301/990-552-mma.jpg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/neonacistki-lider-sys-zabrana-da-vliza-v-bylgariia-rykovodil-mma-boeve-v-niderlandiia-2474150",
-      "importance": 62
+      "importance": 19
     },
     {
       "id": "https://bntnews.bg/news/valentin-nikolov-problemat-s-toplofikaciya-ne-mozhe-da-se-reshi-bez-darzhavata-1426526news.html",
@@ -708,22 +929,10 @@
       "link": "https://bntnews.bg/news/valentin-nikolov-problemat-s-toplofikaciya-ne-mozhe-da-se-reshi-bez-darzhavata-1426526news.html",
       "pubDate": "2026-12-08T16:57:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/e21325309e65fae7d6a63aeb9c27fa67.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/e21325309e65fae7d6a63aeb9c27fa67.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/valentin-nikolov-problemat-s-toplofikaciya-ne-mozhe-da-se-reshi-bez-darzhavata-1426526news.html",
-      "importance": 30
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562238/",
-      "title": "Засилване на прагматизма в двустранното сътрудничество обсъдиха Румен Радев и външният министър на Мароко",
-      "summary": "Насер Бурита отправи покана от името на крал Мохамед VI към премиера да посети Кралство Марко",
-      "link": "https://nova.bg/news/view/2026/12/08/562238/%D0%B7%D0%B0%D1%81%D0%B8%D0%BB%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B0%D0%B3%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%BC%D0%B0-%D0%B2-%D0%B4%D0%B2%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D1%82%D0%BE-%D1%81%D1%8A%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE-%D0%BE%D0%B1%D1%81%D1%8A%D0%B4%D0%B8%D1%85%D0%B0-%D1%80%D1%83%D0%BC%D0%B5%D0%BD-%D1%80%D0%B0%D0%B4%D0%B5%D0%B2-%D0%B8-%D0%B2%D1%8A%D0%BD%D1%88%D0%BD%D0%B8%D1%8F%D1%82-%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%8A%D1%80-%D0%BD%D0%B0-%D0%BC%D0%B0%D1%80%D0%BE%D0%BA%D0%BE/",
-      "pubDate": "2026-12-08T16:51:01.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796748706.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562238/",
-      "importance": 29
+      "importance": 20
     },
     {
       "id": "https://www.economic.bg/bg/a/view/vecherni-novini-tunelyt-pod-shipka-se-preproektira-kolko-raboteshti-napraviha-izbor-za-vtorata-si-pensija",
@@ -735,7 +944,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157250/narrow_image/highway-road-tunnel-cars-move-depositphotos-280568320-l.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/vecherni-novini-tunelyt-pod-shipka-se-preproektira-kolko-raboteshti-napraviha-izbor-za-vtorata-si-pensija",
-      "importance": 31
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/maya-manolova-zhalbi-do-toplofikaciya-v-45-dneven-srok-pri-greshni-smetki-abonatite-imat-pravo-na-neustoiki-1426525news.html",
@@ -744,34 +953,10 @@
       "link": "https://bntnews.bg/news/maya-manolova-zhalbi-do-toplofikaciya-v-45-dneven-srok-pri-greshni-smetki-abonatite-imat-pravo-na-neustoiki-1426525news.html",
       "pubDate": "2026-12-08T16:47:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/c37f6ea74c15c5c1c31e96d0a81912a1.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/c37f6ea74c15c5c1c31e96d0a81912a1.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/maya-manolova-zhalbi-do-toplofikaciya-v-45-dneven-srok-pri-greshni-smetki-abonatite-imat-pravo-na-neustoiki-1426525news.html",
-      "importance": 62
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562236/",
-      "title": "ЕС отпуска още 37 млн. евро за защита на украинците и справяне със зимните условия",
-      "summary": "Средствата ще бъдат използвани за изграждане на убежища, осигуряване на храна и възстановяване на жизненоважна инфраструктура",
-      "link": "https://nova.bg/news/view/2026/12/08/562236/%D0%B5%D1%81-%D0%BE%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0-%D0%BE%D1%89%D0%B5-37-%D0%BC%D0%BB%D0%BD-%D0%B5%D0%B2%D1%80%D0%BE-%D0%B7%D0%B0-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%BD%D0%B0-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%86%D0%B8%D1%82%D0%B5-%D0%B8-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D1%8F%D0%BD%D0%B5-%D1%81%D1%8A%D1%81-%D0%B7%D0%B8%D0%BC%D0%BD%D0%B8%D1%82%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F/",
-      "pubDate": "2026-12-08T16:44:28.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1795611370.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562236/",
-      "importance": 29
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562232/",
-      "title": "Димитър Биков става директор \"Авиационна дейност\" на летището в София",
-      "summary": "Това съобщиха от летището на страницата си в социалната мрежа LinkedIn",
-      "link": "https://nova.bg/news/view/2026/12/08/562232/%D0%B4%D0%B8%D0%BC%D0%B8%D1%82%D1%8A%D1%80-%D0%B1%D0%B8%D0%BA%D0%BE%D0%B2-%D1%81%D1%82%D0%B0%D0%B2%D0%B0-%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80-%D0%B0%D0%B2%D0%B8%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0-%D0%B4%D0%B5%D0%B9%D0%BD%D0%BE%D1%81%D1%82-%D0%BD%D0%B0-%D0%BB%D0%B5%D1%82%D0%B8%D1%89%D0%B5%D1%82%D0%BE-%D0%B2-%D1%81%D0%BE%D1%84%D0%B8%D1%8F/",
-      "pubDate": "2026-12-08T16:37:16.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796747863.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562232/",
-      "importance": 28
+      "importance": 52
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50227",
@@ -782,8 +967,8 @@
       "sourceId": "boulevard",
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzE5MDAsInB1ciI6ImJsb2JfaWQifX0=--ec56342639f7596b40eaffd268f5f8cc21bb8e9f/%D0%92%D0%B0%D1%81%D0%B8%D0%BB_%D0%A2%D0%B5%D1%80%D0%B7%D0%B8%D0%B5%D0%B2_%D0%A1%D0%BE%D1%84%D0%B8%D1%8F.jpeg",
       "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/regioni/sofiia/terziev-rabotim-za-cialostna-karta-na-sofiia-s-otgovornostite-vseki-ot-nas-da-znae-koj-ne-si-e-svyrshil-rabotata-2474135",
-      "importance": 94
+      "storyId": "bnt:https://bntnews.bg/news/vasil-terziev-do-dva-meseca-sofiya-shte-ima-karta-s-yasno-razpredeleni-otgovornosti-za-zimnoto-pochistvane-1426465news.html",
+      "importance": 68
     },
     {
       "id": "https://bntnews.bg/news/ks-obyavi-za-protivokonstitucionno-prerazglezhdaneto-na-telk-pri-razsledvane-1426523news.html",
@@ -792,22 +977,10 @@
       "link": "https://bntnews.bg/news/ks-obyavi-za-protivokonstitucionno-prerazglezhdaneto-na-telk-pri-razsledvane-1426523news.html",
       "pubDate": "2026-12-08T16:32:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/a08bd3e058eec4dee68d840913c2dd30.jpg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/a08bd3e058eec4dee68d840913c2dd30.jpg",
       "category": "science",
       "storyId": "bnt:https://bntnews.bg/news/ks-obyavi-za-protivokonstitucionno-prerazglezhdaneto-na-telk-pri-razsledvane-1426523news.html",
-      "importance": 57
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562231/",
-      "title": "Институциите обсъждат промени за по-бързо изготвяне на съдебните експертизи при недостиг на вещи лица",
-      "summary": "Прокуратурата, МВР, Министерството на правосъдието и НСлС обсъдиха мерки за по-бързото приключване на разследванията",
-      "link": "https://nova.bg/news/view/2026/12/08/562231/%D0%B8%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8%D1%82%D0%B5-%D0%BE%D0%B1%D1%81%D1%8A%D0%B6%D0%B4%D0%B0%D1%82-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B7%D0%B0-%D0%BF%D0%BE-%D0%B1%D1%8A%D1%80%D0%B7%D0%BE-%D0%B8%D0%B7%D0%B3%D0%BE%D1%82%D0%B2%D1%8F%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%81%D1%8A%D0%B4%D0%B5%D0%B1%D0%BD%D0%B8%D1%82%D0%B5-%D0%B5%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D0%B8-%D0%BF%D1%80%D0%B8-%D0%BD%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B3-%D0%BD%D0%B0-%D0%B2%D0%B5%D1%89%D0%B8-%D0%BB%D0%B8%D1%86%D0%B0/",
-      "pubDate": "2026-12-08T16:26:25.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x188_1631172435.jpg",
-      "category": "incidents",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562231/",
-      "importance": 25
+      "importance": 16
     },
     {
       "id": "https://www.economic.bg/bg/a/view/rjazko-poskypvane-mogat-li-centralnite-banki-da-ovladejat-inflacijata",
@@ -819,19 +992,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157251/narrow_image/closeup-money-financial-background-depositphotos-332738550-xl.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/rjazko-poskypvane-mogat-li-centralnite-banki-da-ovladejat-inflacijata",
-      "importance": 30
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562230/",
-      "title": "Проф. Георги Попов: Разпространението на COVID-19 и на грип нараства едновременно",
-      "summary": "Тазгодишният COVID протича леко, но последствията са същите като при предишното му разпространение, предупреди той",
-      "link": "https://nova.bg/news/view/2026/12/08/562230/%D0%BF%D1%80%D0%BE%D1%84-%D0%B3%D0%B5%D0%BE%D1%80%D0%B3%D0%B8-%D0%BF%D0%BE%D0%BF%D0%BE%D0%B2-%D1%80%D0%B0%D0%B7%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%D1%82%D0%BE-%D0%BD%D0%B0-covid-19-%D0%B8-%D0%BD%D0%B0-%D0%B3%D1%80%D0%B8%D0%BF-%D0%BD%D0%B0%D1%80%D0%B0%D1%81%D1%82%D0%B2%D0%B0-%D0%B5%D0%B4%D0%BD%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE/",
-      "pubDate": "2026-12-08T16:24:52.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796747688.jpg",
-      "category": "science",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562230/",
-      "importance": 24
+      "importance": 21
     },
     {
       "id": "https://bntnews.bg/news/socialniyat-ministar-razporedi-tri-proverki-sled-sluchaya-s-momicheto-v-izolaciya-1426518news.html",
@@ -840,34 +1001,10 @@
       "link": "https://bntnews.bg/news/socialniyat-ministar-razporedi-tri-proverki-sled-sluchaya-s-momicheto-v-izolaciya-1426518news.html",
       "pubDate": "2026-12-08T16:22:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/d2334714a606fd521c8e07f0e5ee2cbb.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/d2334714a606fd521c8e07f0e5ee2cbb.jpeg",
       "category": "bulgaria",
-      "storyId": "bnt:https://bntnews.bg/news/socialniyat-ministar-razporedi-tri-proverki-sled-sluchaya-s-momicheto-v-izolaciya-1426518news.html",
-      "importance": 29
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562229/",
-      "title": "Евакуираха външното министерство на Бразилия заради заплаха от взрив",
-      "summary": "Мъж паркира кола пред ведомството и заплаши да я запали",
-      "link": "https://nova.bg/news/view/2026/12/08/562229/%D0%B5%D0%B2%D0%B0%D0%BA%D1%83%D0%B8%D1%80%D0%B0%D1%85%D0%B0-%D0%B2%D1%8A%D0%BD%D1%88%D0%BD%D0%BE%D1%82%D0%BE-%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%B0-%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%BB%D0%B8%D1%8F-%D0%B7%D0%B0%D1%80%D0%B0%D0%B4%D0%B8-%D0%B7%D0%B0%D0%BF%D0%BB%D0%B0%D1%85%D0%B0-%D0%BE%D1%82-%D0%B2%D0%B7%D1%80%D0%B8%D0%B2/",
-      "pubDate": "2026-12-08T16:14:17.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796746563.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562229/",
-      "importance": 28
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562228/",
-      "title": "Икономиката на Иран ще се срине с 25%, предвиждат прогнозите на САЩ",
-      "summary": "Според американския финансов министър Техеран е загубил контрол върху държавните си финанси, а приходите на режима са се сринали",
-      "link": "https://nova.bg/news/view/2026/12/08/562228/%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%B8%D1%80%D0%B0%D0%BD-%D1%89%D0%B5-%D1%81%D0%B5-%D1%81%D1%80%D0%B8%D0%BD%D0%B5-%D1%81-25-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B4%D0%B0%D1%82-%D0%BF%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D1%81%D0%B0%D1%89/",
-      "pubDate": "2026-12-08T16:09:23.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796746381.jpg",
-      "category": "world",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562228/",
-      "importance": 28
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/v-kakvi-sluchai-mogat-da-izvedat-deteto-ot-semejstvoto-i-da-ogranichat-roditelskite-prava-2474141",
+      "importance": 68
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/terziev-obyavi-kolektiven-proval-zimnoto-pochistvane",
@@ -878,20 +1015,8 @@
       "sourceId": "sega",
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/34b109a8-4a96-4a42-87eb-d66f364dc99c.jpeg",
       "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/regioni/sofiia/terziev-rabotim-za-cialostna-karta-na-sofiia-s-otgovornostite-vseki-ot-nas-da-znae-koj-ne-si-e-svyrshil-rabotata-2474135",
-      "importance": 94
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562227/",
-      "title": "Разкриха стотици онлайн групи за обмен на информация за упояване и изнасилване на жени",
-      "summary": "Десетки мъже са арестувани в рамките на международно разследване, а броят на жертвите остава неизвестен",
-      "link": "https://nova.bg/news/view/2026/12/08/562227/%D1%80%D0%B0%D0%B7%D0%BA%D1%80%D0%B8%D1%85%D0%B0-%D1%81%D1%82%D0%BE%D1%82%D0%B8%D1%86%D0%B8-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%B3%D1%80%D1%83%D0%BF%D0%B8-%D0%B7%D0%B0-%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD-%D0%BD%D0%B0-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%B7%D0%B0-%D1%83%D0%BF%D0%BE%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B8-%D0%B8%D0%B7%D0%BD%D0%B0%D1%81%D0%B8%D0%BB%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B6%D0%B5%D0%BD%D0%B8/",
-      "pubDate": "2026-12-08T16:04:20.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796746048.jpg",
-      "category": "incidents",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562227/",
-      "importance": 25
+      "storyId": "bnt:https://bntnews.bg/news/vasil-terziev-do-dva-meseca-sofiya-shte-ima-karta-s-yasno-razpredeleni-otgovornosti-za-zimnoto-pochistvane-1426465news.html",
+      "importance": 68
     },
     {
       "id": "https://bntnews.bg/news/po-iniciativa-na-kabineta-specializirani-ekipi-ot-darzhavni-i-chastni-firmi-se-vklyuchvat-v-remontite-na-stolichnoto-parno-1426509news.html",
@@ -900,34 +1025,10 @@
       "link": "https://bntnews.bg/news/po-iniciativa-na-kabineta-specializirani-ekipi-ot-darzhavni-i-chastni-firmi-se-vklyuchvat-v-remontite-na-stolichnoto-parno-1426509news.html",
       "pubDate": "2026-12-08T16:00:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/93779b9bc86ad04d74ce697a6afca025.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/93779b9bc86ad04d74ce697a6afca025.jpeg",
       "category": "economy",
       "storyId": "bnt:https://bntnews.bg/news/po-iniciativa-na-kabineta-specializirani-ekipi-ot-darzhavni-i-chastni-firmi-se-vklyuchvat-v-remontite-na-stolichnoto-parno-1426509news.html",
-      "importance": 27
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562224/",
-      "title": "НКЖИ поде кампания за превенция на инцидентите по железопътната инфраструктура",
-      "summary": "Основен акцент ще бъде поставен върху младите хора и рисковото поведение, свързано със снимки, видеа, социални мрежи и търсенето на атрактивно съдържание на неподходящи и опасни места",
-      "link": "https://nova.bg/news/view/2026/12/08/562224/%D0%BD%D0%BA%D0%B6%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B5-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B5%D0%B2%D0%B5%D0%BD%D1%86%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%B8%D0%BD%D1%86%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE-%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BE%D0%BF%D1%8A%D1%82%D0%BD%D0%B0%D1%82%D0%B0-%D0%B8%D0%BD%D1%84%D1%80%D0%B0%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0/",
-      "pubDate": "2026-12-08T15:54:44.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796745267.jpg",
-      "category": "incidents",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562224/",
-      "importance": 25
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562223/",
-      "title": "КС обяви за противоконституционен текст за преразглеждане на решения на ТЕЛК и НЕЛК",
-      "summary": "Според конституционните съдии разпоредбата създава възможност за произвол и не гарантира правна сигурност",
-      "link": "https://nova.bg/news/view/2026/12/08/562223/%D0%BA%D1%81-%D0%BE%D0%B1%D1%8F%D0%B2%D0%B8-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D0%BD-%D1%82%D0%B5%D0%BA%D1%81%D1%82-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B5%D1%80%D0%B0%D0%B7%D0%B3%D0%BB%D0%B5%D0%B6%D0%B4%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%82%D0%B5%D0%BB%D0%BA-%D0%B8-%D0%BD%D0%B5%D0%BB%D0%BA/",
-      "pubDate": "2026-12-08T15:51:11.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1795587749.jpg",
-      "category": "science",
-      "storyId": "bnt:https://bntnews.bg/news/ks-obyavi-za-protivokonstitucionno-prerazglezhdaneto-na-telk-pri-razsledvane-1426523news.html",
-      "importance": 57
+      "importance": 19
     },
     {
       "id": "https://bntnews.bg/news/energiyniyat-ministar-za-potreblenieto-na-tok-zasega-vsichko-e-pod-kontrol-1426510news.html",
@@ -936,10 +1037,10 @@
       "link": "https://bntnews.bg/news/energiyniyat-ministar-za-potreblenieto-na-tok-zasega-vsichko-e-pod-kontrol-1426510news.html",
       "pubDate": "2026-12-08T15:47:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/2eb99bf2ab3bbab187a254c86b46f26d.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/2eb99bf2ab3bbab187a254c86b46f26d.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/energiyniyat-ministar-za-potreblenieto-na-tok-zasega-vsichko-e-pod-kontrol-1426510news.html",
-      "importance": 28
+      "importance": 19
     },
     {
       "id": "https://www.economic.bg/bg/a/view/bylgarija-vleze-v-top-4-na-es-po-ryst-na-proizvoditelnostta-na-truda",
@@ -951,31 +1052,19 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157252/narrow_image/a-businessmans-hand-holds-an-depositphotos-89998506-l.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/bylgarija-vleze-v-top-4-na-es-po-ryst-na-proizvoditelnostta-na-truda",
-      "importance": 29
+      "importance": 21
     },
     {
-      "id": "http://nova.bg/news/view/2026/12/08/562222/",
-      "title": "Социолог прогнозира, че кризата с парното ще бъде използвана в кампанията за предстоящите местни избори",
-      "summary": "Според Васил Тончев приемането на бюджета е ключово изпитание пред кабинета „Радев“",
-      "link": "https://nova.bg/news/view/2026/12/08/562222/%D1%81%D0%BE%D1%86%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3-%D0%BF%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%D0%B8%D1%80%D0%B0-%D1%87%D0%B5-%D0%BA%D1%80%D0%B8%D0%B7%D0%B0%D1%82%D0%B0-%D1%81-%D0%BF%D0%B0%D1%80%D0%BD%D0%BE%D1%82%D0%BE-%D1%89%D0%B5-%D0%B1%D1%8A%D0%B4%D0%B5-%D0%B8%D0%B7%D0%BF%D0%BE%D0%BB%D0%B7%D0%B2%D0%B0%D0%BD%D0%B0-%D0%B2-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F%D1%82%D0%B0-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%BE%D1%8F%D1%89%D0%B8%D1%82%D0%B5-%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D0%B8-%D0%B8%D0%B7%D0%B1%D0%BE%D1%80%D0%B8/",
-      "pubDate": "2026-12-08T15:42:42.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796744566.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562222/",
-      "importance": 27
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562216/",
-      "title": "Без кеш в строителството: Защо браншът се противопостави на забраните?",
-      "summary": "От Камарата на строителите определят мярката като дискриминационна",
-      "link": "https://nova.bg/news/view/2026/12/08/562216/%D0%B1%D0%B5%D0%B7-%D0%BA%D0%B5%D1%88-%D0%B2-%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE-%D0%B7%D0%B0%D1%89%D0%BE-%D0%B1%D1%80%D0%B0%D0%BD%D1%88%D1%8A%D1%82-%D1%81%D0%B5-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8-%D0%BD%D0%B0-%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D1%82%D0%B5/",
-      "pubDate": "2026-12-08T15:39:04.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796743569.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562216/",
-      "importance": 27
+      "id": "https://bntnews.bg/news/es-obsazhda-voenen-shengen-voiski-i-tehnika-da-dostigat-iztochniya-flang-za-5-dni-1426440news.html",
+      "title": "ЕС обсъжда „военен Шенген“: войски и техника да достигат източния фланг за 5 дни",
+      "summary": "Преговарящите от ЕС тази седмица ще се опитат да постигнат съгласие по правилата за „военен Шенген“, целящи да съкратят времето за прехвърляне на войски и техника към източния фланг на НАТО от до 45 дни на пет дни в мирно време",
+      "link": "https://bntnews.bg/news/es-obsazhda-voenen-shengen-voiski-i-tehnika-da-dostigat-iztochniya-flang-za-5-dni-1426440news.html",
+      "pubDate": "2026-12-08T15:36:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/e9243fc74d3480d9df476a150ff641ac.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/es-obsazhda-voenen-shengen-voiski-i-tehnika-da-dostigat-iztochniya-flang-za-5-dni-1426440news.html",
+      "importance": 19
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50225",
@@ -987,19 +1076,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjgyMDgyLCJwdXIiOiJibG9iX2lkIn19--58dfff6ebc0634134ea2fce5be53bfa896aeb215/%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D0%BC%D0%B8%D1%80%20%D0%BA%D0%BE%D1%86%D0%B5%D0%B2%20.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/varna/kmetyt-na-varna-blagomir-kocev-ostava-na-posta-si-2474140",
-      "importance": 97
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562221/",
-      "title": "Конституционният съд ще разгледа казуса с „белите петна“ - непотърсените ренти за земеделски земи",
-      "summary": "52-ма депутати оспорват законови промени, засягащи правото на собственост",
-      "link": "https://nova.bg/news/view/2026/12/08/562221/%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B8%D1%8F%D1%82-%D1%81%D1%8A%D0%B4-%D1%89%D0%B5-%D1%80%D0%B0%D0%B7%D0%B3%D0%BB%D0%B5%D0%B4%D0%B0-%D0%BA%D0%B0%D0%B7%D1%83%D1%81%D0%B0-%D1%81-%D0%B1%D0%B5%D0%BB%D0%B8%D1%82%D0%B5-%D0%BF%D0%B5%D1%82%D0%BD%D0%B0-%D0%BD%D0%B5%D0%BF%D0%BE%D1%82%D1%8A%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D1%80%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D0%B7%D0%B5%D0%BC%D0%B5%D0%B4%D0%B5%D0%BB%D1%81%D0%BA%D0%B8-%D0%B7%D0%B5%D0%BC%D0%B8/",
-      "pubDate": "2026-12-08T15:32:34.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796744101.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562221/",
-      "importance": 27
+      "importance": 80
     },
     {
       "id": "https://bntnews.bg/news/bravo-vie-ste-geroi-izpisaha-ot-vma-dvama-ot-nai-postradalite-pri-napadenieto-na-stadiona-v-marsiliya-1426513news.html",
@@ -1008,34 +1085,10 @@
       "link": "https://bntnews.bg/news/bravo-vie-ste-geroi-izpisaha-ot-vma-dvama-ot-nai-postradalite-pri-napadenieto-na-stadiona-v-marsiliya-1426513news.html",
       "pubDate": "2026-12-08T15:26:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/7bcad5fa4763125140159f595d108767.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/7bcad5fa4763125140159f595d108767.jpeg",
       "category": "incidents",
       "storyId": "bnt:https://bntnews.bg/news/bravo-vie-ste-geroi-izpisaha-ot-vma-dvama-ot-nai-postradalite-pri-napadenieto-na-stadiona-v-marsiliya-1426513news.html",
-      "importance": 24
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562213/",
-      "title": "„Пресечна точка”: Как се харчат държавните финанси и какви са прогнозите за край на войната в Украйна",
-      "summary": "Коментар на Надя Брайт, Виолета Комитова и Красимир Каракачанов",
-      "link": "https://nova.bg/news/view/2026/12/08/562213/%D0%BF%D1%80%D0%B5%D1%81%D0%B5%D1%87%D0%BD%D0%B0-%D1%82%D0%BE%D1%87%D0%BA%D0%B0-%D0%BA%D0%B0%D0%BA-%D1%81%D0%B5-%D1%85%D0%B0%D1%80%D1%87%D0%B0%D1%82-%D0%B4%D1%8A%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8-%D0%B8-%D0%BA%D0%B0%D0%BA%D0%B2%D0%B8-%D1%81%D0%B0-%D0%BF%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%D0%B8%D1%82%D0%B5-%D0%B7%D0%B0-%D0%BA%D1%80%D0%B0%D0%B9-%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B9%D0%BD%D0%B0%D1%82%D0%B0-%D0%B2-%D1%83%D0%BA%D1%80%D0%B0%D0%B9%D0%BD%D0%B0/",
-      "pubDate": "2026-12-08T15:24:45.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x188_1692861974.jpg",
-      "category": "world",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562213/",
-      "importance": 26
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562219/",
-      "title": "БЛС предлага Здравната каса да договаря цените на онколекарствата за всички болници",
-      "summary": "Според съсловната организация така ще се осигури по-добър контрол върху публичните средства и възможност за по-ниски цени",
-      "link": "https://nova.bg/news/view/2026/12/08/562219/%D0%B1%D0%BB%D1%81-%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%B0%D0%B3%D0%B0-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%BD%D0%B0%D1%82%D0%B0-%D0%BA%D0%B0%D1%81%D0%B0-%D0%B4%D0%B0-%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0%D1%80%D1%8F-%D1%86%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%BE%D0%BD%D0%BA%D0%BE%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B0%D1%82%D0%B0-%D0%B7%D0%B0-%D0%B2%D1%81%D0%B8%D1%87%D0%BA%D0%B8-%D0%B1%D0%BE%D0%BB%D0%BD%D0%B8%D1%86%D0%B8/",
-      "pubDate": "2026-12-08T15:10:00.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x188_1542019365.JPG",
-      "category": "science",
-      "storyId": "bnt:https://bntnews.bg/news/bls-predlaga-obshtestvenite-porachki-za-onkolekarstva-v-bolnicite-da-se-organizirat-ot-nzok-1426519news.html",
-      "importance": 59
+      "importance": 16
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/ks-otmeni-klyuchovi-promeni-za-kontrola-na-telk",
@@ -1047,19 +1100,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2019/01/3771916.jpg",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/ks-otmeni-klyuchovi-promeni-za-kontrola-na-telk",
-      "importance": 26
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562218/",
-      "title": "Разследват склад за подправки в Сливен заради съмнения за опасни храни (СНИМКИ)",
-      "summary": "При проверка са открити големи количества подправки, ядки, сушени плодове и билки, съхранявани при лоши хигиенни условия",
-      "link": "https://nova.bg/news/view/2026/12/08/562218/%D1%80%D0%B0%D0%B7%D1%81%D0%BB%D0%B5%D0%B4%D0%B2%D0%B0%D1%82-%D1%81%D0%BA%D0%BB%D0%B0%D0%B4-%D0%B7%D0%B0-%D0%BF%D0%BE%D0%B4%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8-%D0%B2-%D1%81%D0%BB%D0%B8%D0%B2%D0%B5%D0%BD-%D0%B7%D0%B0%D1%80%D0%B0%D0%B4%D0%B8-%D1%81%D1%8A%D0%BC%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B7%D0%B0-%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%B8-%D1%85%D1%80%D0%B0%D0%BD%D0%B8-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%B8/",
-      "pubDate": "2026-12-08T15:06:56.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796741987.jpeg",
-      "category": "incidents",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562218/",
-      "importance": 23
+      "importance": 18
     },
     {
       "id": "https://dariknews.bg/regioni/varna/kmetyt-na-varna-blagomir-kocev-ostava-na-posta-si-2474140",
@@ -1071,7 +1112,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51417/51417926/990-552-blagomir-kocev.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/varna/kmetyt-na-varna-blagomir-kocev-ostava-na-posta-si-2474140",
-      "importance": 97
+      "importance": 80
     },
     {
       "id": "https://www.segabg.com/category-video/kato-obshtestvo-mrazim-decata-si",
@@ -1083,7 +1124,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/screenshot_2026-12-08_155201_6.png",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/category-video/kato-obshtestvo-mrazim-decata-si",
-      "importance": 25
+      "importance": 18
     },
     {
       "id": "https://bntnews.bg/news/za-parvi-pat-sled-vtorata-svetovna-voina-krainodesen-poema-upravlenieto-na-germanska-provinciya-1426506news.html",
@@ -1092,10 +1133,10 @@
       "link": "https://bntnews.bg/news/za-parvi-pat-sled-vtorata-svetovna-voina-krainodesen-poema-upravlenieto-na-germanska-provinciya-1426506news.html",
       "pubDate": "2026-12-08T15:00:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/e6edfa1ef3e7293f401bd8a0195d216e.jpg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/e6edfa1ef3e7293f401bd8a0195d216e.jpg",
       "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/protesti-v-germaniya-sreshtu-izbiraneto-na-krainodesen-za-regionalen-premier-na-provinciya-saksoniya-anhalt-1426552news.html",
-      "importance": 95
+      "storyId": "bnt:https://bntnews.bg/news/probiv-v-saksoniya-anhalt-germanskata-provinciya-ima-krainodesen-premier-1426466news.html",
+      "importance": 71
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50224",
@@ -1107,19 +1148,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg2NTgyLCJwdXIiOiJibG9iX2lkIn19--30707d189d6da25803abd36796e3cd7879562a29/%D0%98%D0%B2%D0%B0%20%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B0.jpg",
       "category": "bulgaria",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50224",
-      "importance": 25
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562217/",
-      "title": "Има риск домакинства в София да останат месеци наред без парно",
-      "summary": "Газификация, котли и термопомпи са сред решенията за отопление",
-      "link": "https://nova.bg/news/view/2026/12/08/562217/%D0%B8%D0%BC%D0%B0-%D1%80%D0%B8%D1%81%D0%BA-%D0%B4%D0%BE%D0%BC%D0%B0%D0%BA%D0%B8%D0%BD%D1%81%D1%82%D0%B2%D0%B0-%D0%B2-%D1%81%D0%BE%D1%84%D0%B8%D1%8F-%D0%B4%D0%B0-%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D1%82-%D0%BC%D0%B5%D1%81%D0%B5%D1%86%D0%B8-%D0%BD%D0%B0%D1%80%D0%B5%D0%B4-%D0%B1%D0%B5%D0%B7-%D0%BF%D0%B0%D1%80%D0%BD%D0%BE/",
-      "pubDate": "2026-12-08T14:55:11.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796741962.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562217/",
-      "importance": 26
+      "importance": 18
     },
     {
       "id": "https://bntnews.bg/news/balgariya-vse-oshte-ima-shans-da-izbegne-globata-za-prekomeren-deficit-1426505news.html",
@@ -1128,10 +1157,10 @@
       "link": "https://bntnews.bg/news/balgariya-vse-oshte-ima-shans-da-izbegne-globata-za-prekomeren-deficit-1426505news.html",
       "pubDate": "2026-12-08T14:55:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/b81e455b7d2cd6b1c576effb9f4fd7fa.JPG",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/b81e455b7d2cd6b1c576effb9f4fd7fa.JPG",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/balgariya-vse-oshte-ima-shans-da-izbegne-globata-za-prekomeren-deficit-1426505news.html",
-      "importance": 27
+      "importance": 19
     },
     {
       "id": "https://bntnews.bg/news/blagomir-kocev-ostava-kmet-na-varna-reshi-administrativniyat-sad-1426504news.html",
@@ -1140,46 +1169,10 @@
       "link": "https://bntnews.bg/news/blagomir-kocev-ostava-kmet-na-varna-reshi-administrativniyat-sad-1426504news.html",
       "pubDate": "2026-12-08T14:54:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/cbf47cedcee2dd397a7589ea153cd7e7.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/cbf47cedcee2dd397a7589ea153cd7e7.jpeg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/varna/kmetyt-na-varna-blagomir-kocev-ostava-na-posta-si-2474140",
-      "importance": 97
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562185/",
-      "title": "LVT/SPC настилки: Как да изберем подова настилка за повече топлинен комфорт и ефективно подово отопление?",
-      "summary": "Многослойни винилови покрития, съчетаващи реалистични дървесни и каменни декори с функционалните предимства на съвременните полимерни материали",
-      "link": "https://nova.bg/news/view/2026/12/08/562185/lvtspc-%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BA%D0%B8-%D0%BA%D0%B0%D0%BA-%D0%B4%D0%B0-%D0%B8%D0%B7%D0%B1%D0%B5%D1%80%D0%B5%D0%BC-%D0%BF%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0-%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%BF%D0%BE%D0%B2%D0%B5%D1%87%D0%B5-%D1%82%D0%BE%D0%BF%D0%BB%D0%B8%D0%BD%D0%B5%D0%BD-%D0%BA%D0%BE%D0%BC%D1%84%D0%BE%D1%80%D1%82-%D0%B8-%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BF%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE-%D0%BE%D1%82%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5/",
-      "pubDate": "2026-12-08T14:53:58.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796736880.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562185/",
-      "importance": 26
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562214/",
-      "title": "Благомир Коцев остава на поста си",
-      "summary": "Съдът отмени решението на ОИК за предсрочно прекратяване на пълномощията на кмета на Община Варна",
-      "link": "https://nova.bg/news/view/2026/12/08/562214/%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D0%BC%D0%B8%D1%80-%D0%BA%D0%BE%D1%86%D0%B5%D0%B2-%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%BE%D1%81%D1%82%D0%B0-%D1%81%D0%B8/",
-      "pubDate": "2026-12-08T14:48:47.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1795529245.jpeg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/regioni/varna/kmetyt-na-varna-blagomir-kocev-ostava-na-posta-si-2474140",
-      "importance": 97
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562215/",
-      "title": "Сезираха прокуратурата за нелицензиран дом за възрастни хора в \"Горубляне\"",
-      "summary": "Проверка установила работа без лиценз, недостиг на персонал и нарушения на стандартите за качество на социалните услуги",
-      "link": "https://nova.bg/news/view/2026/12/08/562215/%D1%81%D0%B5%D0%B7%D0%B8%D1%80%D0%B0%D1%85%D0%B0-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0%D1%82%D0%B0-%D0%B7%D0%B0-%D0%BD%D0%B5%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%80%D0%B0%D0%BD-%D0%B4%D0%BE%D0%BC-%D0%B7%D0%B0-%D0%B2%D1%8A%D0%B7%D1%80%D0%B0%D1%81%D1%82%D0%BD%D0%B8-%D1%85%D0%BE%D1%80%D0%B0-%D0%B2-%D0%B3%D0%BE%D1%80%D1%83%D0%B1%D0%BB%D1%8F%D0%BD%D0%B5/",
-      "pubDate": "2026-12-08T14:46:32.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796741128.jpg",
-      "category": "incidents",
-      "storyId": "bnt:https://bntnews.bg/news/sled-signal-prokuraturata-se-sezira-za-nelegalen-dom-v-gorublyane-1426533news.html",
-      "importance": 60
+      "importance": 80
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/nezakonen-starcheski-dom-e-zasechen-gorublyane",
@@ -1191,7 +1184,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/wheelchair-hand-wheel-hospital-10566839.jpg",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/nezakonen-starcheski-dom-e-zasechen-gorublyane",
-      "importance": 25
+      "importance": 17
     },
     {
       "id": "https://bntnews.bg/news/toplopodavaneto-v-burgas-e-stabilno-i-nyama-problemi-s-rabotata-na-mrezhata-1426502news.html",
@@ -1200,22 +1193,10 @@
       "link": "https://bntnews.bg/news/toplopodavaneto-v-burgas-e-stabilno-i-nyama-problemi-s-rabotata-na-mrezhata-1426502news.html",
       "pubDate": "2026-12-08T14:39:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/9f0ab59c841fd98971ed3e57ec5f2b59.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/9f0ab59c841fd98971ed3e57ec5f2b59.jpeg",
       "category": "economy",
       "storyId": "bnt:https://bntnews.bg/news/toplopodavaneto-v-burgas-e-stabilno-i-nyama-problemi-s-rabotata-na-mrezhata-1426502news.html",
-      "importance": 25
-    },
-    {
-      "id": "https://dariknews.bg/novini/sviat/v-petyk-es-reshava-dali-da-globi-bylgariia-zaradi-systoianieto-na-biudzheta-2474137",
-      "title": "В петък ЕС решава дали да глоби България заради състоянието на бюджета",
-      "summary": "Съветът на ЕС по икономически и финансови въпроси ще обсъди в петък предложението на Европейската комисия за налагане на глоба за България заради състоянието на бюджета. Това се посочва в дневния ред на предстоящото заседание. На 10 юли Съветът на ЕС откри процедура по прекомерен дефиц",
-      "link": "https://dariknews.bg/novini/sviat/v-petyk-es-reshava-dali-da-globi-bylgariia-zaradi-systoianieto-na-biudzheta-2474137",
-      "pubDate": "2026-12-08T14:39:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51426/51426229/990-552-es-briuksel.jpg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/v-petyk-es-reshava-dali-da-globi-bylgariia-zaradi-systoianieto-na-biudzheta-2474137",
-      "importance": 27
+      "importance": 18
     },
     {
       "id": "https://bntnews.bg/news/byagstvo-ot-zatvora-zatvornichka-se-smeni-s-dashterya-si-i-izbyaga-ot-zatvor-v-belgiya-1426501news.html",
@@ -1224,10 +1205,10 @@
       "link": "https://bntnews.bg/news/byagstvo-ot-zatvora-zatvornichka-se-smeni-s-dashterya-si-i-izbyaga-ot-zatvor-v-belgiya-1426501news.html",
       "pubDate": "2026-12-08T14:36:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/dbf7d98ca0e30da625d0802dcfbcf112.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/dbf7d98ca0e30da625d0802dcfbcf112.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/byagstvo-ot-zatvora-zatvornichka-se-smeni-s-dashterya-si-i-izbyaga-ot-zatvor-v-belgiya-1426501news.html",
-      "importance": 26
+      "importance": 19
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50223",
@@ -1239,55 +1220,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg2NTIyLCJwdXIiOiJibG9iX2lkIn19--731a34beb2f38a2516b84eedcf172f8188f1ad83/%D1%81%D0%B8%D0%B4%D0%BD%D0%B8%20%D1%81%D1%83%D0%B8%D0%BD%D0%B8%20the%20white%20lotus.jpg",
       "category": "bulgaria",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50223",
-      "importance": 25
-    },
-    {
-      "id": "https://dariknews.bg/regioni/sofiia/terziev-rabotim-za-cialostna-karta-na-sofiia-s-otgovornostite-vseki-ot-nas-da-znae-koj-ne-si-e-svyrshil-rabotata-2474135",
-      "title": "Терзиев: Работим за цялостна карта на София с отговорностите, всеки от нас да знае кой не си е свършил работата",
-      "summary": "Столична община изготвя цялостна карта на София, в която ще бъдат разписани отговорностите за зимното почистване и ще бъде посочено коя фирма или звено отговаря за всеки район и обект. Това съобщи столичният кмет Васил Терзиев на брифинг във връзка с организацията на зимното поч",
-      "link": "https://dariknews.bg/regioni/sofiia/terziev-rabotim-za-cialostna-karta-na-sofiia-s-otgovornostite-vseki-ot-nas-da-znae-koj-ne-si-e-svyrshil-rabotata-2474135",
-      "pubDate": "2026-12-08T14:26:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51426/51426254/990-552-vasil-terziev.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/regioni/sofiia/terziev-rabotim-za-cialostna-karta-na-sofiia-s-otgovornostite-vseki-ot-nas-da-znae-koj-ne-si-e-svyrshil-rabotata-2474135",
-      "importance": 94
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562209/",
-      "title": "Карта ще показва кой отговаря за зимното почистване на всички улици и тротоари в София",
-      "summary": "Ще има и ясни критерии за плащанията към фирмите, както и координационен щаб",
-      "link": "https://nova.bg/news/view/2026/12/08/562209/%D0%BA%D0%B0%D1%80%D1%82%D0%B0-%D1%89%D0%B5-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B2%D0%B0-%D0%BA%D0%BE%D0%B9-%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%B0%D1%80%D1%8F-%D0%B7%D0%B0-%D0%B7%D0%B8%D0%BC%D0%BD%D0%BE%D1%82%D0%BE-%D0%BF%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B2%D1%81%D0%B8%D1%87%D0%BA%D0%B8-%D1%83%D0%BB%D0%B8%D1%86%D0%B8-%D0%B8-%D1%82%D1%80%D0%BE%D1%82%D0%BE%D0%B0%D1%80%D0%B8-%D0%B2-%D1%81%D0%BE%D1%84%D0%B8%D1%8F/",
-      "pubDate": "2026-12-08T14:23:57.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796740392.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/regioni/sofiia/terziev-rabotim-za-cialostna-karta-na-sofiia-s-otgovornostite-vseki-ot-nas-da-znae-koj-ne-si-e-svyrshil-rabotata-2474135",
-      "importance": 94
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562162/",
-      "title": "Изписаха 12-годишната родилка от Монтана",
-      "summary": "Звеното „Майка и бебе“ в Монтана пое грижите за Мелек и детето ѝ",
-      "link": "https://nova.bg/news/view/2026/12/08/562162/%D0%B8%D0%B7%D0%BF%D0%B8%D1%81%D0%B0%D1%85%D0%B0-12-%D0%B3%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%B0%D1%82%D0%B0-%D1%80%D0%BE%D0%B4%D0%B8%D0%BB%D0%BA%D0%B0-%D0%BE%D1%82-%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%BD%D0%B0/",
-      "pubDate": "2026-12-08T14:21:55.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796739959.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562162/",
-      "importance": 25
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562208/",
-      "title": "Новините на NOVA (08.12.2026 - следобедна)",
-      "summary": "Гледайте цялата емисия",
-      "link": "https://nova.bg/news/view/2026/12/08/562208/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-nova-08122026-%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B1%D0%B5%D0%B4%D0%BD%D0%B0/",
-      "pubDate": "2026-12-08T14:21:54.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796738749.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562208/",
-      "importance": 0
+      "importance": 17
     },
     {
       "id": "https://www.economic.bg/bg/a/view/prezidentyt-na-microsoft-zajavi-che-izkustvenijat-intelekt-izliza-izvyn-nashija-kontrol",
@@ -1299,7 +1232,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157249/narrow_image/brad-smith-at-digital-values-2016.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/prezidentyt-na-microsoft-zajavi-che-izkustvenijat-intelekt-izliza-izvyn-nashija-kontrol",
-      "importance": 28
+      "importance": 20
     },
     {
       "id": "https://bntnews.bg/news/vasil-terziev-do-dva-meseca-sofiya-shte-ima-karta-s-yasno-razpredeleni-otgovornosti-za-zimnoto-pochistvane-1426465news.html",
@@ -1308,34 +1241,10 @@
       "link": "https://bntnews.bg/news/vasil-terziev-do-dva-meseca-sofiya-shte-ima-karta-s-yasno-razpredeleni-otgovornosti-za-zimnoto-pochistvane-1426465news.html",
       "pubDate": "2026-12-08T14:20:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/a876043e0319fae55d7f9ff2108130c4.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/a876043e0319fae55d7f9ff2108130c4.jpeg",
       "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/regioni/sofiia/terziev-rabotim-za-cialostna-karta-na-sofiia-s-otgovornostite-vseki-ot-nas-da-znae-koj-ne-si-e-svyrshil-rabotata-2474135",
-      "importance": 94
-    },
-    {
-      "id": "https://dariknews.bg/novini/bylgariia/dans-ne-e-ustanoven-dostyp-na-kitajski-kompanii-do-tehnologiite-na-insait-2474134",
-      "title": "ДАНС: Не е установен достъп на китайски компании до технологиите на INSAIT",
-      "summary": "ДАНС излезе с позиция във връзка с появилите се през последния месец публикации за дейността на Института за компютърни науки, изкуствен интелект и технологии INSAIT към Софийския университет „Св. Климент Охридски“ и възможността за заобикаляне на американските ограничения за из",
-      "link": "https://dariknews.bg/novini/bylgariia/dans-ne-e-ustanoven-dostyp-na-kitajski-kompanii-do-tehnologiite-na-insait-2474134",
-      "pubDate": "2026-12-08T14:17:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51426/51426226/990-552-insait.jpg",
-      "category": "economy",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/dans-ne-e-ustanoven-dostyp-na-kitajski-kompanii-do-tehnologiite-na-insait-2474134",
-      "importance": 80
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562207/",
-      "title": "ДАНС: Не е предоставян физически достъп до използваните от INSAIT графични ускорители на китайски компании",
-      "summary": "Агенцията изпрати позиция във връзка с дейността на института",
-      "link": "https://nova.bg/news/view/2026/12/08/562207/%D0%B4%D0%B0%D0%BD%D1%81-%D0%BD%D0%B5-%D0%B5-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8F%D0%BD-%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D1%81%D1%82%D1%8A%D0%BF-%D0%B4%D0%BE-%D0%B8%D0%B7%D0%BF%D0%BE%D0%BB%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%82%D0%B5-%D0%BE%D1%82-insait-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%BD%D0%B8-%D1%83%D1%81%D0%BA%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D0%B8-%D0%BD%D0%B0-%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8/",
-      "pubDate": "2026-12-08T14:15:19.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796300926.jpg",
-      "category": "economy",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/dans-ne-e-ustanoven-dostyp-na-kitajski-kompanii-do-tehnologiite-na-insait-2474134",
-      "importance": 80
+      "storyId": "bnt:https://bntnews.bg/news/vasil-terziev-do-dva-meseca-sofiya-shte-ima-karta-s-yasno-razpredeleni-otgovornosti-za-zimnoto-pochistvane-1426465news.html",
+      "importance": 68
     },
     {
       "id": "https://www.segabg.com/hot/category-economy/kmetut-terziev-prie-spasitelniya-plan-na-overgaz-za-mruzneshtite-studenti",
@@ -1346,8 +1255,8 @@
       "sourceId": "sega",
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/gazi_3.jpg",
       "category": "economy",
-      "storyId": "sega:https://www.segabg.com/hot/category-economy/kmetut-terziev-prie-spasitelniya-plan-na-overgaz-za-mruzneshtite-studenti",
-      "importance": 23
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50209",
+      "importance": 48
     },
     {
       "id": "https://bntnews.bg/news/nad-2-mln-svetlini-i-prikazna-ukrasa-posreshtat-posetitelite-na-koledniya-bazar-v-kraiova-snimki-1426475news.html",
@@ -1356,22 +1265,10 @@
       "link": "https://bntnews.bg/news/nad-2-mln-svetlini-i-prikazna-ukrasa-posreshtat-posetitelite-na-koledniya-bazar-v-kraiova-snimki-1426475news.html",
       "pubDate": "2026-12-08T14:03:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/14c86b7627ce5b595d79dd199ec427be.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/14c86b7627ce5b595d79dd199ec427be.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/nad-2-mln-svetlini-i-prikazna-ukrasa-posreshtat-posetitelite-na-koledniya-bazar-v-kraiova-snimki-1426475news.html",
-      "importance": 26
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562205/",
-      "title": "Съдът освободи шестимата обвиняеми за измами с евросредства в Хасково",
-      "summary": "Според магистратите няма достатъчно доказателства за съществуването на организирана престъпна група",
-      "link": "https://nova.bg/news/view/2026/12/08/562205/%D1%81%D1%8A%D0%B4%D1%8A%D1%82-%D0%BE%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8-%D1%88%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D0%B0%D1%82%D0%B0-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D1%8F%D0%B5%D0%BC%D0%B8-%D0%B7%D0%B0-%D0%B8%D0%B7%D0%BC%D0%B0%D0%BC%D0%B8-%D1%81-%D0%B5%D0%B2%D1%80%D0%BE%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0-%D0%B2-%D1%85%D0%B0%D1%81%D0%BA%D0%BE%D0%B2%D0%BE/",
-      "pubDate": "2026-12-08T13:57:28.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796738256.JPG",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/regioni/haskovo/osvobodiha-shestimata-za-izmama-s-evropejski-subsidii-otpusnati-na-obshtina-haskovo-2474125",
-      "importance": 56
+      "importance": 18
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50222",
@@ -1383,7 +1280,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg2NTA2LCJwdXIiOiJibG9iX2lkIn19--f31b91483226618d85458a1b7c19ed8a13c96ca0/CentralniHali.jpg",
       "category": "bulgaria",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50222",
-      "importance": 24
+      "importance": 17
     },
     {
       "id": "https://bntnews.bg/news/pozhar-v-centara-na-sofiya-zhilishte-se-zapali-zaradi-pechka-na-darva-1426497news.html",
@@ -1392,10 +1289,10 @@
       "link": "https://bntnews.bg/news/pozhar-v-centara-na-sofiya-zhilishte-se-zapali-zaradi-pechka-na-darva-1426497news.html",
       "pubDate": "2026-12-08T13:53:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/1b85aac80a16f551a9a66db8212034ff.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/1b85aac80a16f551a9a66db8212034ff.jpeg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/sofiia/pozhar-v-centyra-na-sofiia-pechka-na-dyrva-zapali-apartament-snimka-2474128",
-      "importance": 73
+      "importance": 50
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/radev-si-napravi-krizisen-piar-za-parnoto-sofiya",
@@ -1407,7 +1304,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/krizisen_sht2.jpg",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/radev-si-napravi-krizisen-piar-za-parnoto-sofiya",
-      "importance": 24
+      "importance": 17
     },
     {
       "id": "https://bntnews.bg/news/otkriha-nedeklarirani-44-000-evro-i-blizo-54-000-dolara-na-kapitan-andreevo-1426494news.html",
@@ -1416,22 +1313,10 @@
       "link": "https://bntnews.bg/news/otkriha-nedeklarirani-44-000-evro-i-blizo-54-000-dolara-na-kapitan-andreevo-1426494news.html",
       "pubDate": "2026-12-08T13:43:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1426/43db07163930c34982a88ba60f31ed25.jpeg",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/43db07163930c34982a88ba60f31ed25.jpeg",
       "category": "incidents",
       "storyId": "bnt:https://bntnews.bg/news/otkriha-nedeklarirani-44-000-evro-i-blizo-54-000-dolara-na-kapitan-andreevo-1426494news.html",
-      "importance": 22
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562200/",
-      "title": "Кабинетът осигурява пълно финансиране на инсулинови системи за деца с диабет тип 1",
-      "summary": "Отпускат се 3 млн. евро за инсулинови системи за 339 деца",
-      "link": "https://nova.bg/news/view/2026/12/08/562200/%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D1%8A%D1%82-%D0%BE%D1%81%D0%B8%D0%B3%D1%83%D1%80%D1%8F%D0%B2%D0%B0-%D0%BF%D1%8A%D0%BB%D0%BD%D0%BE-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B8%D0%BD%D1%81%D1%83%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8-%D0%B7%D0%B0-%D0%B4%D0%B5%D1%86%D0%B0-%D1%81-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-%D1%82%D0%B8%D0%BF-1/",
-      "pubDate": "2026-12-08T13:42:59.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796737087.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/bez-doplashtane-ot-roditelite-radev-obiavi-4-godishna-programa-za-deca-s-diabet-2474130",
-      "importance": 78
+      "importance": 15
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/bez-doplashtane-ot-roditelite-radev-obiavi-4-godishna-programa-za-deca-s-diabet-2474130",
@@ -1441,9 +1326,9 @@
       "pubDate": "2026-12-08T13:42:00.000Z",
       "sourceId": "darik",
       "imageUrl": "https://m.netinfo.bg/media/images/51419/51419139/990-552-rumen-radev.jpg",
-      "category": "bulgaria",
+      "category": "science",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/bez-doplashtane-ot-roditelite-radev-obiavi-4-godishna-programa-za-deca-s-diabet-2474130",
-      "importance": 78
+      "importance": 48
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50221",
@@ -1455,7 +1340,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg2NTExLCJwdXIiOiJibG9iX2lkIn19--378019c4901124deb7158efc96df598b7003bac3/%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B8%20%D1%85%D0%B0%D0%B7%D0%B0%D1%80%D1%82.jpg",
       "category": "bulgaria",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50221",
-      "importance": 24
+      "importance": 17
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/po-predlozhenie-na-vladimir-nikolov-dyrzhavata-otpuska-1-mln.-evro-za-filma-za-lili-ivanova-2474131",
@@ -1467,19 +1352,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/50823/50823468/990-552-lili-ivanova.jpg",
       "category": "culture",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/po-predlozhenie-na-vladimir-nikolov-dyrzhavata-otpuska-1-mln.-evro-za-filma-za-lili-ivanova-2474131",
-      "importance": 19
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/08/562202/",
-      "title": "Парламентът прие по-облекчени правила за отчетност на предприятията",
-      "summary": "Те облекчават административната тежест за бизнеса и актуализират санкциите в евро",
-      "link": "https://nova.bg/news/view/2026/12/08/562202/%D0%BF%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D1%8A%D1%82-%D0%BF%D1%80%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%BE%D0%B1%D0%BB%D0%B5%D0%BA%D1%87%D0%B5%D0%BD%D0%B8-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%B7%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D1%8F%D1%82%D0%B0/",
-      "pubDate": "2026-12-08T13:36:30.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796737215.jpeg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/08/562202/",
-      "importance": 24
+      "importance": 44
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/padna-chast-tavana-podleza-na-su",
@@ -1489,9 +1362,141 @@
       "pubDate": "2026-12-08T13:35:00.000Z",
       "sourceId": "sega",
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/fb_img_1796735281213.jpg",
-      "category": "bulgaria",
+      "category": "incidents",
       "storyId": "darik:https://dariknews.bg/regioni/sofiia/sruti-se-chast-ot-tavana-v-podleza-do-sofijskiia-universitet-snimki-2474120",
-      "importance": 88
+      "importance": 72
+    },
+    {
+      "id": "https://bntnews.bg/news/prokuraturata-predade-na-sad-bivsh-naroden-predstavitel-za-targoviya-s-vliyanie-i-opit-za-izmama-v-golemi-razmeri-1426493news.html",
+      "title": "Прокуратурата предаде на съд бивш народен представител за търговия с влияние и опит за измама в големи размери",
+      "summary": "Софийската градска прокуратура предаде на съд бивш народен представител за търговия с влияние и опит за измама в големи размери. Предстои Софийски градски съд да насрочи разпоредително заседание по де...",
+      "link": "https://bntnews.bg/news/prokuraturata-predade-na-sad-bivsh-naroden-predstavitel-za-targoviya-s-vliyanie-i-opit-za-izmama-v-golemi-razmeri-1426493news.html",
+      "pubDate": "2026-12-08T13:34:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/95492960c6d3c47fb7f18e939ba6d79a.jpg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/prokuraturata-predade-na-sad-bivsh-naroden-predstavitel-za-targoviya-s-vliyanie-i-opit-za-izmama-v-golemi-razmeri-1426493news.html",
+      "importance": 66
+    },
+    {
+      "id": "tag:boulevardbulgaria.bg,2005:Article/50220",
+      "title": "Три години по-късно Джейхан Ибрямов отива на съд за подкуп и опит за измама",
+      "summary": "",
+      "link": "https://boulevardbulgaria.bg/articles/tri-godini-po-kasno-dzheyhan-ibryamov-otiva-na-sad-za-podkup-i-opit-za-izmama",
+      "pubDate": "2026-12-08T13:32:25.000Z",
+      "sourceId": "boulevard",
+      "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDk3OTEsInB1ciI6ImJsb2JfaWQifX0=--e38a21780881cbbda802f17177bce82f8141af4c/%D0%B4%D0%B6%D0%B5%D0%B9%D1%85%D0%B0%D0%BD_%D0%B8%D0%B1%D1%80%D1%8F%D0%BC%D0%BE%D0%B2_%D0%B0%D1%80%D0%B5%D1%81%D1%82.jpeg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/prokuraturata-predade-na-sad-bivsh-naroden-predstavitel-za-targoviya-s-vliyanie-i-opit-za-izmama-v-golemi-razmeri-1426493news.html",
+      "importance": 66
+    },
+    {
+      "id": "https://dariknews.bg/regioni/sofiia/pozhar-v-centyra-na-sofiia-pechka-na-dyrva-zapali-apartament-snimka-2474128",
+      "title": "Пожар в центъра на София: Печка на дърва запали апартамент (СНИМКА)",
+      "summary": "Пожар е пламнал в жилище в центъра на София близо до НДК. Приничата за инцидента е печка на дърва. Това съобщи кметът на район \"Триадица\" Димитър Божилов. Инцидентът е станал на ул. \"Цар Асен\".",
+      "link": "https://dariknews.bg/regioni/sofiia/pozhar-v-centyra-na-sofiia-pechka-na-dyrva-zapali-apartament-snimka-2474128",
+      "pubDate": "2026-12-08T13:30:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51426/51426211/990-552-pozhar.jpg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/regioni/sofiia/pozhar-v-centyra-na-sofiia-pechka-na-dyrva-zapali-apartament-snimka-2474128",
+      "importance": 50
+    },
+    {
+      "id": "tag:boulevardbulgaria.bg,2005:Article/50219",
+      "title": "Възходът на „микродрамите“ – британската BBC купи сериал с 31 епизода по 2 минути",
+      "summary": "",
+      "link": "https://boulevardbulgaria.bg/articles/vazhodat-na-mikrodramite-britanskata-bbc-kupi-serial-s-31-epizoda-po-2-minuti",
+      "pubDate": "2026-12-08T13:25:45.000Z",
+      "sourceId": "boulevard",
+      "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg2NTIwLCJwdXIiOiJibG9iX2lkIn19--2210f7d2c3dacb78d0ea8946e1bd76f8b0b02cd0/chefs%20kiss%20.jpg",
+      "category": "culture",
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50219",
+      "importance": 11
+    },
+    {
+      "id": "https://www.economic.bg/bg/a/view/chipovete-na-nvidia-veche-se-prodavat-prioritetno-na-centrove-za-danni-v-sa-sht",
+      "title": "Чиповете на Nvidia вече се продават приоритетно на центрове за данни в САЩ",
+      "summary": "Някои доставчици на чипове за изкуствен интелект на Nvidia дават приоритет на поръчките за центрове за данни в САЩ, тъй като затягането на експортния контрол може да наложи допълнителни регулаторни изисквания при доставки извън страната, съобщават източници на CNBC. Това включва две сделки за сървъри на обща стойност около 150 млн. долара, според един от източниците. Промяната показва, че усилията на Вашингтон да ограничи достъпа на Китай до усъвършенствани чипове засягат и други чуждестранни купувачи, тъй като някои доставчици предпочитат американските центрове за данни, за да избегнат продължителните проверки за съответствие с регулаторните изисквания. Четирима души, запознати с въпроса, потвърждават, че доставчиците дават приоритет на сделките в САЩ. Един от тях посочва, че...",
+      "link": "https://www.economic.bg/bg/a/view/chipovete-na-nvidia-veche-se-prodavat-prioritetno-na-centrove-za-danni-v-sa-sht",
+      "pubDate": "2026-12-08T13:23:17.000Z",
+      "sourceId": "economic",
+      "imageUrl": "https://www.economic.bg/web/files/articles/157247/narrow_image/london-2025-macro-close-logo-depositphotos-786307126-l.jpg",
+      "category": "economy",
+      "storyId": "economic:https://www.economic.bg/bg/a/view/chipovete-na-nvidia-veche-se-prodavat-prioritetno-na-centrove-za-danni-v-sa-sht",
+      "importance": 20
+    },
+    {
+      "id": "tag:boulevardbulgaria.bg,2005:Article/50218",
+      "title": "За първи път от 1945 г. крайната десница ще управлява германска провинция: \"Дълбок прелом за Германия\"",
+      "summary": "",
+      "link": "https://boulevardbulgaria.bg/articles/afd-za-parvi-pat-shte-upravlyava-germanska-provintsiya-dalbok-prelom-za-germaniya",
+      "pubDate": "2026-12-08T13:21:05.000Z",
+      "sourceId": "boulevard",
+      "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjIyNDA3LCJwdXIiOiJibG9iX2lkIn19--84080f21c0158744348a323231ceb116cd1661c2/Ulrich%20Siegmund.jpg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/probiv-v-saksoniya-anhalt-germanskata-provinciya-ima-krainodesen-premier-1426466news.html",
+      "importance": 71
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-bulgaria/dzheyhan-ibryamov-e-daden-na-sud-za-turgoviya-vliyanie-i-izmama",
+      "title": "Джейхан Ибрямов е даден на съд за търговия с влияние и измама",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-bulgaria/dzheyhan-ibryamov-e-daden-na-sud-za-turgoviya-vliyanie-i-izmama",
+      "pubDate": "2026-12-08T13:05:55.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2024/11/dzheyhan.jpg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/prokuraturata-predade-na-sad-bivsh-naroden-predstavitel-za-targoviya-s-vliyanie-i-opit-za-izmama-v-golemi-razmeri-1426493news.html",
+      "importance": 66
+    },
+    {
+      "id": "tag:boulevardbulgaria.bg,2005:Article/50217",
+      "title": "Jägermeister ORANGE връща уличния телефон в София с The Orange Call",
+      "summary": "",
+      "link": "https://boulevardbulgaria.bg/articles/jagermeister-orange-vrashta-ulichniya-telefon-v-sofiya-s-the-orange-call",
+      "pubDate": "2026-12-08T13:05:17.000Z",
+      "sourceId": "boulevard",
+      "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg2NDg3LCJwdXIiOiJibG9iX2lkIn19--28f11706facec6d207208dc2d1094ce864507e14/The%20Orange%20Call_01.png",
+      "category": "bulgaria",
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50217",
+      "importance": 17
+    },
+    {
+      "id": "https://bntnews.bg/news/krum-zarkov-bsp-i-levicata-v-sofiya-zapochvat-deistviya-za-referendum-za-toplofikaciya-1426487news.html",
+      "title": "Крум Зарков: БСП и левицата в София започват действия за референдум за „Топлофикация“",
+      "summary": "Групата на БСП в Столичния общински съвет и нашата партия ще предприемат действия за започване на процедура за референдум за „Топлофикация“, каза председателят на БСП Крум Зарков на брифинг в централа...",
+      "link": "https://bntnews.bg/news/krum-zarkov-bsp-i-levicata-v-sofiya-zapochvat-deistviya-za-referendum-za-toplofikaciya-1426487news.html",
+      "pubDate": "2026-12-08T12:54:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/851a5f6ec8580e7318ed9faaa6952c2f.jpeg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/krum-zarkov-bsp-i-levicata-v-sofiya-zapochvat-deistviya-za-referendum-za-toplofikaciya-1426487news.html",
+      "importance": 18
+    },
+    {
+      "id": "https://bntnews.bg/news/niskite-temperaturi-skovaha-v-led-ezeroto-ribkata-krai-smolyan-minus-155-gradusa-sa-otcheteni-v-chepelare-snimki-1426484news.html",
+      "title": "Ниските температури сковаха в лед езерото Рибката край Смолян, минус 15,5 градуса са отчетени в Чепеларе (СНИМКИ)",
+      "summary": "Ниските температури през последните дни сковаха в лед езерото Рибката край Смолян. Заледената водна повърхност е част от зимния пейзаж в околностите на града. На места ледената покривка е по-плътна, а...",
+      "link": "https://bntnews.bg/news/niskite-temperaturi-skovaha-v-led-ezeroto-ribkata-krai-smolyan-minus-155-gradusa-sa-otcheteni-v-chepelare-snimki-1426484news.html",
+      "pubDate": "2026-12-08T12:44:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/332837eeb738b1e0083f48a4b371c2d0.png",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/niskite-temperaturi-skovaha-v-led-ezeroto-ribkata-krai-smolyan-minus-155-gradusa-sa-otcheteni-v-chepelare-snimki-1426484news.html",
+      "importance": 18
+    },
+    {
+      "id": "https://bntnews.bg/news/sos-svikva-izvanredno-zasedanie-za-smyana-na-nadzorniya-savet-na-toplofikaciya-sofiya-1426482news.html",
+      "title": "СОС свиква извънредно заседание за смяна на Надзорния съвет на „Топлофикация София“",
+      "summary": "Председателят на Столичния общински съвет Цветомир Петров свиква извънредно заседание на градския парламент този петък, 11 декември 2026 г. от 12.00 ч. Единствената точка в дневния ред ще бъде смяна н...",
+      "link": "https://bntnews.bg/news/sos-svikva-izvanredno-zasedanie-za-smyana-na-nadzorniya-savet-na-toplofikaciya-sofiya-1426482news.html",
+      "pubDate": "2026-12-08T12:35:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1426/fdbec32296846b6ce502b7a4e8e4930c.jpeg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/sos-svikva-izvanredno-zasedanie-za-smyana-na-nadzorniya-savet-na-toplofikaciya-sofiya-1426482news.html",
+      "importance": 68
     }
   ]
 }
