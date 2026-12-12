@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { mapFeed, mergeSourceResults, stripHtml } from "../scripts/generate-news";
+import { fetchSource, mapFeed, mergeSourceResults, stripHtml, type FeedItem } from "../scripts/generate-news";
 import { sources } from "../src/sources";
 import type { NewsItem, NewsPayload } from "../src/types";
 
@@ -210,5 +210,68 @@ describe("mergeSourceResults", () => {
         message: "403 Forbidden",
       },
     ]);
+  });
+});
+
+describe("Google News fallback feeds", () => {
+  it("strips the outlet suffix and the repeated title from Google News items", () => {
+    const items = mapFeed(
+      `<rss><channel><item>
+        <title>Парламентът прие бюджета - БТА</title>
+        <link>https://news.google.com/rss/articles/abc?oc=5</link>
+        <guid isPermaLink="false">abc</guid>
+        <pubDate>Sat, 12 Dec 2026 10:00:00 GMT</pubDate>
+        <description>&lt;a href="https://news.google.com/rss/articles/abc"&gt;Парламентът прие бюджета&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color="#6f6f6f"&gt;БТА&lt;/font&gt;</description>
+        <source url="https://www.bta.bg">БТА</source>
+      </item></channel></rss>`,
+      sources[3],
+    );
+
+    expect(items).toHaveLength(1);
+    expect(items[0]).toMatchObject({
+      title: "Парламентът прие бюджета",
+      summary: "",
+      link: "https://news.google.com/rss/articles/abc?oc=5",
+      sourceId: "bta",
+    });
+  });
+});
+
+describe("fetchSource", () => {
+  const item = (sourceId: "bta" | "nova"): FeedItem => ({
+    id: "1",
+    title: "Title",
+    summary: "",
+    link: "https://example.com/1",
+    pubDate: "2026-12-12T10:00:00.000Z",
+    sourceId,
+  });
+
+  it("uses the fallback feed when the primary feed fails", async () => {
+    const urls: string[] = [];
+    const items = await fetchSource(sources[3], async (_source, url) => {
+      urls.push(url);
+      if (url === sources[3].feedUrl) throw new Error("403 Forbidden");
+      return [item("bta")];
+    });
+
+    expect(items).toHaveLength(1);
+    expect(urls).toEqual([sources[3].feedUrl, sources[3].fallbackFeedUrl]);
+  });
+
+  it("reports both failures when the fallback also fails", async () => {
+    await expect(
+      fetchSource(sources[3], async (_source, url) => {
+        throw new Error(url === sources[3].feedUrl ? "403 Forbidden" : "timeout");
+      }),
+    ).rejects.toThrow("403 Forbidden; fallback feed failed: timeout");
+  });
+
+  it("rethrows the primary error for sources without a fallback", async () => {
+    await expect(
+      fetchSource(sources[2], async () => {
+        throw new Error("500");
+      }),
+    ).rejects.toThrow("500");
   });
 });

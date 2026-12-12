@@ -26,6 +26,8 @@ export const sources = [
     shortName: "BTA",
     color: "#0f766e",
     feedUrl: "https://www.bta.bg/bg/rss/free",
+    // bta.bg answers 403 to GitHub's runners; Google News still indexes its stories.
+    fallbackFeedUrl: "https://news.google.com/rss/search?q=site:bta.bg+when:2d&hl=bg&gl=BG&ceid=BG:bg",
   },
   {
     id: "darik",

@@ -10,6 +10,8 @@ export interface NewsSource {
   shortName: string;
   color: string;
   feedUrl: string;
+  /** Tried when feedUrl cannot be fetched or parsed. */
+  fallbackFeedUrl?: string;
 }
 
 export interface NewsItem {
