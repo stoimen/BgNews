@@ -129,6 +129,19 @@ const categoryLabels = (value: XmlNode) => {
   return labels.length ? { rssCategories: labels } : {};
 };
 
+/**
+ * Google News search feeds append " - <outlet>" to titles and repeat the title as the
+ * description; strip both so fallback items look like the outlet's own feed.
+ */
+const cleanGoogleNewsItem = (item: FeedItem, rawItem: XmlObject): FeedItem => {
+  const outlet = stripHtml(rawItem.source);
+  if (!outlet) return item;
+  const suffix = ` - ${outlet}`;
+  const title = item.title.endsWith(suffix) ? item.title.slice(0, -suffix.length).trim() : item.title;
+  const summary = item.summary.startsWith(title) ? "" : item.summary;
+  return { ...item, title, summary };
+};
+
 export const mapFeed = (xml: string, source: NewsSource): FeedItem[] => {
   const feed = parser.parse(xml) as XmlObject;
   const atomFeed = feed.feed;
@@ -163,7 +176,7 @@ export const mapFeed = (xml: string, source: NewsSource): FeedItem[] => {
     .filter(isRecord)
     .map((item): FeedItem => {
       const link = textOf(item.link);
-      return {
+      const mapped: FeedItem = {
         id: textOf(item.guid) || link,
         title: stripHtml(item.title),
         summary: stripHtml(item.description ?? item["content:encoded"] ?? ""),
@@ -173,6 +186,7 @@ export const mapFeed = (xml: string, source: NewsSource): FeedItem[] => {
         imageUrl: mediaImage(item),
         ...categoryLabels(item.category ?? item["dc:subject"]),
       };
+      return link.startsWith("https://news.google.com/") ? cleanGoogleNewsItem(mapped, item) : mapped;
     })
     .filter((item) => item.title && item.link && item.pubDate);
 };
@@ -216,32 +230,50 @@ const fetchWithCurl = async (url: string) => {
   return stdout;
 };
 
-const parseSourceXml = (xml: string, source: NewsSource) => {
+const parseSourceXml = (xml: string, source: NewsSource, url: string) => {
   const items = mapFeed(xml, source);
   if (items.length === 0) {
-    throw new Error(`No items parsed from ${source.feedUrl}`);
+    throw new Error(`No items parsed from ${url}`);
   }
 
   return items;
 };
 
-const fetchSource = async (source: NewsSource): Promise<FeedItem[]> => {
+const fetchFeedUrl = async (source: NewsSource, url: string): Promise<FeedItem[]> => {
   let firstError: unknown;
 
   try {
-    const response = await fetchWithTimeout(source.feedUrl);
+    const response = await fetchWithTimeout(url);
     if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
-    return parseSourceXml(await response.text(), source);
+    return parseSourceXml(await response.text(), source, url);
   } catch (error) {
     firstError = error;
   }
 
   try {
-    return parseSourceXml(await fetchWithCurl(source.feedUrl), source);
+    return parseSourceXml(await fetchWithCurl(url), source, url);
   } catch (error) {
     const primaryMessage = errorMessage(firstError);
     const fallbackMessage = errorMessage(error);
     throw new Error(`Fetch failed: ${primaryMessage}; curl fallback failed: ${fallbackMessage}`, { cause: error });
+  }
+};
+
+export const fetchSource = async (
+  source: NewsSource,
+  fetchUrl: (source: NewsSource, url: string) => Promise<FeedItem[]> = fetchFeedUrl,
+): Promise<FeedItem[]> => {
+  try {
+    return await fetchUrl(source, source.feedUrl);
+  } catch (error) {
+    if (!source.fallbackFeedUrl) throw error;
+    try {
+      return await fetchUrl(source, source.fallbackFeedUrl);
+    } catch (fallbackError) {
+      throw new Error(`${errorMessage(error)}; fallback feed failed: ${errorMessage(fallbackError)}`, {
+        cause: fallbackError,
+      });
+    }
   }
 };
 
@@ -286,7 +318,7 @@ export const mergeSourceResults = (
 
 export const generateNews = async () => {
   const previousPayload = await readPreviousPayload();
-  const settled = await Promise.allSettled(sources.map(fetchSource));
+  const settled = await Promise.allSettled(sources.map((source) => fetchSource(source)));
   const { errors, items, warnings } = mergeSourceResults(settled, previousPayload);
 
   items.sort((a, b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime());
