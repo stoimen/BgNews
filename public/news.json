@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:39:42.146Z",
+  "generatedAt": "2026-12-13T01:29:45.455Z",
   "sources": [
     {
       "id": "boulevard",
@@ -59,6 +59,126 @@
   ],
   "items": [
     {
+      "id": "https://bntnews.bg/news/za-parvi-pat-ot-blizo-150-godini-ciklon-vrahletya-maldivite-hilyadi-zhiteli-i-stotici-turisti-byaha-evakuirani-1427295news.html",
+      "title": "За първи път от близо 150 години: Циклон връхлетя Малдивите, хиляди жители и стотици туристи бяха евакуирани",
+      "summary": "Циклонът \"Каани\" връхлетя Малдивите, като предизвика наводнения и материални щети, но няма съобщения за човешки жертви. Това е първият циклон, преминал пряко през туристическия архипелаг в Индийския о...",
+      "link": "https://bntnews.bg/news/za-parvi-pat-ot-blizo-150-godini-ciklon-vrahletya-maldivite-hilyadi-zhiteli-i-stotici-turisti-byaha-evakuirani-1427295news.html",
+      "pubDate": "2026-12-12T21:09:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1427/c4f0cfab2a271725c1a47c94ae269768.jpg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/za-parvi-pat-ot-blizo-150-godini-ciklon-vrahletya-maldivite-hilyadi-zhiteli-i-stotici-turisti-byaha-evakuirani-1427295news.html",
+      "importance": 29
+    },
+    {
+      "id": "https://bntnews.bg/news/elen-popadna-v-ledena-klopka-v-ezero-krai-ruse-1427286news.html",
+      "title": "Елен попадна в ледена клопка в езеро край Русе",
+      "summary": "Спасиха елен пропаднал в леден капан във водите на езерото край село Николово. Екипи на пожарната в Русе и местното ловно стопанство проведоха спасителна операция за извеждане на животното от водата. ...",
+      "link": "https://bntnews.bg/news/elen-popadna-v-ledena-klopka-v-ezero-krai-ruse-1427286news.html",
+      "pubDate": "2026-12-12T20:39:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1427/981535dc7d7469c119adf42a253ac30f.jpeg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/regioni/ruse/shtastliva-razvryzka-spasiha-elen-propadnal-vyv-vodite-na-ezero-kraj-ruse-video-2474537",
+      "importance": 76
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-foreign-country/130-hilyadi-dushi-protestiraha-sreshtu-alternativa-za-germaniya",
+      "title": "130 хиляди души протестираха срещу \"Алтернатива за Германия\"",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-foreign-country/130-hilyadi-dushi-protestiraha-sreshtu-alternativa-za-germaniya",
+      "pubDate": "2026-12-12T20:30:29.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/752ef897-4d7f-4ed2-a2b4-ca832652bc48.jpeg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/izboryt-na-pyrviia-premier-ot-krajnodiasna-partiia-izvede-hiliadi-na-protest-v-germaniia-2474548",
+      "importance": 60
+    },
+    {
+      "id": "https://bntnews.bg/news/da-balgariya-se-vklyuchva-v-kampaniya-za-postradalite-pri-eksploziite-v-sarbiya-1427293news.html",
+      "title": "\"Да, България\" се включва в кампания за пострадалите при експлозиите в Сърбия",
+      "summary": "Ръководството на \"Да, България\" ще се включи в кампания за събиране на средства за пострадалите при експлозии във военен завод в Сърбия. Това обяви съпредседателят на \"Да, България\" и депутат от \"Демо...",
+      "link": "https://bntnews.bg/news/da-balgariya-se-vklyuchva-v-kampaniya-za-postradalite-pri-eksploziite-v-sarbiya-1427293news.html",
+      "pubDate": "2026-12-12T20:17:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1427/6bd1d4419416f9c5a4b6202993e7391f.JPG",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/da-balgariya-se-vklyuchva-v-kampaniya-za-postradalite-pri-eksploziite-v-sarbiya-1427293news.html",
+      "importance": 28
+    },
+    {
+      "id": "https://dariknews.bg/novini/bylgariia/levski-nastoiava-za-sluzhebna-pobeda-sreshtu-marsiliia-klubyt-osporva-reshenieto-na-uefa-2474550",
+      "title": "„Левски“ настоява за служебна победа срещу „Марсилия“: Клубът оспорва решението на УЕФА",
+      "summary": "ПФК „Левски“ обжалва решението на УЕФА, с което беше отхвърлена жалбата на клуба за присъждане на служебен резултат от двубоя срещу „Олимпик“ (Марсилия). „Сините“ оспорват и наложената им дисциплинарна мярка от европейската футболна централа. То",
+      "link": "https://dariknews.bg/novini/bylgariia/levski-nastoiava-za-sluzhebna-pobeda-sreshtu-marsiliia-klubyt-osporva-reshenieto-na-uefa-2474550",
+      "pubDate": "2026-12-12T20:15:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51420/51420225/990-552-levski.jpg",
+      "category": "sport",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/levski-nastoiava-za-sluzhebna-pobeda-sreshtu-marsiliia-klubyt-osporva-reshenieto-na-uefa-2474550",
+      "importance": 81
+    },
+    {
+      "id": "https://bntnews.bg/news/ot-ekipa-na-bnt-v-sarbiya-bezsanna-nosht-ochakvat-v-grad-barich-sled-vzrivovete-snimki-1427288news.html",
+      "title": "От екипа на БНТ в Сърбия: Безсънна нощ очакват в град Барич след взривовете (СНИМКИ)",
+      "summary": "Трагедия в Сърбия с 11 жертви и над 1800 ранени, сред тях и много деца, след като мощни експлозии разтърсиха района на Обреновац, където има военен завод. Апокалиптичните кадри от Барич, които обиколи...",
+      "link": "https://bntnews.bg/news/ot-ekipa-na-bnt-v-sarbiya-bezsanna-nosht-ochakvat-v-grad-barich-sled-vzrivovete-snimki-1427288news.html",
+      "pubDate": "2026-12-12T20:05:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1427/93a5016929afc7dc72142114f91cff3d.jpeg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/tragediia-v-syrbiia-moshtni-eksplozii-raztyrsiha-zavod-v-barich-ima-zhertvi-i-nad-1700-raneni-videosnimki-2474522",
+      "importance": 59
+    },
+    {
+      "id": "https://bntnews.bg/news/belgiyskiyat-premier-bart-de-vever-podade-ostavka-1427289news.html",
+      "title": "Белгийският премиер Барт де Вевер подаде оставка",
+      "summary": "Белгийският премиер Барт де Вевер подаде оставка след провалени преговори за бюджета за следващата година. Разпада на петпартийната коалиция задълбочава съществуващата от месеци политическа криза. П...",
+      "link": "https://bntnews.bg/news/belgiyskiyat-premier-bart-de-vever-podade-ostavka-1427289news.html",
+      "pubDate": "2026-12-12T19:53:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1427/d1bf959d99c8ce50c4a326abbc51e2f7.jpg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/belgiyskiyat-premier-bart-de-vever-podade-ostavka-1427289news.html",
+      "importance": 75
+    },
+    {
+      "id": "https://dariknews.bg/novini/sviat/sblysyci-i-vodni-orydiia-v-rim-po-vreme-na-protest-sreshtu-pravitelstvoto-2474549",
+      "title": "Сблъсъци и водни оръдия в Рим по време на протест срещу правителството",
+      "summary": "Полицията използва водни оръдия, за да се опита да разпръсне младежи с качулки в централната част на Рим днес, след като се стигна до сблъсъци по време на протест за разходите за живот, предаде Ройтерс. Полицията за борба с масовите безредици, оборудва",
+      "link": "https://dariknews.bg/novini/sviat/sblysyci-i-vodni-orydiia-v-rim-po-vreme-na-protest-sreshtu-pravitelstvoto-2474549",
+      "pubDate": "2026-12-12T19:52:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51428/51428643/990-552-policiia-rim-protest.jpg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/sblysyci-i-vodni-orydiia-v-rim-po-vreme-na-protest-sreshtu-pravitelstvoto-2474549",
+      "importance": 27
+    },
+    {
+      "id": "https://bntnews.bg/news/270-evro-za-izkustvena-elha-kakvi-sa-cenite-na-kolednite-dravcheta-v-sofiya-i-ruse-1427244news.html",
+      "title": "270 евро за изкуствена елха: Какви са цените на коледните дръвчета в София и Русе",
+      "summary": "270 евро за изкуствена елха. Толкова струва в един от магазините в столицата, които провери екип на БНТ. Колко ще платим тази Коледа за естествено борче и колко за изкуствено – сравняваме цените в Соф...",
+      "link": "https://bntnews.bg/news/270-evro-za-izkustvena-elha-kakvi-sa-cenite-na-kolednite-dravcheta-v-sofiya-i-ruse-1427244news.html",
+      "pubDate": "2026-12-12T19:41:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1427/78c883edda417d4756a398548e56bf1d.jpeg",
+      "category": "economy",
+      "storyId": "bnt:https://bntnews.bg/news/270-evro-za-izkustvena-elha-kakvi-sa-cenite-na-kolednite-dravcheta-v-sofiya-i-ruse-1427244news.html",
+      "importance": 26
+    },
+    {
+      "id": "https://bntnews.bg/news/vasil-terziev-rabotim-za-razshiryavane-na-obhvata-na-mehaniziranoto-pochistvane-na-trotoarite-v-sofiya-1427291news.html",
+      "title": "Васил Терзиев: Работим за разширяване на обхвата на механизираното почистване на тротоарите в София",
+      "summary": "Работим за разширяване на обхвата на механизираното почистване на тротоарите, написа кметът на София Васил Терзиев в профила си във Фейсбук. Имаме още много работа по осигуряването на безопасно придв...",
+      "link": "https://bntnews.bg/news/vasil-terziev-rabotim-za-razshiryavane-na-obhvata-na-mehaniziranoto-pochistvane-na-trotoarite-v-sofiya-1427291news.html",
+      "pubDate": "2026-12-12T19:34:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://bntnews.bg/f/news/m/1427/a9233a9a4215b6c4f3d9db66981c5bed.jpeg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/regioni/sofiia/vasil-terziev-promeniame-organizaciiata-za-snegopochistvaneto-v-sofiia-2474547",
+      "importance": 59
+    },
+    {
       "id": "http://nova.bg/news/view/2026/12/12/562730/",
       "title": "„Левски“ ще обжалва решението на УЕФА да отхвърли искането на „сините“ за присъждане на служебна победа срещу Олимпик Марсилия",
       "summary": "Ръководството ще търси правата си чрез обжалване на постановеното решение",
@@ -67,20 +187,32 @@
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x188_1692282867.jpg",
       "category": "sport",
-      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50337",
-      "importance": 78
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/levski-nastoiava-za-sluzhebna-pobeda-sreshtu-marsiliia-klubyt-osporva-reshenieto-na-uefa-2474550",
+      "importance": 81
     },
     {
-      "id": "https://www.segabg.com/hot/category-technologies/nasa-vuzstanovi-vruzkata-voyadzher-1",
-      "title": "НАСА възстанови връзката с \"Вояджер 1\"",
+      "id": "https://www.segabg.com/hot/category-technologies/nasa-vuzstanovi-vruzkata-voyadzhur-1",
+      "title": "НАСА възстанови връзката с \"Вояджър 1\"",
       "summary": "",
-      "link": "https://www.segabg.com/hot/category-technologies/nasa-vuzstanovi-vruzkata-voyadzher-1",
+      "link": "https://www.segabg.com/hot/category-technologies/nasa-vuzstanovi-vruzkata-voyadzhur-1",
       "pubDate": "2026-12-12T19:22:34.000Z",
       "sourceId": "sega",
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/voyadzhur.jpeg",
       "category": "science",
-      "storyId": "sega:https://www.segabg.com/hot/category-technologies/nasa-vuzstanovi-vruzkata-voyadzher-1",
-      "importance": 31
+      "storyId": "sega:https://www.segabg.com/hot/category-technologies/nasa-vuzstanovi-vruzkata-voyadzhur-1",
+      "importance": 21
+    },
+    {
+      "id": "https://dariknews.bg/novini/sviat/izboryt-na-pyrviia-premier-ot-krajnodiasna-partiia-izvede-hiliadi-na-protest-v-germaniia-2474548",
+      "title": "Изборът на първия премиер от крайнодясна партия изведе хиляди на протест в Германия",
+      "summary": "Хиляди хора протестираха в цяла Германия днес – дни, след избирането на първия премиер от крайнодясна партия след нацистката епоха, съобщиха организаторите, цитирани от Асошиейтед прес. Улрих Зигмунд,",
+      "link": "https://dariknews.bg/novini/sviat/izboryt-na-pyrviia-premier-ot-krajnodiasna-partiia-izvede-hiliadi-na-protest-v-germaniia-2474548",
+      "pubDate": "2026-12-12T19:22:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51428/51428634/990-552-hora-uchastvat-v-protest.jpg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/izboryt-na-pyrviia-premier-ot-krajnodiasna-partiia-izvede-hiliadi-na-protest-v-germaniia-2474548",
+      "importance": 60
     },
     {
       "id": "https://bntnews.bg/news/poveche-slance-no-i-raioni-s-magli-i-slabi-valezhi-prez-novata-sedmica-1427282news.html",
@@ -92,7 +224,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/5d2bddb27da60ad5617cc2db52870574.JPG",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/valezhite-v-zapadna-i-centralna-bylgariia-spirat-387-mashini-obrabotvat-republikanskite-pytishta-2474533",
-      "importance": 67
+      "importance": 57
     },
     {
       "id": "https://bntnews.bg/news/balgarskata-koleda-pomaga-na-boyan-koito-se-bori-s-detska-cerebralna-paraliza-1427242news.html",
@@ -104,7 +236,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/eb8f34b7a2ca075c505a5f556326492a.jpeg",
       "category": "science",
       "storyId": "bnt:https://bntnews.bg/news/balgarskata-koleda-pomaga-na-boyan-koito-se-bori-s-detska-cerebralna-paraliza-1427242news.html",
-      "importance": 32
+      "importance": 22
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562728/",
@@ -114,9 +246,9 @@
       "pubDate": "2026-12-12T18:52:56.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797101928.jpg",
-      "category": "economy",
-      "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/premierut-na-belgiya-pak-podade-ostavka",
-      "importance": 65
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/belgiyskiyat-premier-bart-de-vever-podade-ostavka-1427289news.html",
+      "importance": 75
     },
     {
       "id": "https://bntnews.bg/news/nasilie-i-strah-vav-vazpitatelnoto-uchilishte-v-s-podem-deca-v-kapana-na-instituciyata-1427249news.html",
@@ -128,7 +260,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/d711164ea121764ba9b1acedf80cb6a5.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/nasilie-i-strah-vav-vazpitatelnoto-uchilishte-v-s-podem-deca-v-kapana-na-instituciyata-1427249news.html",
-      "importance": 35
+      "importance": 26
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562723/",
@@ -140,7 +272,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797101208.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562723/",
-      "importance": 35
+      "importance": 25
     },
     {
       "id": "https://bntnews.bg/news/mnogo-firmi-planirat-sakrashteniya-na-sluzhiteli-prez-sledvashtata-godina-1427239news.html",
@@ -152,7 +284,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/d7294876c180347fc4af055b19d232e4.jpeg",
       "category": "economy",
       "storyId": "bnt:https://bntnews.bg/news/mnogo-firmi-planirat-sakrashteniya-na-sluzhiteli-prez-sledvashtata-godina-1427239news.html",
-      "importance": 34
+      "importance": 24
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562725/",
@@ -164,7 +296,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797100922.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562725/",
-      "importance": 34
+      "importance": 25
     },
     {
       "id": "https://bntnews.bg/news/sled-padnaliya-snyag-za-5-chasa-na-telefon-112-sa-podadeni-328-signala-1427280news.html",
@@ -176,7 +308,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/7c6b5555dbcb15c89b9f1a9727e4151c.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/sled-padnaliya-snyag-za-5-chasa-na-telefon-112-sa-podadeni-328-signala-1427280news.html",
-      "importance": 35
+      "importance": 25
     },
     {
       "id": "https://dariknews.bg/regioni/sofiia/vasil-terziev-promeniame-organizaciiata-za-snegopochistvaneto-v-sofiia-2474547",
@@ -188,7 +320,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51427/51427376/990-552-vasil-terziev.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/sofiia/vasil-terziev-promeniame-organizaciiata-za-snegopochistvaneto-v-sofiia-2474547",
-      "importance": 35
+      "importance": 59
     },
     {
       "id": "https://bntnews.bg/news/ot-sofiya-do-belgrad-sledite-na-izgonen-ruski-diplomat-vodyat-kam-sarbiya-1427272news.html",
@@ -200,7 +332,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/7891a3cd9480cf98d508a4bd6e70bc76.png",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/ot-sofiya-do-belgrad-sledite-na-izgonen-ruski-diplomat-vodyat-kam-sarbiya-1427272news.html",
-      "importance": 34
+      "importance": 25
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562724/",
@@ -223,8 +355,8 @@
       "sourceId": "sega",
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/11/ad1e1139-38da-4bdc-9c88-74ceb0d89272.jpeg",
       "category": "sport",
-      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50337",
-      "importance": 78
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/levski-nastoiava-za-sluzhebna-pobeda-sreshtu-marsiliia-klubyt-osporva-reshenieto-na-uefa-2474550",
+      "importance": 81
     },
     {
       "id": "https://bntnews.bg/news/specialno-kakvo-se-krie-zad-vzriva-v-sarbiya-–-pred-bnt-govori-ekspertat-po-otbrana-i-sigurnost-ivan-miletich-1427259news.html",
@@ -236,7 +368,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/4f189cb4a750e671cdf8897d950c0ec6.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/specialno-kakvo-se-krie-zad-vzriva-v-sarbiya-–-pred-bnt-govori-ekspertat-po-otbrana-i-sigurnost-ivan-miletich-1427259news.html",
-      "importance": 34
+      "importance": 25
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562722/",
@@ -260,7 +392,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797098634.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562616/",
-      "importance": 33
+      "importance": 24
     },
     {
       "id": "https://bntnews.bg/news/beshe-kato-bomba-za-tragediyata-v-sarbiya-–-razkazi-na-oceleli-ot-moshtnite-eksplozii-i-hronologiyata-na-incidenta-1427271news.html",
@@ -271,8 +403,8 @@
       "sourceId": "bnt",
       "imageUrl": "https://bntnews.bg/f/news/m/1427/6f046852f3844df1230ad4fec5e5e69a.jpg",
       "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/beshe-kato-bomba-za-tragediyata-v-sarbiya-–-razkazi-na-oceleli-ot-moshtnite-eksplozii-i-hronologiyata-na-incidenta-1427271news.html",
-      "importance": 34
+      "storyId": "darik:https://dariknews.bg/novini/sviat/tragediia-v-syrbiia-moshtni-eksplozii-raztyrsiha-zavod-v-barich-ima-zhertvi-i-nad-1700-raneni-videosnimki-2474522",
+      "importance": 59
     },
     {
       "id": "https://bntnews.bg/news/masova-antipravitelstvena-demonstraciya-v-rim-1427275news.html",
@@ -284,7 +416,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/664bbfaa2af111782939e9e34003017a.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/masova-antipravitelstvena-demonstraciya-v-rim-1427275news.html",
-      "importance": 33
+      "importance": 25
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/trump-pritiska-zelenski-za-burz-mir-rusiya",
@@ -296,19 +428,19 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2025/04/photo_2025-04-26_12-49-51.jpg",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/trump-pritiska-zelenski-za-burz-mir-rusiya",
-      "importance": 32
+      "importance": 23
     },
     {
       "id": "https://bntnews.bg/news/toplofikaciya-sofiya-na-raba-avarii-dalgove-i-signali-za-zloupotrebi-1427269news.html",
       "title": "\"Топлофикация София\" на ръба: аварии, дългове и сигнали за злоупотреби",
-      "summary": "Защо София остава без парно и топла вода. Кой и как ще спаси дружеството от авариите и дълговете?",
+      "summary": "Защо София остава без парно и топла вода? Кой и как ще спаси дружеството от авариите и дълговете?",
       "link": "https://bntnews.bg/news/toplofikaciya-sofiya-na-raba-avarii-dalgove-i-signali-za-zloupotrebi-1427269news.html",
       "pubDate": "2026-12-12T17:46:00.000Z",
       "sourceId": "bnt",
       "imageUrl": "https://bntnews.bg/f/news/m/1427/03c25a5d8c2c879ddc3a50cde3ca03f4.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/toplofikaciya-sofiya-na-raba-avarii-dalgove-i-signali-za-zloupotrebi-1427269news.html",
-      "importance": 33
+      "importance": 24
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50337",
@@ -319,8 +451,8 @@
       "sourceId": "boulevard",
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjgyODAxLCJwdXIiOiJibG9iX2lkIn19--c953d48db3e956e807d7f95d57c6049680812bc7/%D0%BC%D0%B0%D1%80%D1%81%D0%B8%D0%BB%D0%B8%D1%8F%20%D1%84%D0%B5%D0%BD%D0%BE%D0%B2%D0%B5%20%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%20.png",
       "category": "sport",
-      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50337",
-      "importance": 78
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/levski-nastoiava-za-sluzhebna-pobeda-sreshtu-marsiliia-klubyt-osporva-reshenieto-na-uefa-2474550",
+      "importance": 81
     },
     {
       "id": "https://bntnews.bg/news/pred-primirie-za-praznicite-v-ukraina-1427274news.html",
@@ -332,7 +464,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/fcd33bdecd363a7d5620d2460c722b75.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/pred-primirie-za-praznicite-v-ukraina-1427274news.html",
-      "importance": 33
+      "importance": 24
     },
     {
       "id": "https://bntnews.bg/news/v-podkrepa-na-balgarskata-koleda-skiori-oblecheni-kato-dyado-koleda-se-vklyuchiha-v-iniciativata-ot-bansko-1427248news.html",
@@ -344,7 +476,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/47e9aac8afc5a7e21d2c4b3e4d294211.jpeg",
       "category": "culture",
       "storyId": "bnt:https://bntnews.bg/news/v-podkrepa-na-balgarskata-koleda-skiori-oblecheni-kato-dyado-koleda-se-vklyuchiha-v-iniciativata-ot-bansko-1427248news.html",
-      "importance": 27
+      "importance": 18
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562721/",
@@ -354,9 +486,9 @@
       "pubDate": "2026-12-12T17:36:11.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1795101016.jpg",
-      "category": "bulgaria",
+      "category": "economy",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562721/",
-      "importance": 32
+      "importance": 23
     },
     {
       "id": "https://bntnews.bg/news/asen-hristov-erm-zapad-nyama-opasnost-sofiya-da-ostane-bez-tok-no-horata-tryabva-da-vklyuchvat-uredite-posledovatelno-1427258news.html",
@@ -368,7 +500,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/a8926cca6a5003fb95d835bbc7d88765.jpeg",
       "category": "economy",
       "storyId": "bnt:https://bntnews.bg/news/asen-hristov-erm-zapad-nyama-opasnost-sofiya-da-ostane-bez-tok-no-horata-tryabva-da-vklyuchvat-uredite-posledovatelno-1427258news.html",
-      "importance": 31
+      "importance": 22
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562653/",
@@ -380,7 +512,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797096249.jpg",
       "category": "culture",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562653/",
-      "importance": 25
+      "importance": 17
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/evropeyskite-chinovnici-si-vdigat-zaplatite-zadna-data",
@@ -392,7 +524,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2024/06/9649455.jpg",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/evropeyskite-chinovnici-si-vdigat-zaplatite-zadna-data",
-      "importance": 30
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/ot-ekipa-na-bnt-v-sarbiya-adat-v-barich-–-11-zhertvi-nad-1800-raneni-i-strah-ot-novi-vzrivove-1427264news.html",
@@ -404,7 +536,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/bd583c34e74fec3b3144b5dfb0d5181f.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/ot-ekipa-na-bnt-v-sarbiya-adat-v-barich-–-11-zhertvi-nad-1800-raneni-i-strah-ot-novi-vzrivove-1427264news.html",
-      "importance": 31
+      "importance": 23
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/ribarski-prodylzhavame-promianata-ne-sme-preosmislili-podkrepata-si-kym-vasil-terziev-2474542",
@@ -416,7 +548,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/50787/50787088/990-552-radoslav-ribarski.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/ribarski-prodylzhavame-promianata-ne-sme-preosmislili-podkrepata-si-kym-vasil-terziev-2474542",
-      "importance": 64
+      "importance": 56
     },
     {
       "id": "https://www.segabg.com/hot/category-sport/malena-zamfirova-startira-otnovo-9-meseca-sled-tezhkiya-incident",
@@ -428,7 +560,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/malena.jpg",
       "category": "sport",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50327",
-      "importance": 57
+      "importance": 49
     },
     {
       "id": "https://bntnews.bg/news/todor-jikov-pb-ne-byahme-gotovi-za-evroto-sega-tryabva-da-varnem-publichnite-finansi-v-normalniya-kolovoz-1427262news.html",
@@ -440,7 +572,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/620bd6106338dc3faaf867e5984a6efd.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/todor-jikov-pb-ne-byahme-gotovi-za-evroto-sega-tryabva-da-varnem-publichnite-finansi-v-normalniya-kolovoz-1427262news.html",
-      "importance": 31
+      "importance": 23
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562717/",
@@ -452,7 +584,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797094404.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/ribarski-prodylzhavame-promianata-ne-sme-preosmislili-podkrepata-si-kym-vasil-terziev-2474542",
-      "importance": 64
+      "importance": 56
     },
     {
       "id": "https://bntnews.bg/news/balgarskiyat-poslanik-v-sarbiya-zhertvite-na-vzrivovete-mozhe-da-se-uvelichat-1427263news.html",
@@ -464,7 +596,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/bf5513d8027f7da03776c3f0dc27d746.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/balgarskiyat-poslanik-v-sarbiya-zhertvite-na-vzrivovete-mozhe-da-se-uvelichat-1427263news.html",
-      "importance": 31
+      "importance": 23
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562719/",
@@ -476,7 +608,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797093282.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562719/",
-      "importance": 30
+      "importance": 23
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562720/",
@@ -487,8 +619,8 @@
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1783365687.jpg",
       "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/bylgariia-predlozhi-da-transportira-i-lekuva-raneni-pri-eksploziite-v-syrbiia-2474526",
-      "importance": 95
+      "storyId": "darik:https://dariknews.bg/novini/sviat/syrbiia-obiavi-tridneven-traur-sled-opustoshitelnite-eksplozii-vyv-voenen-zavod-2474541",
+      "importance": 55
     },
     {
       "id": "https://bntnews.bg/news/petar-petrov-vazrazhdane-podoziram-che-toplofikaciya-umishleno-se-vodi-kam-falit-za-da-bade-dadena-na-koncesiya-1427252news.html",
@@ -500,7 +632,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/c44df8969f8279331149e2c39b72c53f.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/petar-petrov-vazrazhdane-podoziram-che-toplofikaciya-umishleno-se-vodi-kam-falit-za-da-bade-dadena-na-koncesiya-1427252news.html",
-      "importance": 31
+      "importance": 23
     },
     {
       "id": "https://www.segabg.com/hot/category-technologies/velikobritaniya-zatvarya-socialnite-mrezhi-za-deca",
@@ -512,7 +644,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/mobile-phone-smartphone-keyboard-1917737.jpg",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/hot/category-technologies/velikobritaniya-zatvarya-socialnite-mrezhi-za-deca",
-      "importance": 29
+      "importance": 22
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562718/",
@@ -524,7 +656,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797092673.JPG",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562718/",
-      "importance": 30
+      "importance": 22
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562715/",
@@ -536,7 +668,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797089965.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562715/",
-      "importance": 30
+      "importance": 22
     },
     {
       "id": "https://dariknews.bg/novini/sviat/syrbiia-obiavi-tridneven-traur-sled-opustoshitelnite-eksplozii-vyv-voenen-zavod-2474541",
@@ -547,8 +679,8 @@
       "sourceId": "darik",
       "imageUrl": "https://m.netinfo.bg/media/images/48489/48489215/990-552-nacionalen-traur.jpg",
       "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/bylgariia-predlozhi-da-transportira-i-lekuva-raneni-pri-eksploziite-v-syrbiia-2474526",
-      "importance": 95
+      "storyId": "darik:https://dariknews.bg/novini/sviat/syrbiia-obiavi-tridneven-traur-sled-opustoshitelnite-eksplozii-vyv-voenen-zavod-2474541",
+      "importance": 55
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562716/",
@@ -560,7 +692,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797091329.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562716/",
-      "importance": 29
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/snyag-zatrupva-dyulinskiya-prohod-patyat-nyama-da-se-pochistva-1427260news.html",
@@ -572,7 +704,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/273d1c055a69bb6886a2ad641b7a7591.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/snyag-zatrupva-dyulinskiya-prohod-patyat-nyama-da-se-pochistva-1427260news.html",
-      "importance": 30
+      "importance": 23
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50336",
@@ -584,7 +716,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjczOTQsInB1ciI6ImJsb2JfaWQifX0=--93db22b656d8952bc3e6ca50a6a15777b432ba77/%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80_%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2_-_%D0%90%D0%BA%D0%B0%D0%BF%D1%83%D0%BB%D0%BA%D0%BE_.jpg",
       "category": "sport",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50336",
-      "importance": 23
+      "importance": 16
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50335",
@@ -596,7 +728,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjUxMTMsInB1ciI6ImJsb2JfaWQifX0=--eec66323883a4ad73069038948a5bc88dc69eb06/%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D0%B0_%D0%97%D0%B0%D0%BC%D1%84%D0%B8%D1%80%D0%BE%D0%B2%D0%B0_.jpg",
       "category": "bulgaria",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50335",
-      "importance": 28
+      "importance": 21
     },
     {
       "id": "https://dariknews.bg/regioni/sofiia/severnata-skorostna-tangenta-be-zatvorena-zaradi-katastrofiral-kamion-2474540",
@@ -608,7 +740,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51403/51403968/990-552-policiia.jpg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/regioni/sofiia/severnata-skorostna-tangenta-be-zatvorena-zaradi-katastrofiral-kamion-2474540",
-      "importance": 58
+      "importance": 51
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562713/",
@@ -618,9 +750,9 @@
       "pubDate": "2026-12-12T15:22:15.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797088838.jpg",
-      "category": "bulgaria",
+      "category": "culture",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562713/",
-      "importance": 28
+      "importance": 15
     },
     {
       "id": "https://bntnews.bg/news/blizo-30-sm-e-novata-snezhna-pokrivka-v-smolyansko-nad-40-mashini-chistyat-patishtata-v-oblastta-1427251news.html",
@@ -632,7 +764,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/406a3d21581b91978c796886c70d4c51.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/valezhite-v-zapadna-i-centralna-bylgariia-spirat-387-mashini-obrabotvat-republikanskite-pytishta-2474533",
-      "importance": 67
+      "importance": 57
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562712/",
@@ -644,7 +776,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797089229.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562712/",
-      "importance": 28
+      "importance": 21
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/15-zaginaha-i-1772-sa-raneni-pri-eksplozii-vuv-voenen-zavod-kray-belgrad",
@@ -655,8 +787,8 @@
       "sourceId": "sega",
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/hztwi5ixwaaj2wg.jpeg",
       "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/bylgariia-predlozhi-da-transportira-i-lekuva-raneni-pri-eksploziite-v-syrbiia-2474526",
-      "importance": 95
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50332",
+      "importance": 53
     },
     {
       "id": "https://bntnews.bg/news/zapochna-prodazhbata-na-bileti-za-patuvaniyata-s-dyado-koleda-v-rodopite-1427268news.html",
@@ -668,7 +800,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/f0b0d193daca3b73995797f929804319.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/zapochna-prodazhbata-na-bileti-za-patuvaniyata-s-dyado-koleda-v-rodopite-1427268news.html",
-      "importance": 29
+      "importance": 22
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/bylgariia-izrazi-syprichastnost-sys-syrbiia-sled-tragediiata-kraj-obrenovac-2474539",
@@ -678,9 +810,9 @@
       "pubDate": "2026-12-12T15:03:00.000Z",
       "sourceId": "darik",
       "imageUrl": "https://m.netinfo.bg/media/images/51414/51414908/990-552-mihaela-docova.jpg",
-      "category": "world",
+      "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/bylgariia-izrazi-syprichastnost-sys-syrbiia-sled-tragediiata-kraj-obrenovac-2474539",
-      "importance": 77
+      "importance": 70
     },
     {
       "id": "https://www.economic.bg/bg/a/view/samo-dve-letishta-v-es-sa-s-pet-zvezdi-ot-skytrax",
@@ -692,7 +824,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157317/narrow_image/guy-near-airline-schedule-depositphotos-52587103-l.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/samo-dve-letishta-v-es-sa-s-pet-zvezdi-ot-skytrax",
-      "importance": 30
+      "importance": 23
     },
     {
       "id": "https://bntnews.bg/news/ogranicheno-e-dvizhenieto-po-severnata-skorostna-tangenta-kam-kalotina-zaradi-katastrofiral-kamion-1427246news.html",
@@ -704,7 +836,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/a6abc5d561e2c9e52024ef145de5bae9.JPG",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/regioni/sofiia/severnata-skorostna-tangenta-be-zatvorena-zaradi-katastrofiral-kamion-2474540",
-      "importance": 58
+      "importance": 51
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562711/",
@@ -716,7 +848,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797087183.jpg",
       "category": "incidents",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562711/",
-      "importance": 24
+      "importance": 18
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562708/",
@@ -728,7 +860,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797086951.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562708/",
-      "importance": 27
+      "importance": 21
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50334",
@@ -740,7 +872,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg3Nzk5LCJwdXIiOiJibG9iX2lkIn19--a1e59b32a195d108378502a91c7c253d5dea256b/%D1%84%D0%BE%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B5%D0%BD%D1%87%D0%BE%20%D0%BA%D0%B8%D1%80%D1%8F%D0%B7%D0%BE%D0%B2%20.jpg",
       "category": "culture",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50334",
-      "importance": 52
+      "importance": 46
     },
     {
       "id": "https://dariknews.bg/regioni/ruse/shtastliva-razvryzka-spasiha-elen-propadnal-vyv-vodite-na-ezero-kraj-ruse-video-2474537",
@@ -752,7 +884,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/50322/50322414/990-552-elen.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/ruse/shtastliva-razvryzka-spasiha-elen-propadnal-vyv-vodite-na-ezero-kraj-ruse-video-2474537",
-      "importance": 60
+      "importance": 76
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562710/",
@@ -762,9 +894,9 @@
       "pubDate": "2026-12-12T14:27:28.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796719656.jpeg",
-      "category": "world",
+      "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/bylgariia-izrazi-syprichastnost-sys-syrbiia-sled-tragediiata-kraj-obrenovac-2474539",
-      "importance": 77
+      "importance": 70
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/premierut-na-belgiya-pak-podade-ostavka",
@@ -774,9 +906,9 @@
       "pubDate": "2026-12-12T14:26:03.000Z",
       "sourceId": "sega",
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/bart_de_veer.jpg",
-      "category": "economy",
-      "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/premierut-na-belgiya-pak-podade-ostavka",
-      "importance": 65
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/belgiyskiyat-premier-bart-de-vever-podade-ostavka-1427289news.html",
+      "importance": 75
     },
     {
       "id": "https://bntnews.bg/news/specakciya-na-sdvr-za-protivodeistvie-na-detskata-prestapnost-1427243news.html",
@@ -788,7 +920,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/0a6a50730325b2a1d70a3072f350e55b.JPG",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/regioni/sofiia/sdvr-provede-specializirana-policejska-operaciia-po-liniia-detska-prestypnost-2474536",
-      "importance": 57
+      "importance": 51
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50333",
@@ -797,10 +929,10 @@
       "link": "https://boulevardbulgaria.bg/articles/zam-shef-na-dans-e-osvoboden-sled-signal-za-domashno-nasilie-samo-7-dni-sled-naznachavaneto-si",
       "pubDate": "2026-12-12T14:21:58.000Z",
       "sourceId": "boulevard",
-      "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Njc1ODIsInB1ciI6ImJsb2JfaWQifX0=--4e1225d073467bd98473044ce97d02d0e9a159c4/%D0%9B%D1%8E%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2__%D0%A1%D0%94%D0%92%D0%A0.jpg",
+      "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE2MjU3LCJwdXIiOiJibG9iX2lkIn19--d334ea55241690a602f70df950782f4fb4699c1f/%D0%94%D0%90%D0%9D%D0%A1.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/dni-sled-naznachavaneto-mu-osvobodiha-zamestnik-predsedatelia-na-dans-radoslav-pynchev-2474524",
-      "importance": 86
+      "importance": 70
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562709/",
@@ -812,7 +944,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797084831.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/ruse/shtastliva-razvryzka-spasiha-elen-propadnal-vyv-vodite-na-ezero-kraj-ruse-video-2474537",
-      "importance": 60
+      "importance": 76
     },
     {
       "id": "https://www.segabg.com/hot/category-culture/deystvasht-ministur-kandidatstva-za-durzhavni-pari-film-za-sebe-si",
@@ -824,7 +956,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/iot.jpg",
       "category": "culture",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50334",
-      "importance": 52
+      "importance": 46
     },
     {
       "id": "https://dariknews.bg/regioni/sofiia/sdvr-provede-specializirana-policejska-operaciia-po-liniia-detska-prestypnost-2474536",
@@ -836,7 +968,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/50213/50213297/990-552-sdvr.jpg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/regioni/sofiia/sdvr-provede-specializirana-policejska-operaciia-po-liniia-detska-prestypnost-2474536",
-      "importance": 57
+      "importance": 51
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562706/",
@@ -848,7 +980,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1795810363.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562706/",
-      "importance": 27
+      "importance": 21
     },
     {
       "id": "https://bntnews.bg/news/avariral-kamion-zatrudnyava-dvizhenieto-po-patya-burgas-–-varna-1427240news.html",
@@ -860,7 +992,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/3e92607e80b7ac417c761d9fd4bca800.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/avariral-kamion-zatrudnyava-dvizhenieto-po-patya-burgas-–-varna-1427240news.html",
-      "importance": 27
+      "importance": 21
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562705/",
@@ -872,7 +1004,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797083149.JPG",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562705/",
-      "importance": 26
+      "importance": 20
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562704/",
@@ -884,7 +1016,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797081917.jpg",
       "category": "incidents",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562704/",
-      "importance": 23
+      "importance": 17
     },
     {
       "id": "https://www.economic.bg/bg/a/view/novite-rokzvezdi-strahyt-ot-ai-ataki-izstrelja-akciite-na-kompaniite-za-kibersigurnost",
@@ -896,7 +1028,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157323/narrow_image/cybersecurity-privacy-concept-protect-data-depositphotos-699260860-l.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/novite-rokzvezdi-strahyt-ot-ai-ataki-izstrelja-akciite-na-kompaniite-za-kibersigurnost",
-      "importance": 28
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/patriah-daniil-izrazi-podkrepa-na-vsichki-postradali-ot-vzrivovete-v-sarbiya-1427190news.html",
@@ -908,7 +1040,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/f1ca6bf281798694b4e5d3da5f0955bb.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/patriah-daniil-izrazi-podkrepa-na-vsichki-postradali-ot-vzrivovete-v-sarbiya-1427190news.html",
-      "importance": 26
+      "importance": 20
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562703/",
@@ -920,7 +1052,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797081579.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/vzrivove-v-zavod-za-eksplozivi-v-sarbiya-snimki-1427210news.html",
-      "importance": 58
+      "importance": 52
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562650/",
@@ -932,7 +1064,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797080819.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562650/",
-      "importance": 25
+      "importance": 20
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/valezhite-v-zapadna-i-centralna-bylgariia-spirat-387-mashini-obrabotvat-republikanskite-pytishta-2474533",
@@ -944,7 +1076,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51420/51420792/990-552-sniag-sofiia-zima.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/valezhite-v-zapadna-i-centralna-bylgariia-spirat-387-mashini-obrabotvat-republikanskite-pytishta-2474533",
-      "importance": 67
+      "importance": 57
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/karles-puchdemon-se-zavurna-ispaniya",
@@ -956,7 +1088,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2018/07/carless_0.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/sled-9-godini-v-izgnanie-karles-puchdemon-se-zavarna-v-ispaniya-1427224news.html",
-      "importance": 58
+      "importance": 52
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562702/",
@@ -966,9 +1098,9 @@
       "pubDate": "2026-12-12T12:58:47.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797079004.jpg",
-      "category": "science",
+      "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562702/",
-      "importance": 21
+      "importance": 19
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50332",
@@ -979,8 +1111,8 @@
       "sourceId": "boulevard",
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg3Nzg3LCJwdXIiOiJibG9iX2lkIn19--a3825ed337d61623a8bb07f87f8d80ab8b06f5b1/serbia%20.jpg",
       "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/bylgariia-predlozhi-da-transportira-i-lekuva-raneni-pri-eksploziite-v-syrbiia-2474526",
-      "importance": 95
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50332",
+      "importance": 53
     },
     {
       "id": "https://www.segabg.com/hot/category-economy/hakerska-ataka-zasegna-polovin-milion-klienti-na-ryanair-i-wizz-air",
@@ -992,7 +1124,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2025/08/ryanair-boeing-boeing-737-800-5249631.jpg",
       "category": "economy",
       "storyId": "sega:https://www.segabg.com/hot/category-economy/hakerska-ataka-zasegna-polovin-milion-klienti-na-ryanair-i-wizz-air",
-      "importance": 23
+      "importance": 18
     },
     {
       "id": "https://bntnews.bg/news/ogranichiha-dvizhenieto-na-tirove-po-patya-nesebar-–-varna-prez-obzor-1427234news.html",
@@ -1004,19 +1136,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/73918c196981d26e481aa8235a7b7bc7.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/ogranichiha-dvizhenieto-na-tirove-po-patya-nesebar-–-varna-prez-obzor-1427234news.html",
-      "importance": 25
-    },
-    {
-      "id": "https://dariknews.bg/regioni/blagoevgrad/katastrofa-na-vhoda-na-blagoevgrad-ima-postradali-shofiori-2474532",
-      "title": "Катастрофа на входа на Благоевград, има пострадали шофьори",
-      "summary": "Пътнотранспортно произшествие между два леки автомобила е станало около 12:57 часа в района на ж.к. „Струмско“ на входа на Благоевград. Това съобщиха от Областната дирекция (ОД) на МВР. По първоначална информация единият от водачите се оплаква от болки",
-      "link": "https://dariknews.bg/regioni/blagoevgrad/katastrofa-na-vhoda-na-blagoevgrad-ima-postradali-shofiori-2474532",
-      "pubDate": "2026-12-12T12:39:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51404/51404097/990-552-policiia.jpg",
-      "category": "incidents",
-      "storyId": "darik:https://dariknews.bg/regioni/blagoevgrad/katastrofa-na-vhoda-na-blagoevgrad-ima-postradali-shofiori-2474532",
-      "importance": 23
+      "importance": 20
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50331",
@@ -1028,19 +1148,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg3NzY0LCJwdXIiOiJibG9iX2lkIn19--e0fce460eeb8f748ced55b0e0e7cc32b5fc6f5db/%D0%BA%D0%BE%D0%BB%D0%B0%D0%B6%201%20.png",
       "category": "culture",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50331",
-      "importance": 18
-    },
-    {
-      "id": "https://dariknews.bg/regioni/vraca/kyrvav-skandal-vyv-vlak-na-garata-v-mezdra-myzh-e-ranen-s-nozh-2474531",
-      "title": "Кървав скандал във влак на гарата в Мездра, мъж е ранен с нож",
-      "summary": "Мъж е ранен с нож в областта на гърба при скандал между група мъже във влак на жп гарата в Мездра, съобщиха от Областната дирекция (ОД) на МВР във Враца. Инцидентът е станал на 11 декември. Сигналът за случилото се е подаден около 23:37 часа в Районното управление в Мездра. По",
-      "link": "https://dariknews.bg/regioni/vraca/kyrvav-skandal-vyv-vlak-na-garata-v-mezdra-myzh-e-ranen-s-nozh-2474531",
-      "pubDate": "2026-12-12T12:26:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51040/51040754/990-552-nozh.jpg",
-      "category": "incidents",
-      "storyId": "darik:https://dariknews.bg/regioni/vraca/kyrvav-skandal-vyv-vlak-na-garata-v-mezdra-myzh-e-ranen-s-nozh-2474531",
-      "importance": 22
+      "importance": 13
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562701/",
@@ -1050,9 +1158,9 @@
       "pubDate": "2026-12-12T12:24:49.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797077685.jpg",
-      "category": "science",
+      "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562701/",
-      "importance": 20
+      "importance": 19
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562700/",
@@ -1062,9 +1170,9 @@
       "pubDate": "2026-12-12T12:15:21.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797077020.jpg",
-      "category": "bulgaria",
+      "category": "culture",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562700/",
-      "importance": 24
+      "importance": 13
     },
     {
       "id": "https://bntnews.bg/news/magi-halvajiyan-pod-prikritie-6-e-strahoten-i-rezultatite-go-pokazvat-1427230news.html",
@@ -1076,7 +1184,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/6188430dc8f9f77b5e627031a2570114.png",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/magi-halvajiyan-pod-prikritie-6-e-strahoten-i-rezultatite-go-pokazvat-1427230news.html",
-      "importance": 25
+      "importance": 20
     },
     {
       "id": "https://www.economic.bg/bg/a/view/tyrgovskijat-deficit-na-bylgarija-dobliji-10-mlrd-evro-vypreki-uskorenija-iznos",
@@ -1088,7 +1196,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157322/narrow_image/singapore-shipping-container-terminal-asian-depositphotos-690692082-l.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/tyrgovskijat-deficit-na-bylgarija-dobliji-10-mlrd-evro-vypreki-uskorenija-iznos",
-      "importance": 26
+      "importance": 21
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562699/",
@@ -1100,7 +1208,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797076444.jpg",
       "category": "incidents",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562699/",
-      "importance": 21
+      "importance": 16
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562651/",
@@ -1112,7 +1220,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797074763.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562651/",
-      "importance": 23
+      "importance": 19
     },
     {
       "id": "https://bntnews.bg/news/dazhd-snyag-i-poledici-v-sledobednite-chasove-1427229news.html",
@@ -1124,7 +1232,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/9365618c145390b6d22926de906a973e.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/dazhd-snyag-i-poledici-v-sledobednite-chasove-1427229news.html",
-      "importance": 24
+      "importance": 19
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/vyzobnoviha-razsledvaniiata-za-ubijstvata-na-aleksej-petrov-i-martin-bozhanov-notariusa-2474530",
@@ -1136,7 +1244,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51384/51384650/990-552-policejska-lenta.jpg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/vyzobnoviha-razsledvaniiata-za-ubijstvata-na-aleksej-petrov-i-martin-bozhanov-notariusa-2474530",
-      "importance": 52
+      "importance": 47
     },
     {
       "id": "https://bntnews.bg/news/nad-1800-raneni-i-11-zaginali-sled-eksploziyata-krai-barich-obnovyava-se-1427228news.html",
@@ -1148,7 +1256,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/d284d25e24dfcdb2601a17c7b9f98f27.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/nad-1800-raneni-i-11-zaginali-sled-eksploziyata-krai-barich-obnovyava-se-1427228news.html",
-      "importance": 23
+      "importance": 19
     },
     {
       "id": "https://bntnews.bg/news/vtori-pozhar-vav-voenno-predpriyatie-v-sarbiya-1427227news.html",
@@ -1160,7 +1268,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/ae906cf29595b746e055be3f12e2960f.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/vtori-pozhar-vav-voenno-predpriyatie-v-sarbiya-1427227news.html",
-      "importance": 24
+      "importance": 19
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562698/",
@@ -1170,9 +1278,9 @@
       "pubDate": "2026-12-12T11:32:43.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796635675.jpg",
-      "category": "world",
+      "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/bylgariia-izrazi-syprichastnost-sys-syrbiia-sled-tragediiata-kraj-obrenovac-2474539",
-      "importance": 77
+      "importance": 70
     },
     {
       "id": "https://bntnews.bg/news/na-117-godini-pochina-nai-vazrastniyat-chovek-v-sveta-1427226news.html",
@@ -1184,7 +1292,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/dd3e8755c6762dfbcb799be78cd7ba2a.png",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/na-117-godini-pochina-nai-vazrastniyat-chovek-v-sveta-1427226news.html",
-      "importance": 24
+      "importance": 19
     },
     {
       "id": "https://bntnews.bg/news/iliyana-yotova-balgariya-e-saprichastna-kam-bolkata-na-sarbiya-i-e-gotova-da-okazhe-neobhodimata-pomosht-1427225news.html",
@@ -1194,9 +1302,9 @@
       "pubDate": "2026-12-12T11:26:00.000Z",
       "sourceId": "bnt",
       "imageUrl": "https://bntnews.bg/f/news/m/1427/b266babb4c00a5399550f4a23e4d786a.jpeg",
-      "category": "world",
+      "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/bylgariia-izrazi-syprichastnost-sys-syrbiia-sled-tragediiata-kraj-obrenovac-2474539",
-      "importance": 77
+      "importance": 70
     },
     {
       "id": "https://bntnews.bg/news/sled-9-godini-v-izgnanie-karles-puchdemon-se-zavarna-v-ispaniya-1427224news.html",
@@ -1208,7 +1316,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/e38358e619be665b8afb43d366278e55.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/sled-9-godini-v-izgnanie-karles-puchdemon-se-zavarna-v-ispaniya-1427224news.html",
-      "importance": 58
+      "importance": 52
     },
     {
       "id": "https://bntnews.bg/news/vazstanoveno-e-dvizhenieto-na-avtobusite-kam-vitosha-1427223news.html",
@@ -1220,7 +1328,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/9324ccabe8b76b0f3e71a9aece363a70.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/vazstanoveno-e-dvizhenieto-na-avtobusite-kam-vitosha-1427223news.html",
-      "importance": 23
+      "importance": 18
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/mvr-aha-aha-da-razkrie-ubiystvata-na-aleksey-petrov-i-notariusa",
@@ -1232,7 +1340,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/3d82b701-5dd0-4c7c-9f62-d14dee8f90e7.jpeg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/vyzobnoviha-razsledvaniiata-za-ubijstvata-na-aleksej-petrov-i-martin-bozhanov-notariusa-2474530",
-      "importance": 52
+      "importance": 47
     },
     {
       "id": "https://bntnews.bg/news/obilen-snegovalezh-v-stranata-40-sm-snyag-na-petrohan-1427222news.html",
@@ -1244,19 +1352,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/93ae3d135c0c7a7b716f9159f11f91ab.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/obilen-snegovalezh-v-stranata-40-sm-snyag-na-petrohan-1427222news.html",
-      "importance": 23
-    },
-    {
-      "id": "https://dariknews.bg/novini/bylgariia/skandalyt-s-mantinelite-avtomagistrali-ead-otricha-predvaritelno-dogovoreni-rezultati-2474527",
-      "title": "Скандалът с мантинелите: „Автомагистрали“ ЕАД отрича предварително договорени резултати",
-      "summary": "Процедурите за избор на доставчици на елементи за ограничителни системи по републиканската пътна мрежа са проведени без предварително договаряне на резултатите, а единичните цени по договорите са между 7 и 17 процента под определените от Агенция „Пътна инфраструктура“ (АПИ) пред",
-      "link": "https://dariknews.bg/novini/bylgariia/skandalyt-s-mantinelite-avtomagistrali-ead-otricha-predvaritelno-dogovoreni-rezultati-2474527",
-      "pubDate": "2026-12-12T10:59:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51077/51077296/990-552-mantinela-hemus.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/skandalyt-s-mantinelite-avtomagistrali-ead-otricha-predvaritelno-dogovoreni-rezultati-2474527",
-      "importance": 24
+      "importance": 19
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50330",
@@ -1268,7 +1364,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg3NzQyLCJwdXIiOiJibG9iX2lkIn19--b91758cacd8f0936bc7f44ce8d66dccc54a3ef46/sebia%20baric.jpg",
       "category": "incidents",
       "storyId": "bnt:https://bntnews.bg/news/srabskiyat-ministar-na-otbranata-ne-izklyuchva-sabotazh-sled-eksploziite-krai-obrenovac-1427220news.html",
-      "importance": 68
+      "importance": 64
     },
     {
       "id": "https://bntnews.bg/news/srabskiyat-ministar-na-otbranata-ne-izklyuchva-sabotazh-sled-eksploziite-krai-obrenovac-1427220news.html",
@@ -1280,7 +1376,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/5a200b63f640894155e8ba42ef72735d.jpeg",
       "category": "incidents",
       "storyId": "bnt:https://bntnews.bg/news/srabskiyat-ministar-na-otbranata-ne-izklyuchva-sabotazh-sled-eksploziite-krai-obrenovac-1427220news.html",
-      "importance": 68
+      "importance": 64
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562697/",
@@ -1292,7 +1388,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797073164.JPG",
       "category": "incidents",
       "storyId": "bnt:https://bntnews.bg/news/srabskiyat-ministar-na-otbranata-ne-izklyuchva-sabotazh-sled-eksploziite-krai-obrenovac-1427220news.html",
-      "importance": 68
+      "importance": 64
     },
     {
       "id": "https://bntnews.bg/news/sega-e-momentat-da-proyavim-edinstvo-i-solidarnost-zayavi-id-dlazhnostta-prezident-na-sarbiya-sled-eksploziite-1427219news.html",
@@ -1304,7 +1400,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/32618a9d5b125b90eca5d0058185af93.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/sega-e-momentat-da-proyavim-edinstvo-i-solidarnost-zayavi-id-dlazhnostta-prezident-na-sarbiya-sled-eksploziite-1427219news.html",
-      "importance": 23
+      "importance": 19
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562696/",
@@ -1314,9 +1410,9 @@
       "pubDate": "2026-12-12T10:40:46.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1796116552.jpg",
-      "category": "world",
+      "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/bylgariia-predlozhi-da-transportira-i-lekuva-raneni-pri-eksploziite-v-syrbiia-2474526",
-      "importance": 95
+      "importance": 67
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562694/",
@@ -1326,9 +1422,9 @@
       "pubDate": "2026-12-12T10:39:22.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797071951.jpg",
-      "category": "sport",
+      "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562694/",
-      "importance": 17
+      "importance": 18
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562693/",
@@ -1352,7 +1448,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/0bbe96885ebb40e903c847838843ba8e.jpg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/ogranicheno-e-dvizhenieto-na-tovarni-avtomobili-prez-prohodite-pechinsko-rozhen-i-prevala-1427217news.html",
-      "importance": 22
+      "importance": 18
     },
     {
       "id": "https://www.economic.bg/bg/a/view/styklena-piramida-za-blizo-4-mlrd-evro-shte-e-novata-centrala-na-jp-morgan-v-london",
@@ -1364,7 +1460,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157320/narrow_image/jp-morgan-new-building-canary-worf.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/styklena-piramida-za-blizo-4-mlrd-evro-shte-e-novata-centrala-na-jp-morgan-v-london",
-      "importance": 25
+      "importance": 20
     },
     {
       "id": "https://bntnews.bg/news/skiori-v-kostyumi-na-dyado-koleda-podkrepyat-balgarskata-koleda-v-bansko-1427216news.html",
@@ -1376,7 +1472,7 @@
       "imageUrl": "https://bntnews.bg/f/news/m/1427/0ba1c9f6ade4e24e94bea97036e9f634.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/skiori-v-kostyumi-na-dyado-koleda-podkrepyat-balgarskata-koleda-v-bansko-1427216news.html",
-      "importance": 23
+      "importance": 19
     },
     {
       "id": "http://nova.bg/news/view/2026/12/12/562695/",
@@ -1388,7 +1484,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797071338.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/12/562695/",
-      "importance": 22
+      "importance": 18
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/14-oblasti-sa-zhult-kod-za-poledici",
@@ -1399,104 +1495,8 @@
       "sourceId": "sega",
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/viber_image_2026-12-12_08-13-01-806.jpg",
       "category": "bulgaria",
-      "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/14-oblasti-sa-zhult-kod-za-poledici",
-      "importance": 22
-    },
-    {
-      "id": "https://bntnews.bg/news/klipove-pokazvat-kak-ruski-dezertyori-byagat-vav-finlandiya-1427215news.html",
-      "title": "Клипове показват как руски дезертьори бягат във Финландия",
-      "summary": "Дезертьори от руската армия записват видеоклипове по време на бягството си през горите към Финландия, през източната граница. Финландската държавна телевизия „Юле“ показва два от клиповете, заснети о...",
-      "link": "https://bntnews.bg/news/klipove-pokazvat-kak-ruski-dezertyori-byagat-vav-finlandiya-1427215news.html",
-      "pubDate": "2026-12-12T10:25:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://bntnews.bg/f/news/m/1427/2af633e69d694d9a44e2b0760f4a6718.png",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/klipove-pokazvat-kak-ruski-dezertyori-byagat-vav-finlandiya-1427215news.html",
-      "importance": 23
-    },
-    {
-      "id": "https://bntnews.bg/news/440-signala-zaradi-zimnata-obstanovka-v-stranata-nad-polovinata-sa-ot-sofiya-1427213news.html",
-      "title": "440 сигнала заради зимната обстановка в страната, над половината са от София",
-      "summary": "Почти 70 души са пострадали при падания на заледени участъци, 176 са катастрофите",
-      "link": "https://bntnews.bg/news/440-signala-zaradi-zimnata-obstanovka-v-stranata-nad-polovinata-sa-ot-sofiya-1427213news.html",
-      "pubDate": "2026-12-12T10:19:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://bntnews.bg/f/news/m/1427/51fff61ebc6879cb13ef32d6410dd4cb.jpeg",
-      "category": "bulgaria",
-      "storyId": "bnt:https://bntnews.bg/news/440-signala-zaradi-zimnata-obstanovka-v-stranata-nad-polovinata-sa-ot-sofiya-1427213news.html",
-      "importance": 22
-    },
-    {
-      "id": "https://dariknews.bg/novini/bylgariia/bylgariia-predlozhi-da-transportira-i-lekuva-raneni-pri-eksploziite-v-syrbiia-2474526",
-      "title": "България предложи да транспортира и лекува ранени при експлозиите в Сърбия",
-      "summary": "Българската страна изрази готовност да транспортира с военно-транспортни самолети и приеме за лечение ранени при трагичния инцидент в Сърбия. Министър-председателят Румен Радев проведе телефонен разговор с председателя на парламента и и.д. президент на Сърбия проф. Александър Чупич. Бъ",
-      "link": "https://dariknews.bg/novini/bylgariia/bylgariia-predlozhi-da-transportira-i-lekuva-raneni-pri-eksploziite-v-syrbiia-2474526",
-      "pubDate": "2026-12-12T10:19:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51428/51428266/990-552-barich-zavod-eksploziia.jpg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/bylgariia-predlozhi-da-transportira-i-lekuva-raneni-pri-eksploziite-v-syrbiia-2474526",
-      "importance": 95
-    },
-    {
-      "id": "https://bntnews.bg/news/-ne-znaete-dali-ne-idva-krayat-na-sveta-zhurnalistat-eli-yurukova-s-razkaz-za-eksploziite-v-sarbiya-1427212news.html",
-      "title": "„Не знаете дали не идва краят на света“: Журналистът Ели Юрукова с разказ за експлозиите в Сърбия",
-      "summary": "Паника е обхванала жителите на Сърбия в първите минути след експлозиите. Дълго време никой не е можел да разбере какво се е случило. Това разказа пред БНТ журналистът Ели Юрукова. Тежък инцидент в...",
-      "link": "https://bntnews.bg/news/-ne-znaete-dali-ne-idva-krayat-na-sveta-zhurnalistat-eli-yurukova-s-razkaz-za-eksploziite-v-sarbiya-1427212news.html",
-      "pubDate": "2026-12-12T10:15:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://bntnews.bg/f/news/m/1427/3ee59ff5bc94048f0bcd025ed4d9d86a.jpeg",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/-ne-znaete-dali-ne-idva-krayat-na-sveta-zhurnalistat-eli-yurukova-s-razkaz-za-eksploziite-v-sarbiya-1427212news.html",
-      "importance": 23
-    },
-    {
-      "id": "https://bntnews.bg/news/tezhak-incident-v-sarbiya-moshtna-eksploziya-s-zhertvi-i-nad-700-raneni-1427211news.html",
-      "title": "Тежък инцидент в Сърбия: Мощна експлозия с жертви и над 700 ранени",
-      "summary": "Кошмарна беше нощта в Сърбия, а с настъпването на деня стана ясен и мащабът на тежкия инцидент. Малко след 3.00 часа сутринта местно време жителите на Барич – предградие на 30 км югозападно от сръбс...",
-      "link": "https://bntnews.bg/news/tezhak-incident-v-sarbiya-moshtna-eksploziya-s-zhertvi-i-nad-700-raneni-1427211news.html",
-      "pubDate": "2026-12-12T10:06:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://bntnews.bg/f/news/m/1427/52c1cf38ca1dc0cc51feed49783d51c6.jpeg",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/tezhak-incident-v-sarbiya-moshtna-eksploziya-s-zhertvi-i-nad-700-raneni-1427211news.html",
-      "importance": 23
-    },
-    {
-      "id": "https://www.segabg.com/hot/category-bulgaria/kabinetut-radev-mahna-zam-shef-na-dans-sled-semeen-skandal",
-      "title": "Кабинетът \"Радев\" махна зам.-шеф на ДАНС след семеен скандал",
-      "summary": "",
-      "link": "https://www.segabg.com/hot/category-bulgaria/kabinetut-radev-mahna-zam-shef-na-dans-sled-semeen-skandal",
-      "pubDate": "2026-12-12T10:02:57.000Z",
-      "sourceId": "sega",
-      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/08/991-ratio-dans.jpg",
-      "category": "bulgaria",
-      "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/kabinetut-radev-mahna-zam-shef-na-dans-sled-semeen-skandal",
-      "importance": 21
-    },
-    {
-      "id": "https://bntnews.bg/news/vzrivove-v-zavod-za-eksplozivi-v-sarbiya-snimki-1427210news.html",
-      "title": "Взривове в завод за експлозиви в Сърбия (СНИМКИ)",
-      "summary": "Мощни експлозии разтърсиха тази сутрин селището Барич край сръбския град Обреновац. По първоначални данни взривовете са станали на територията на завода за взривни вещества „Първа искра - Наменска“....",
-      "link": "https://bntnews.bg/news/vzrivove-v-zavod-za-eksplozivi-v-sarbiya-snimki-1427210news.html",
-      "pubDate": "2026-12-12T10:00:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://bntnews.bg/f/news/m/1427/492097caac597d973e817d258a4fab1e.jpeg",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/vzrivove-v-zavod-za-eksplozivi-v-sarbiya-snimki-1427210news.html",
-      "importance": 58
-    },
-    {
-      "id": "https://bntnews.bg/news/radoslav-panchev-e-osvoboden-ot-dlazhnostta-zamestnik-predsedatel-na-dans-1427208news.html",
-      "title": "Радослав Пънчев е освободен от длъжността заместник-председател на ДАНС",
-      "summary": "Министерският съвет прие решение, с което освобождава предсрочно по негова молба Радослав Пънчев от длъжността заместник-председател на Държавна агенция „Национална сигурност“. Правителственото решен...",
-      "link": "https://bntnews.bg/news/radoslav-panchev-e-osvoboden-ot-dlazhnostta-zamestnik-predsedatel-na-dans-1427208news.html",
-      "pubDate": "2026-12-12T09:57:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://bntnews.bg/f/news/m/1427/76f67afbe15cecea40eb50d1cc929ee7.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/dni-sled-naznachavaneto-mu-osvobodiha-zamestnik-predsedatelia-na-dans-radoslav-pynchev-2474524",
-      "importance": 86
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50323",
+      "importance": 49
     }
   ]
 }
