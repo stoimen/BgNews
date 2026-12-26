@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:31:20.610Z",
+  "generatedAt": "2026-12-26T01:39:41.124Z",
   "sources": [
     {
       "id": "boulevard",
@@ -55,6 +55,17 @@
   "errors": [],
   "items": [
     {
+      "id": "CBMiV0FVX3lxTFBDdFkwUjJ5YjZDT0p2THpFeWh3T2Z5X0FiUE1TN25DTnVvdXdJdDhVLVNDUHNhN2tjcGcyWUY3WnZBMDQ4eHd3TDN3dF9UcmgzY2NUTDlQVQ",
+      "title": "Rams Seahawks Football",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDdFkwUjJ5YjZDT0p2THpFeWh3T2Z5X0FiUE1TN25DTnVvdXdJdDhVLVNDUHNhN2tjcGcyWUY3WnZBMDQ4eHd3TDN3dF9UcmgzY2NUTDlQVQ?oc=5",
+      "pubDate": "2026-12-25T23:25:39.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMiV0FVX3lxTFBDdFkwUjJ5YjZDT0p2THpFeWh3T2Z5X0FiUE1TN25DTnVvdXdJdDhVLVNDUHNhN2tjcGcyWUY3WnZBMDQ4eHd3TDN3dF9UcmgzY2NUTDlQVQ",
+      "importance": 27
+    },
+    {
       "id": "https://bntnews.bg/news/po-ogranicheniyat-priem-na-zahar-v-ranna-vazrast-mozhe-da-predpazi-psihichnoto-zdrave-za-desetiletiya-napred-1429202news.html",
       "title": "По-ограниченият прием на захар в ранна възраст може да предпази психичното здраве за десетилетия напред",
       "summary": "Количеството захар, на което хората са изложени преди раждането и през ранното детство, може да повлияе на психичното им здраве десетилетия по-късно, пише „Сайънс дейли“. Изследване, публикувано в на...",
@@ -64,7 +75,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/93eacb09040efb3910866e4367b3da8d.jpeg",
       "category": "science",
       "storyId": "bnt:https://bntnews.bg/news/po-ogranicheniyat-priem-na-zahar-v-ranna-vazrast-mozhe-da-predpazi-psihichnoto-zdrave-za-desetiletiya-napred-1429202news.html",
-      "importance": 32
+      "importance": 25
     },
     {
       "id": "CBMiSkFVX3lxTE45V1doVlViZ0tKNjhSZ3FsUVBZdGdxS09uVDZRNHZ1Y1JiU0RtaGdRSWFnM3lFaW51bHRxOFZFUkhQc0ZqYjRJRjJB",
@@ -75,7 +86,29 @@
       "sourceId": "bta",
       "category": "science",
       "storyId": "darik:https://dariknews.bg/regioni/dobrich/diado-koleda-se-spusna-ot-pokriva-na-bolnicata-v-dobrich-za-da-zaradva-malkite-pacienti-2475529",
-      "importance": 90
+      "importance": 88
+    },
+    {
+      "id": "CBMiSkFVX3lxTFA0RklVVjFzU0ItdWtJdGptalpmTUJyTFFRZ2JRSEozek5TUmNMUUhURTBScUZzNkJoM2ZmUDVuS1FUSFoyLTBERkNn",
+      "title": "Светлата звезда, запътена към Витлеем, търси ожаднелите сърца, за да ги напои с мир и радост, каза Старозагорският митрополит Киприан",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0RklVVjFzU0ItdWtJdGptalpmTUJyTFFRZ2JRSEozek5TUmNMUUhURTBScUZzNkJoM2ZmUDVuS1FUSFoyLTBERkNn?oc=5",
+      "pubDate": "2026-12-25T20:36:00.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMiSkFVX3lxTFA0RklVVjFzU0ItdWtJdGptalpmTUJyTFFRZ2JRSEozek5TUmNMUUhURTBScUZzNkJoM2ZmUDVuS1FUSFoyLTBERkNn",
+      "importance": 22
+    },
+    {
+      "id": "CBMinwFBVV95cUxOQXNuWEo4U0FtQ19yZXdrR0pfU2FPYUotLTlXdTdFNFdqVll2aC1Hbkk2Z2wyd0dGY3h3TTd4OVFGU2M5c29VamRhU0pzV2RIUXczSE1LZVNoY1pleVFWUTZPdkRWcnh5eDh3YTN5SHprLWpoV1RTeFZWSTd6OFJFc09RUDJqdXFxSm5TMkp3RnFsMG1NVnAtZDN2NzBBdWM",
+      "title": "Изборният ден в 16-и избирателен район Пловдив-град приключи",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQXNuWEo4U0FtQ19yZXdrR0pfU2FPYUotLTlXdTdFNFdqVll2aC1Hbkk2Z2wyd0dGY3h3TTd4OVFGU2M5c29VamRhU0pzV2RIUXczSE1LZVNoY1pleVFWUTZPdkRWcnh5eDh3YTN5SHprLWpoV1RTeFZWSTd6OFJFc09RUDJqdXFxSm5TMkp3RnFsMG1NVnAtZDN2NzBBdWM?oc=5",
+      "pubDate": "2026-12-25T20:36:00.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMinwFBVV95cUxOQXNuWEo4U0FtQ19yZXdrR0pfU2FPYUotLTlXdTdFNFdqVll2aC1Hbkk2Z2wyd0dGY3h3TTd4OVFGU2M5c29VamRhU0pzV2RIUXczSE1LZVNoY1pleVFWUTZPdkRWcnh5eDh3YTN5SHprLWpoV1RTeFZWSTd6OFJFc09RUDJqdXFxSm5TMkp3RnFsMG1NVnAtZDN2NzBBdWM",
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/kitai-planira-da-izpita-bezpiloten-lunen-modul-prez-2027-g-1429203news.html",
@@ -87,7 +120,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/5440b439b627fa181930c6c74b0d7bdb.jpeg",
       "category": "science",
       "storyId": "bnt:https://bntnews.bg/news/kitai-planira-da-izpita-bezpiloten-lunen-modul-prez-2027-g-1429203news.html",
-      "importance": 31
+      "importance": 24
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564175/",
@@ -99,7 +132,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798199649.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564175/",
-      "importance": 33
+      "importance": 26
     },
     {
       "id": "https://bntnews.bg/news/ruskata-pravoslavna-carkva-kanonizira-voenachalnika-aleksandar-suvorov-1429187news.html",
@@ -111,7 +144,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/14bfc567b9411aa142823b1d8a67f490.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/ruskata-pravoslavna-cyrkva-kanonizira-voenachalnika-aleksandyr-suvorov-2475533",
-      "importance": 66
+      "importance": 59
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564208/",
@@ -123,7 +156,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798228357.JPG",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564208/",
-      "importance": 33
+      "importance": 26
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564177/",
@@ -135,7 +168,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798200770.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564177/",
-      "importance": 32
+      "importance": 26
     },
     {
       "id": "https://bntnews.bg/news/dyado-koleda-zaradva-obitatelite-na-zooparka-v-burgas-s-izobilie-ot-lakomstva-snimki-1429191news.html",
@@ -147,7 +180,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/21074ad52dd62008b3f933ac38289cfe.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/dyado-koleda-zaradva-obitatelite-na-zooparka-v-burgas-s-izobilie-ot-lakomstva-snimki-1429191news.html",
-      "importance": 33
+      "importance": 27
     },
     {
       "id": "https://bntnews.bg/news/slab-snyag-shte-vali-v-planinite-utre-prez-novata-sedmica-ni-ochakva-zatoplyane-1429195news.html",
@@ -159,7 +192,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/7b128b0ea4c539ed23409ca7515920ae.JPG",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/slab-snyag-shte-vali-v-planinite-utre-prez-novata-sedmica-ni-ochakva-zatoplyane-1429195news.html",
-      "importance": 33
+      "importance": 26
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564170/",
@@ -171,7 +204,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798198444.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564170/",
-      "importance": 32
+      "importance": 25
     },
     {
       "id": "https://bntnews.bg/news/aktiviziralo-se-svlachishte-zatvori-patya-smolyan-–-devin-1429197news.html",
@@ -183,7 +216,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/a851bd4d32556fc70b2d8bfb06b82be1.jpeg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/Smolyan/zatvoriha-pytia-smolian-devin-zaradi-povtorno-aktiviziralo-se-svlachishte-2475537",
-      "importance": 81
+      "importance": 74
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/trus-magnitud-45-razlyulya-vrancha-na-koleda",
@@ -195,7 +228,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/earthquake-seismograph-seismic-wave-3167693_0.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/zemetresenie-s-magnitud-45-razliulia-rajona-na-vrancha-v-rumyniia-2475536",
-      "importance": 65
+      "importance": 59
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564163/",
@@ -207,7 +240,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798197049.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564163/",
-      "importance": 32
+      "importance": 25
     },
     {
       "id": "https://bntnews.bg/news/koledari-vav-velikobritaniya-kak-se-pazi-balgarskata-tradiciya-v-kovantri-1429189news.html",
@@ -219,7 +252,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/79f6d78cdea7ee78f7d5fb1d0f090a2e.png",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/koledari-vav-velikobritaniya-kak-se-pazi-balgarskata-tradiciya-v-kovantri-1429189news.html",
-      "importance": 64
+      "importance": 58
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/pochina-zhurnalistkata-i-pisatelka-kalina-kaneva-2475538",
@@ -231,7 +264,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51433/51433313/990-552-kalina-kaneva.jpg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/pochina-zhurnalistkata-i-pisatelka-kalina-kaneva-2475538",
-      "importance": 29
+      "importance": 23
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564155/",
@@ -243,7 +276,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798195062.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564155/",
-      "importance": 31
+      "importance": 25
     },
     {
       "id": "https://bntnews.bg/news/krasivi-umove-ot-kraishte-prez-oksford-do-nyu-york-kak-se-sazdavat-otlichnici-v-malkite-naseleni-mesta-1429168news.html",
@@ -255,7 +288,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/7b256403f2d317712f30ef9b23f6ae5e.png",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/krasivi-umove-ot-kraishte-prez-oksford-do-nyu-york-kak-se-sazdavat-otlichnici-v-malkite-naseleni-mesta-1429168news.html",
-      "importance": 32
+      "importance": 25
     },
     {
       "id": "CBMiT0FVX3lxTFAtRWNCYWhRWFhwMXBBTXFZMnU5M1JrN3hhTmgtQ1ZWS1p6azZtQVU4S2ZocEtva2Exc3pDOUZMbDdnUHNyNUg1aDREZXhFamM",
@@ -266,7 +299,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiT0FVX3lxTFAtRWNCYWhRWFhwMXBBTXFZMnU5M1JrN3hhTmgtQ1ZWS1p6azZtQVU4S2ZocEtva2Exc3pDOUZMbDdnUHNyNUg1aDREZXhFamM",
-      "importance": 26
+      "importance": 20
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564149/",
@@ -278,7 +311,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798190974.jpg",
       "category": "culture",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564149/",
-      "importance": 24
+      "importance": 18
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564207/",
@@ -290,7 +323,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798223549.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564207/",
-      "importance": 30
+      "importance": 24
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/krimskiyat-most-raboti-po-vremenna-shema",
@@ -302,7 +335,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/2026-12-25_19.50.01.jpg",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/krimskiyat-most-raboti-po-vremenna-shema",
-      "importance": 29
+      "importance": 24
     },
     {
       "id": "https://bntnews.bg/news/izvanredna-pomosht-za-postradalo-ot-pozhar-semeistvo-v-novozagorskoto-selo-lyubenec-1429190news.html",
@@ -314,7 +347,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/9a87790d0810183a0d9248ada473fe07.png",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/regioni/sliven/devet-dni-bez-voda-v-selo-liubenec-pozhar-unishtozhi-kyshta-navryh-bydni-vecher-2475526",
-      "importance": 60
+      "importance": 54
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/zhestov-znak-prati-zatvora-bulgarski-nasilnik-angliya",
@@ -326,7 +359,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/clipboard_12-25-2026_01.jpg",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/zhestov-znak-prati-zatvora-bulgarski-nasilnik-angliya",
-      "importance": 29
+      "importance": 23
     },
     {
       "id": "https://bntnews.bg/news/zelenski-dori-i-rusiya-ne-mozhe-da-ni-otkradne-nashata-koleda-1429173news.html",
@@ -338,7 +371,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/3ad49d0f627d688bb1ffeedc445b1bbb.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/zelenski-dori-i-rusiya-ne-mozhe-da-ni-otkradne-nashata-koleda-1429173news.html",
-      "importance": 30
+      "importance": 25
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564201/",
@@ -362,7 +395,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798025008.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/563950/",
-      "importance": 29
+      "importance": 24
     },
     {
       "id": "CBMiuAFBVV95cUxQWDNUY0tSVFdOTlJXQjEtN3h1YmtNN1NxWmdpVXFpTUM5QzVObmRyblhTaTJ1Tnd3OW1DTU9Wa2EyVng4RXRkYUdwdzkzUlg3eG5scjdaQjdoWFFSanJJYTNCRWxfeWpnU2wxbnQ2aWxuUmhDNVQyU0FlMjJCczh5eGV3LUJVR0dHSC14RHBGMGY5UUtTZ21OSjR2LU8yOEh3ZjJKQXJGZFN5X2VzY05IVzR5dzRydC1j",
@@ -373,7 +406,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiuAFBVV95cUxQWDNUY0tSVFdOTlJXQjEtN3h1YmtNN1NxWmdpVXFpTUM5QzVObmRyblhTaTJ1Tnd3OW1DTU9Wa2EyVng4RXRkYUdwdzkzUlg3eG5scjdaQjdoWFFSanJJYTNCRWxfeWpnU2wxbnQ2aWxuUmhDNVQyU0FlMjJCczh5eGV3LUJVR0dHSC14RHBGMGY5UUtTZ21OSjR2LU8yOEh3ZjJKQXJGZFN5X2VzY05IVzR5dzRydC1j",
-      "importance": 25
+      "importance": 19
     },
     {
       "id": "https://dariknews.bg/regioni/Smolyan/zatvoriha-pytia-smolian-devin-zaradi-povtorno-aktiviziralo-se-svlachishte-2475537",
@@ -385,7 +418,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51263/51263554/990-552-svlachishte.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/Smolyan/zatvoriha-pytia-smolian-devin-zaradi-povtorno-aktiviziralo-se-svlachishte-2475537",
-      "importance": 81
+      "importance": 74
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564152/",
@@ -396,8 +429,8 @@
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798221173.jpg",
       "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/25/564152/",
-      "importance": 30
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50643",
+      "importance": 71
     },
     {
       "id": "https://bntnews.bg/news/balgarskata-koleda-24-godini-blagotvoritelniyat-spektakal-podpomaga-lechenieto-na-deca-1429192news.html",
@@ -409,17 +442,6 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/0793b455bc8e8f1c848777f51c12c0b5.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/balgarskata-koleda-24-godini-blagotvoritelniyat-spektakal-podpomaga-lechenieto-na-deca-1429192news.html",
-      "importance": 30
-    },
-    {
-      "id": "CBMiT0FVX3lxTE8wNkdFZnlWSHlzQWtNX0s5bWREYi04aXZ2M0J1Tld4dHJMS1hNQVd0TTJEQ0ZkX1VFVm5ZdHRZQVF0WExPWkpzSWVXbkZFQ00",
-      "title": "Spurs Knicks Basketball",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wNkdFZnlWSHlzQWtNX0s5bWREYi04aXZ2M0J1Tld4dHJMS1hNQVd0TTJEQ0ZkX1VFVm5ZdHRZQVF0WExPWkpzSWVXbkZFQ00?oc=5",
-      "pubDate": "2026-12-25T17:45:39.000Z",
-      "sourceId": "bta",
-      "category": "bulgaria",
-      "storyId": "bta:CBMiT0FVX3lxTE8wNkdFZnlWSHlzQWtNX0s5bWREYi04aXZ2M0J1Tld4dHJMS1hNQVd0TTJEQ0ZkX1VFVm5ZdHRZQVF0WExPWkpzSWVXbkZFQ00",
       "importance": 24
     },
     {
@@ -432,7 +454,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/50980/50980763/990-552-zemetresenie.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/zemetresenie-s-magnitud-45-razliulia-rajona-na-vrancha-v-rumyniia-2475536",
-      "importance": 65
+      "importance": 59
     },
     {
       "id": "https://bntnews.bg/news/v-sarbiya-e-v-sila-predizborno-malchanie-predi-vota-za-prezident-v-nedelya-1429183news.html",
@@ -444,7 +466,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/76826e47ff3a001e1b908b2636646eaa.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/v-sarbiya-e-v-sila-predizborno-malchanie-predi-vota-za-prezident-v-nedelya-1429183news.html",
-      "importance": 30
+      "importance": 24
     },
     {
       "id": "CBMiU0FVX3lxTFB3WnRpQ2hGVE81cjRsQ29VQ0dSVDNZeEZJcHczZnRMMnBfTTJCRk9ZTF8tbndZUjd4TTRQNVZtb2tSS1lWWm5mdVNqR29PNVNieWlB",
@@ -455,7 +477,7 @@
       "sourceId": "bta",
       "category": "world",
       "storyId": "bta:CBMiU0FVX3lxTFB3WnRpQ2hGVE81cjRsQ29VQ0dSVDNZeEZJcHczZnRMMnBfTTJCRk9ZTF8tbndZUjd4TTRQNVZtb2tSS1lWWm5mdVNqR29PNVNieWlB",
-      "importance": 24
+      "importance": 19
     },
     {
       "id": "https://www.segabg.com/hot/category-economy/vedomstvata-shte-poruchvat-zaedno-ednotipni-stoki-i-uslugi-nad-10-000-evro",
@@ -467,7 +489,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/laptop-office-hand-writing-3196481.jpg",
       "category": "economy",
       "storyId": "sega:https://www.segabg.com/hot/category-economy/vedomstvata-shte-poruchvat-zaedno-ednotipni-stoki-i-uslugi-nad-10-000-evro",
-      "importance": 27
+      "importance": 22
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564174/",
@@ -479,7 +501,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798199844.JPG",
       "category": "science",
       "storyId": "darik:https://dariknews.bg/regioni/dobrich/diado-koleda-se-spusna-ot-pokriva-na-bolnicata-v-dobrich-za-da-zaradva-malkite-pacienti-2475529",
-      "importance": 90
+      "importance": 88
     },
     {
       "id": "https://bntnews.bg/news/dobrovolci-pozharnikari-i-policai-zaradvaha-nai-malkite-pacienti-na-bolnicata-v-haskovo-1429177news.html",
@@ -491,7 +513,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/080dc4b0ad4ae81a9879f24abb0b0865.png",
       "category": "science",
       "storyId": "darik:https://dariknews.bg/regioni/dobrich/diado-koleda-se-spusna-ot-pokriva-na-bolnicata-v-dobrich-za-da-zaradva-malkite-pacienti-2475529",
-      "importance": 90
+      "importance": 88
     },
     {
       "id": "CBMitwFBVV95cUxPWG9scFdOM3BnNEl1aFZOV0xKcGE0czlCUHdNQzZlOHZLM0ZJUU9ycUs3eHBkWUNaTWJ2WXpJOFU2NVBTYmRjYmxqbHZOSDlVcGtYa0pLMTYxd0Q3VkpOeGw0MTZ4YmpxRDdva2lEWmtXRU1OcGllRENuV2hNUFZ0ekdXVjU3dDVTbk1VM1dCR0F3VGc4TThERWYwYkRyOHdFNnFQS2ljR3hHUXFRajBDQ2s4LWExQnM",
@@ -502,7 +524,7 @@
       "sourceId": "bta",
       "category": "world",
       "storyId": "bta:CBMitwFBVV95cUxPWG9scFdOM3BnNEl1aFZOV0xKcGE0czlCUHdNQzZlOHZLM0ZJUU9ycUs3eHBkWUNaTWJ2WXpJOFU2NVBTYmRjYmxqbHZOSDlVcGtYa0pLMTYxd0Q3VkpOeGw0MTZ4YmpxRDdva2lEWmtXRU1OcGllRENuV2hNUFZ0ekdXVjU3dDVTbk1VM1dCR0F3VGc4TThERWYwYkRyOHdFNnFQS2ljR3hHUXFRajBDQ2s4LWExQnM",
-      "importance": 24
+      "importance": 18
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564204/",
@@ -514,7 +536,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1766600434.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564204/",
-      "importance": 28
+      "importance": 23
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564203/",
@@ -526,7 +548,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798217645.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564203/",
-      "importance": 28
+      "importance": 23
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564202/",
@@ -536,9 +558,9 @@
       "pubDate": "2026-12-25T17:06:55.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798218393.jpg",
-      "category": "bulgaria",
+      "category": "sport",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564202/",
-      "importance": 60
+      "importance": 50
     },
     {
       "id": "https://bntnews.bg/news/patriarh-daniil-neka-v-tezi-svetli-praznichni-dni-otvorim-sarcata-si-za-choveka-do-nas-1429184news.html",
@@ -550,7 +572,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/399ca01dbe27899d11e5b7158d177fda.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/patriarh-daniil-neka-v-tezi-svetli-praznichni-dni-otvorim-sarcata-si-za-choveka-do-nas-1429184news.html",
-      "importance": 61
+      "importance": 55
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564198/",
@@ -562,7 +584,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798215350.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564198/",
-      "importance": 28
+      "importance": 23
     },
     {
       "id": "CBMivgFBVV95cUxNdF9qaWpLeUE2TS1FSjZsS2g5ZGhNUF9ObFNEY2tTYWE3MzNscW5XaTZsd1RTS3ZtUFJpZ3N5cWZPU0xSVWFmaW9MbmFkSjR6TS1PaThYaGR6RWwtWHRFal9obWJVeHN5MGlNQU1xQlVyeHV1YnNtbVdyc1YwRWllQ3RYRFBlQkFBOUNiXzJoVWZ1QzRaUGRLbGJxSVFUTTROY0tGNUprdVF2U3lBbDJTQ2pYZldaUktqT1hYb2Vn",
@@ -573,7 +595,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMivgFBVV95cUxNdF9qaWpLeUE2TS1FSjZsS2g5ZGhNUF9ObFNEY2tTYWE3MzNscW5XaTZsd1RTS3ZtUFJpZ3N5cWZPU0xSVWFmaW9MbmFkSjR6TS1PaThYaGR6RWwtWHRFal9obWJVeHN5MGlNQU1xQlVyeHV1YnNtbVdyc1YwRWllQ3RYRFBlQkFBOUNiXzJoVWZ1QzRaUGRLbGJxSVFUTTROY0tGNUprdVF2U3lBbDJTQ2pYZldaUktqT1hYb2Vn",
-      "importance": 23
+      "importance": 18
     },
     {
       "id": "https://bntnews.bg/news/nai-malko-trima-dushi-sa-zaginali-pri-pozhar-v-restorant-v-saraevo-1429182news.html",
@@ -585,7 +607,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/c45b8eb04e144177298554d2781a4345.png",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/goliam-pozhar-v-restorant-v-saraevo-ima-zaginali-2475532",
-      "importance": 61
+      "importance": 56
     },
     {
       "id": "CBMiT0FVX3lxTE5yVEstZG5WbkhUOU1sMUotTGpYejFfd2pxR1R2NHRNMEFDdS1JNlRRNVFra0FOc1JzUk1LamZxQ0YzeFY3cnl2RzMtUUgzZnc",
@@ -596,7 +618,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiT0FVX3lxTE5yVEstZG5WbkhUOU1sMUotTGpYejFfd2pxR1R2NHRNMEFDdS1JNlRRNVFra0FOc1JzUk1LamZxQ0YzeFY3cnl2RzMtUUgzZnc",
-      "importance": 23
+      "importance": 18
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564200/",
@@ -608,7 +630,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797092673.JPG",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564200/",
-      "importance": 27
+      "importance": 22
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/surbiya-stroi-centur-za-migranti-na-1-km-kalotina",
@@ -620,7 +642,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2019/02/img_20190202_224519.jpg",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/surbiya-stroi-centur-za-migranti-na-1-km-kalotina",
-      "importance": 27
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/svlachishte-blokira-patya-devin-shiroka-laka-1429186news.html",
@@ -632,7 +654,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/00224a3b9c7e3032a59aec94e71d81c6.jpeg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/Smolyan/zatvoriha-pytia-smolian-devin-zaradi-povtorno-aktiviziralo-se-svlachishte-2475537",
-      "importance": 81
+      "importance": 74
     },
     {
       "id": "https://dariknews.bg/novini/sviat/kolednoto-obryshtenie-na-kral-charlz-nikoga-ne-biva-da-pozvoliavame-tehnologiite-da-zasenchvat-chovechnostta-2475535",
@@ -644,7 +666,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51433/51433301/990-552-britanskiiat-kral-charlz-treti.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/kolednoto-obryshtenie-na-kral-charlz-nikoga-ne-biva-da-pozvoliavame-tehnologiite-da-zasenchvat-chovechnostta-2475535",
-      "importance": 60
+      "importance": 55
     },
     {
       "id": "https://bntnews.bg/news/koledna-radost-v-bolnicata-dyado-koleda-razdade-podaraci-na-nai-malkite-pacienti-v-burgas-1429178news.html",
@@ -656,7 +678,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/2cd8096f7b050131e284edee02575cca.jpeg",
       "category": "science",
       "storyId": "darik:https://dariknews.bg/regioni/dobrich/diado-koleda-se-spusna-ot-pokriva-na-bolnicata-v-dobrich-za-da-zaradva-malkite-pacienti-2475529",
-      "importance": 90
+      "importance": 88
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564194/",
@@ -666,9 +688,9 @@
       "pubDate": "2026-12-25T16:20:30.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798213091.jpg",
-      "category": "economy",
-      "storyId": "economic:https://www.economic.bg/bg/a/view/kyde-po-sveta-horata-ostarjavat-v-naj-dobro-zdrave",
-      "importance": 61
+      "category": "bulgaria",
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50643",
+      "importance": 71
     },
     {
       "id": "https://bntnews.bg/news/tramp-ukraina-skoro-shte-poluchi-prez-nato-protivovazdushni-sistemi-peitriat-1429179news.html",
@@ -680,7 +702,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/efd14464bdb40f6dc5458011d0941e06.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/tramp-ukraina-skoro-shte-poluchi-prez-nato-protivovazdushni-sistemi-peitriat-1429179news.html",
-      "importance": 27
+      "importance": 23
     },
     {
       "id": "https://dariknews.bg/novini/sviat/osem-dushi-sred-koito-dete-sa-otkarani-v-bolnica-sled-cyrkovna-sluzhba-v-rumyniia-2475534",
@@ -692,7 +714,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/47734/47734970/990-552-cyrkva.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/osem-dushi-sred-koito-dete-sa-otkarani-v-bolnica-sled-cyrkovna-sluzhba-v-rumyniia-2475534",
-      "importance": 60
+      "importance": 55
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564168/",
@@ -704,7 +726,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798198267.jpg",
       "category": "science",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564168/",
-      "importance": 22
+      "importance": 18
     },
     {
       "id": "https://bntnews.bg/news/britanskiyat-kral-charlz-treti-prizova-da-ne-pozvolyavame-na-tehnologiite-da-zasenchvat-nashata-chovechnost-1429180news.html",
@@ -716,7 +738,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/0ca92c6bad0bfba33360818875cca2e4.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/kolednoto-obryshtenie-na-kral-charlz-nikoga-ne-biva-da-pozvoliavame-tehnologiite-da-zasenchvat-chovechnostta-2475535",
-      "importance": 60
+      "importance": 55
     },
     {
       "id": "https://dariknews.bg/novini/sviat/ruskata-pravoslavna-cyrkva-kanonizira-voenachalnika-aleksandyr-suvorov-2475533",
@@ -728,7 +750,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51433/51433300/990-552-aleksandyr-suvorov.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/ruskata-pravoslavna-cyrkva-kanonizira-voenachalnika-aleksandyr-suvorov-2475533",
-      "importance": 66
+      "importance": 59
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564196/",
@@ -740,7 +762,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798212767.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/osem-dushi-sred-koito-dete-sa-otkarani-v-bolnica-sled-cyrkovna-sluzhba-v-rumyniia-2475534",
-      "importance": 60
+      "importance": 55
     },
     {
       "id": "https://www.segabg.com/hot/category-the-war/svalenata-raketa-nad-finlandiya-poredna-bezotgovorna-provokaciya-rusiya",
@@ -752,7 +774,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/bd5a6d83-6c1b-4228-8b2e-d7b443439d78.jpeg",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-the-war/svalenata-raketa-nad-finlandiya-poredna-bezotgovorna-provokaciya-rusiya",
-      "importance": 25
+      "importance": 21
     },
     {
       "id": "CBMiSkFVX3lxTE1aUXlKYnJLZHFreDBwaGRvTTktNFFkdTUxLTNKNVF1MzBCSVZYeWtTb3pHSmk0dk9fSExveF9mcGZEbTFFWDBvQUl3",
@@ -763,7 +785,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiSkFVX3lxTE1aUXlKYnJLZHFreDBwaGRvTTktNFFkdTUxLTNKNVF1MzBCSVZYeWtTb3pHSmk0dk9fSExveF9mcGZEbTFFWDBvQUl3",
-      "importance": 21
+      "importance": 17
     },
     {
       "id": "https://bntnews.bg/news/kak-da-polzvame-medicinska-pomosht-po-praznicite-obyasniha-ot-nzok-1429176news.html",
@@ -775,7 +797,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/2f730f624133415183ae9c6bf4bc03bc.jpeg",
       "category": "science",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/kyde-da-potyrsim-lekar-po-praznicite-po-liniia-na-nzok-2475530",
-      "importance": 71
+      "importance": 66
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564193/",
@@ -787,7 +809,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798210272.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564193/",
-      "importance": 57
+      "importance": 53
     },
     {
       "id": "https://bntnews.bg/news/silen-snegovalezh-i-namalena-vidimost-na-prohoda-shipka-shofyorite-da-tragvat-podgotveni-za-zimni-usloviya-1429175news.html",
@@ -799,7 +821,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/285c5a9585e89d257fe90d2fe47ea5d2.jpeg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/silen-snegovalezh-i-namalena-vidimost-na-prohoda-shipka-shofyorite-da-tragvat-podgotveni-za-zimni-usloviya-1429175news.html",
-      "importance": 26
+      "importance": 22
     },
     {
       "id": "https://dariknews.bg/novini/sviat/goliam-pozhar-v-restorant-v-saraevo-ima-zaginali-2475532",
@@ -811,7 +833,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51307/51307871/990-552-pozhar-pechka-hrana.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/goliam-pozhar-v-restorant-v-saraevo-ima-zaginali-2475532",
-      "importance": 61
+      "importance": 56
     },
     {
       "id": "CBMiwAFBVV95cUxOaTNLOGM4M1RNenJDTUpCMW1jTV9LMW9yZ2ZSbEx4TGMzT2JhUlhxcURBekw3ZmxCb2NNYlQwajBoWDhUUDRDQjZtdUNSZWtNSlZrdy1sYkNNdm14QjlWU3Naam1CZHE3N29mLWlQMmtqQ1RVSW13bXdJaDQ1UDc0RE04SktUOXdETEJDMjBrMU16dHRNZzVUMTdxX1NYMmtxZE1qUEdraERVaDNNRFl3Y3JCR2pIUGU3LUhjVllCbDc",
@@ -822,18 +844,18 @@
       "sourceId": "bta",
       "category": "incidents",
       "storyId": "bta:CBMiwAFBVV95cUxOaTNLOGM4M1RNenJDTUpCMW1jTV9LMW9yZ2ZSbEx4TGMzT2JhUlhxcURBekw3ZmxCb2NNYlQwajBoWDhUUDRDQjZtdUNSZWtNSlZrdy1sYkNNdm14QjlWU3Naam1CZHE3N29mLWlQMmtqQ1RVSW13bXdJaDQ1UDc0RE04SktUOXdETEJDMjBrMU16dHRNZzVUMTdxX1NYMmtxZE1qUEdraERVaDNNRFl3Y3JCR2pIUGU3LUhjVllCbDc",
-      "importance": 18
+      "importance": 13
     },
     {
-      "id": "CBMiSkFVX3lxTFA0RklVVjFzU0ItdWtJdGptalpmTUJyTFFRZ2JRSEozek5TUmNMUUhURTBScUZzNkJoM2ZmUDVuS1FUSFoyLTBERkNn",
-      "title": "Светлата звезда, запътена към Витлеем, търси ожаднелите сърца, за да ги напои с мир и радост, каза Старозагорският митрополит Киприан",
+      "id": "CBMid0FVX3lxTE8yeXFabW00c0tJRGpIRFU5U3VENHF5N0NicHFhZ3NCTkZiaVItRlVCeEVyLXg4OXNSaFdhWV9zQ09iYjhtV2g3NEJiSjNKOW5TVF8zNnlDZGtsbWFQbnNYQms3aWNhdzFQVkVJNTV1ZU5sUHZSQWFR",
+      "title": "Публиката пя с Лили Иванова на концерта в спортна зала \"Дружба\" в Хасково",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0RklVVjFzU0ItdWtJdGptalpmTUJyTFFRZ2JRSEozek5TUmNMUUhURTBScUZzNkJoM2ZmUDVuS1FUSFoyLTBERkNn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yeXFabW00c0tJRGpIRFU5U3VENHF5N0NicHFhZ3NCTkZiaVItRlVCeEVyLXg4OXNSaFdhWV9zQ09iYjhtV2g3NEJiSjNKOW5TVF8zNnlDZGtsbWFQbnNYQms3aWNhdzFQVkVJNTV1ZU5sUHZSQWFR?oc=5",
       "pubDate": "2026-12-25T15:02:00.000Z",
       "sourceId": "bta",
-      "category": "bulgaria",
-      "storyId": "bta:CBMiSkFVX3lxTFA0RklVVjFzU0ItdWtJdGptalpmTUJyTFFRZ2JRSEozek5TUmNMUUhURTBScUZzNkJoM2ZmUDVuS1FUSFoyLTBERkNn",
-      "importance": 21
+      "category": "culture",
+      "storyId": "bta:CBMid0FVX3lxTE8yeXFabW00c0tJRGpIRFU5U3VENHF5N0NicHFhZ3NCTkZiaVItRlVCeEVyLXg4OXNSaFdhWV9zQ09iYjhtV2g3NEJiSjNKOW5TVF8zNnlDZGtsbWFQbnNYQms3aWNhdzFQVkVJNTV1ZU5sUHZSQWFR",
+      "importance": 10
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564191/",
@@ -845,7 +867,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798210074.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564191/",
-      "importance": 25
+      "importance": 21
     },
     {
       "id": "https://www.economic.bg/bg/a/view/kolko-ujazvimo-e-digitalnoto-bankirane-v-erata-na-ai",
@@ -857,7 +879,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157536/narrow_image/shopping-online-depositphotos-42316493-l.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/kolko-ujazvimo-e-digitalnoto-bankirane-v-erata-na-ai",
-      "importance": 28
+      "importance": 23
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564192/",
@@ -869,7 +891,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798210578.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564192/",
-      "importance": 25
+      "importance": 21
     },
     {
       "id": "https://bntnews.bg/news/papata-predupredi-za-riskovete-ot-izkustveniya-intelekt-v-tradicionnata-si-blagosloviya-urbi-et-orbi-1429174news.html",
@@ -881,7 +903,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/eceae0463f39481d8143e6e124cde257.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/papata-predupredi-za-riskovete-ot-izkustveniya-intelekt-v-tradicionnata-si-blagosloviya-urbi-et-orbi-1429174news.html",
-      "importance": 74
+      "importance": 70
     },
     {
       "id": "CBMiswFBVV95cUxQeF9SeUpVdmFlSFdFanNVTkpCa3pjdklGVEpHMUxQTGtZSUFpMHBaUWNkUDZvNzlvbWk0bXNlQXYzRDQyNFJoRU9INXlPYllWTHlZTENGSjg5cThFZkpzYWlJOXpXQndHdTBLYks0TDNIWElyaUx3dHdTcGZvOWlEUjZSdWk5b0M5bjV5TEFZcTlRaGlNbWwxalNiUHF3LU94Q0xLcXdHbE1JSEwxYkpVSzdDdw",
@@ -892,7 +914,7 @@
       "sourceId": "bta",
       "category": "world",
       "storyId": "bta:CBMiswFBVV95cUxQeF9SeUpVdmFlSFdFanNVTkpCa3pjdklGVEpHMUxQTGtZSUFpMHBaUWNkUDZvNzlvbWk0bXNlQXYzRDQyNFJoRU9INXlPYllWTHlZTENGSjg5cThFZkpzYWlJOXpXQndHdTBLYks0TDNIWElyaUx3dHdTcGZvOWlEUjZSdWk5b0M5bjV5TEFZcTlRaGlNbWwxalNiUHF3LU94Q0xLcXdHbE1JSEwxYkpVSzdDdw",
-      "importance": 20
+      "importance": 16
     },
     {
       "id": "CBMivgFBVV95cUxOT1d0REhoMVdidENYOHp5VGRVX0Fvd1JoRzAyZ3BuVTktRXA2NmJISnpreTlNM1loZHkwZl8tc1kzQlkwLWNvNmR2Zk5KdFYxc1dXb2k3Z2lzalBubVJ3U3VMQTNOVEphUFNBQzVST0JaU3BjRF9Tb2RfS1FRNjdMVkc3YXZJRzFBQjZuYk8tYmhtY1NPaEI5Rk5GUnVYRGNMaEp2YUFZVU1yU2Nka2JpMml4Vi1haDlxNEtyVDRn",
@@ -903,7 +925,7 @@
       "sourceId": "bta",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564193/",
-      "importance": 57
+      "importance": 53
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564190/",
@@ -915,7 +937,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798209446.jpeg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564190/",
-      "importance": 24
+      "importance": 20
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/zadurzhaha-obvinen-za-katastrofata-ubila-bashta-i-bebe-na-budni-vecher",
@@ -927,7 +949,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/katas_0.jpg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/obviniha-shofiora-prichinil-katastrofata-sys-zaginali-myzh-i-bebe-2475525",
-      "importance": 86
+      "importance": 76
     },
     {
       "id": "https://bntnews.bg/news/yaponiya-se-saglasi-da-izplati-rekordnite-1025-mlrd-dolara-za-izdrazhka-na-amerikanskite-voiski-na-svoya-teritoriya-1429171news.html",
@@ -939,7 +961,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/7482d7ce7726c5169341064ec4274512.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/yaponiya-se-saglasi-da-izplati-rekordnite-1025-mlrd-dolara-za-izdrazhka-na-amerikanskite-voiski-na-svoya-teritoriya-1429171news.html",
-      "importance": 25
+      "importance": 21
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50654",
@@ -951,7 +973,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjkxMTMsInB1ciI6ImJsb2JfaWQifX0=--48498d0c202cc30faae544f03ec6a102075b36fc/doctor_.jpg",
       "category": "science",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/kyde-da-potyrsim-lekar-po-praznicite-po-liniia-na-nzok-2475530",
-      "importance": 71
+      "importance": 66
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564189/",
@@ -963,7 +985,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1797594112.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564189/",
-      "importance": 24
+      "importance": 20
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/kyde-da-potyrsim-lekar-po-praznicite-po-liniia-na-nzok-2475530",
@@ -975,7 +997,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/45744/45744928/990-552-lekar.jpg",
       "category": "science",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/kyde-da-potyrsim-lekar-po-praznicite-po-liniia-na-nzok-2475530",
-      "importance": 71
+      "importance": 66
     },
     {
       "id": "https://dariknews.bg/regioni/sofiia/stolichna-obshtina-syobshti-za-kiberataka-sreshtu-sajta-na-napravlenie-gradsko-planirane-2475531",
@@ -987,7 +1009,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/50868/50868533/990-552-kiberataka.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/sofiia/stolichna-obshtina-syobshti-za-kiberataka-sreshtu-sajta-na-napravlenie-gradsko-planirane-2475531",
-      "importance": 26
+      "importance": 22
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564188/",
@@ -999,7 +1021,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798208193.jpg",
       "category": "culture",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564188/",
-      "importance": 18
+      "importance": 14
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/turciya-predstavi-nov-prototip-na-iztrebitelya-kaan",
@@ -1011,7 +1033,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/tusas-kaan-p1.jpg",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/turciya-predstavi-nov-prototip-na-iztrebitelya-kaan",
-      "importance": 24
+      "importance": 20
     },
     {
       "id": "CBMiT0FVX3lxTE8wRzI2ZnZHRHFjVERTaVVlalZ2ZUVwZ2R4ZU5PcHhIWG0tZmdEVXJXQll4U0JtT0N1WlJtZGZ4N0hCX2d1SmppY3RuZ000Vnc",
@@ -1022,7 +1044,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiT0FVX3lxTE8wRzI2ZnZHRHFjVERTaVVlalZ2ZUVwZ2R4ZU5PcHhIWG0tZmdEVXJXQll4U0JtT0N1WlJtZGZ4N0hCX2d1SmppY3RuZ000Vnc",
-      "importance": 20
+      "importance": 16
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564186/",
@@ -1034,7 +1056,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798207928.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564186/",
-      "importance": 24
+      "importance": 20
     },
     {
       "id": "https://bntnews.bg/news/finlandskiyat-prezident-letyashtiyat-obekt-svalen-nad-stranata-na-23-dekemvri-e-ruska-krilata-raketa-1429170news.html",
@@ -1046,7 +1068,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/710355636ac043affaef3314698e87d5.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/finlandskiyat-prezident-letyashtiyat-obekt-svalen-nad-stranata-na-23-dekemvri-e-ruska-krilata-raketa-1429170news.html",
-      "importance": 57
+      "importance": 53
     },
     {
       "id": "CBMiuwFBVV95cUxNY0FZb1JRN3M0QWdPdFNpc0FOcDVWVlE2ZFhFTXBQTU5KSXBhTzQwTlRadHYwMko4TWlkWlJSVFE4SzRwYmxudmJCRzFYQnhfampLM0NQbUlRWWpWbnVidFh2TFNiR1V3SHlQR2dHVzRiWEdobG1SbnZZQjA4TDNhT2NwLVViZ2tYQ29qNjk0djJmTmswQzlIcTFiQ1J0SjhxWHRwcVdWc0E4Q01LczhjZWJDNDlBNy1KQlF3",
@@ -1057,7 +1079,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiuwFBVV95cUxNY0FZb1JRN3M0QWdPdFNpc0FOcDVWVlE2ZFhFTXBQTU5KSXBhTzQwTlRadHYwMko4TWlkWlJSVFE4SzRwYmxudmJCRzFYQnhfampLM0NQbUlRWWpWbnVidFh2TFNiR1V3SHlQR2dHVzRiWEdobG1SbnZZQjA4TDNhT2NwLVViZ2tYQ29qNjk0djJmTmswQzlIcTFiQ1J0SjhxWHRwcVdWc0E4Q01LczhjZWJDNDlBNy1KQlF3",
-      "importance": 19
+      "importance": 15
     },
     {
       "id": "CBMilgFBVV95cUxNeFZ0VTlKTTZ2MVNKdHZoQXJOOVpRazJyMWVIMlQxZ2RhOVpRdVFnbHh0WklTR1FVTDJKdlBtVDJ6bEVVUDVRaGZXZXhHbkZOdXY3V0duNy1uTUZJaThyVS1zM0hseEpzZnVVQUhEMkV2cTNKd2hGajAzT1paZkF6cHlxT0ZWSGRVOTEwZXE2UVNkNV9ybGc",
@@ -1068,7 +1090,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMilgFBVV95cUxNeFZ0VTlKTTZ2MVNKdHZoQXJOOVpRazJyMWVIMlQxZ2RhOVpRdVFnbHh0WklTR1FVTDJKdlBtVDJ6bEVVUDVRaGZXZXhHbkZOdXY3V0duNy1uTUZJaThyVS1zM0hseEpzZnVVQUhEMkV2cTNKd2hGajAzT1paZkF6cHlxT0ZWSGRVOTEwZXE2UVNkNV9ybGc",
-      "importance": 19
+      "importance": 15
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564187/",
@@ -1080,7 +1102,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798206678.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564187/",
-      "importance": 23
+      "importance": 20
     },
     {
       "id": "https://dariknews.bg/regioni/dobrich/diado-koleda-se-spusna-ot-pokriva-na-bolnicata-v-dobrich-za-da-zaradva-malkite-pacienti-2475529",
@@ -1092,7 +1114,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51433/51433280/990-552-diado-koleda-se-spusna-ot-pokriva-na-bolnicata-v-dobrich.jpg",
       "category": "science",
       "storyId": "darik:https://dariknews.bg/regioni/dobrich/diado-koleda-se-spusna-ot-pokriva-na-bolnicata-v-dobrich-za-da-zaradva-malkite-pacienti-2475529",
-      "importance": 90
+      "importance": 88
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564185/",
@@ -1104,7 +1126,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798206047.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564185/",
-      "importance": 24
+      "importance": 20
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50653",
@@ -1116,7 +1138,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMjAzLCJwdXIiOiJibG9iX2lkIn19--09cdaa61f5aae7bfb997991c116b78af28c1a560/finland%20.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/finlandskiyat-prezident-letyashtiyat-obekt-svalen-nad-stranata-na-23-dekemvri-e-ruska-krilata-raketa-1429170news.html",
-      "importance": 57
+      "importance": 53
     },
     {
       "id": "CBMiT0FVX3lxTE1Wa3ZCRkZUZlQ2Zm5FUTFCdHA4Qlp0V2N4Mmg4S1dhRFJsc0p0QjZtcHJ6UFA0N1JQMmxRcHdIaTQxNnh2UGUyR3d6ZVd2VFE",
@@ -1127,7 +1149,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiT0FVX3lxTE1Wa3ZCRkZUZlQ2Zm5FUTFCdHA4Qlp0V2N4Mmg4S1dhRFJsc0p0QjZtcHJ6UFA0N1JQMmxRcHdIaTQxNnh2UGUyR3d6ZVd2VFE",
-      "importance": 19
+      "importance": 15
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564159/",
@@ -1139,7 +1161,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798197306.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564159/",
-      "importance": 23
+      "importance": 19
     },
     {
       "id": "https://bntnews.bg/news/dyado-koleda-se-spusna-ot-pokriva-na-bolnicata-v-dobrich-za-da-zaradva-malkite-pacienti-1429164news.html",
@@ -1151,7 +1173,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/3d7509eb03b8133cf84f69e9d5c7c01f.JPG",
       "category": "science",
       "storyId": "darik:https://dariknews.bg/regioni/dobrich/diado-koleda-se-spusna-ot-pokriva-na-bolnicata-v-dobrich-za-da-zaradva-malkite-pacienti-2475529",
-      "importance": 90
+      "importance": 88
     },
     {
       "id": "https://www.segabg.com/hot/category-culture/za-da-stane-koleden-hit-sa-nuzhni-desetiletiya",
@@ -1163,7 +1185,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2022/11/5225005.jpg",
       "category": "culture",
       "storyId": "sega:https://www.segabg.com/hot/category-culture/za-da-stane-koleden-hit-sa-nuzhni-desetiletiya",
-      "importance": 16
+      "importance": 13
     },
     {
       "id": "https://www.economic.bg/bg/a/view/kyde-po-sveta-horata-ostarjavat-v-naj-dobro-zdrave",
@@ -1173,9 +1195,9 @@
       "pubDate": "2026-12-25T13:00:35.000Z",
       "sourceId": "economic",
       "imageUrl": "https://www.economic.bg/web/files/articles/157530/narrow_image/kyde-horata-ostarjavat-naj-zdravoslovno.jpg",
-      "category": "economy",
-      "storyId": "economic:https://www.economic.bg/bg/a/view/kyde-po-sveta-horata-ostarjavat-v-naj-dobro-zdrave",
-      "importance": 61
+      "category": "bulgaria",
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50643",
+      "importance": 71
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/nov-zhivot-na-rozhdestvo-momichence-se-rodi-v-pyrvata-minuta-na-koleda-snimki-2475528",
@@ -1187,7 +1209,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/45128/45128982/990-552-bebe-koleda.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/nov-zhivot-na-rozhdestvo-momichence-se-rodi-v-pyrvata-minuta-na-koleda-snimki-2475528",
-      "importance": 23
+      "importance": 19
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50652",
@@ -1199,7 +1221,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMTk4LCJwdXIiOiJibG9iX2lkIn19--19df389a1449eee490e31276dd5fddda0e849e26/%D1%82%D1%80%D1%8A%D0%BC%D0%BF%20%D0%BC%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D1%8F%20.jpg",
       "category": "world",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50652",
-      "importance": 22
+      "importance": 19
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564183/",
@@ -1211,7 +1233,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798202283.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/papata-predupredi-za-riskovete-ot-izkustveniya-intelekt-v-tradicionnata-si-blagosloviya-urbi-et-orbi-1429174news.html",
-      "importance": 74
+      "importance": 70
     },
     {
       "id": "CBMiugFBVV95cUxONlNxMnBPaTV2akk1SGFFOWZfamRSWnhaV2FFNGFZbDZZVVNBb0diMDRNVVFuaWY1aWM5OV9vdWVJV0dHMTZXRGp6dS1BbGhPNnc1UmxPRnlPQkVCSFVUMldZbjV2N2pyTmx3VXVjQVdraEV0VXBDVE5kM3hYUHd4SVVxUVh0Y1pSMWNGQnFXMkFnUVNXT3VFTWxyZ0h5VHlCbEJ6S3VhTDUtMG5Xd0Y1RlhVdGVwS3ZCbGc",
@@ -1222,7 +1244,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiugFBVV95cUxONlNxMnBPaTV2akk1SGFFOWZfamRSWnhaV2FFNGFZbDZZVVNBb0diMDRNVVFuaWY1aWM5OV9vdWVJV0dHMTZXRGp6dS1BbGhPNnc1UmxPRnlPQkVCSFVUMldZbjV2N2pyTmx3VXVjQVdraEV0VXBDVE5kM3hYUHd4SVVxUVh0Y1pSMWNGQnFXMkFnUVNXT3VFTWxyZ0h5VHlCbEJ6S3VhTDUtMG5Xd0Y1RlhVdGVwS3ZCbGc",
-      "importance": 18
+      "importance": 15
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/varnenskoto-asparuhovo-ostana-bez-tok-za-praznika",
@@ -1234,7 +1256,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2024/10/463485825_1090051899764670_578330463298096126_n.jpg",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/varnenskoto-asparuhovo-ostana-bez-tok-za-praznika",
-      "importance": 22
+      "importance": 19
     },
     {
       "id": "https://bntnews.bg/news/zadarzhaha-shofyora-prichinil-tezhkata-katastrofa-pri-koyato-zaginaha-bashta-i-bebe-1429161news.html",
@@ -1246,7 +1268,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/083bf9d866ec5018f3fb003687e2b5ec.jpeg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/obviniha-shofiora-prichinil-katastrofata-sys-zaginali-myzh-i-bebe-2475525",
-      "importance": 86
+      "importance": 76
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564182/",
@@ -1258,7 +1280,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1778093932.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564182/",
-      "importance": 23
+      "importance": 19
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564161/",
@@ -1270,7 +1292,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798202536.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564161/",
-      "importance": 22
+      "importance": 19
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564181/",
@@ -1282,7 +1304,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798202205.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564181/",
-      "importance": 22
+      "importance": 19
     },
     {
       "id": "CBMiVEFVX3lxTFBlRTJCUGkySjJMUVZhZkVUWmc1X0pZUWZRTzBEV01qbktkbHd1REdMY2lWVW1jb0tMNFpMZGxyNGhqazhtaEZQRFJRam5yMHgyZ0FaZw",
@@ -1293,7 +1315,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiVEFVX3lxTFBlRTJCUGkySjJMUVZhZkVUWmc1X0pZUWZRTzBEV01qbktkbHd1REdMY2lWVW1jb0tMNFpMZGxyNGhqazhtaEZQRFJRam5yMHgyZ0FaZw",
-      "importance": 18
+      "importance": 14
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50651",
@@ -1305,7 +1327,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDU1ODUsInB1ciI6ImJsb2JfaWQifX0=--dde79553fd00ccaad34576cc95d659ea6bfadf52/%D0%9F%D0%B0%D1%82%D1%80%D1%83%D0%BB%D0%BA%D0%B0_%D0%BA%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D0%B0_%D1%81%D1%82%D0%BE%D0%BA.jpg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/obviniha-shofiora-prichinil-katastrofata-sys-zaginali-myzh-i-bebe-2475525",
-      "importance": 86
+      "importance": 76
     },
     {
       "id": "https://bntnews.bg/news/koledari-pyaha-i-narichaha-za-zdrave-v-centara-na-stara-zagora-na-rozhdestvo-hristovo-snimki-1429159news.html",
@@ -1317,7 +1339,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/40dfae72148f48e9dd4c58f1a81a8fec.jpg",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/koledari-pyaha-i-narichaha-za-zdrave-v-centara-na-stara-zagora-na-rozhdestvo-hristovo-snimki-1429159news.html",
-      "importance": 23
+      "importance": 20
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564178/",
@@ -1329,7 +1351,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798201160.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564178/",
-      "importance": 22
+      "importance": 19
     },
     {
       "id": "https://dariknews.bg/regioni/sliven/devet-dni-bez-voda-v-selo-liubenec-pozhar-unishtozhi-kyshta-navryh-bydni-vecher-2475526",
@@ -1341,7 +1363,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51370/51370827/990-552-goriashta-kyshta.jpg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/regioni/sliven/devet-dni-bez-voda-v-selo-liubenec-pozhar-unishtozhi-kyshta-navryh-bydni-vecher-2475526",
-      "importance": 60
+      "importance": 54
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564176/",
@@ -1352,8 +1374,8 @@
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798200478.jpg",
       "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/25/564176/",
-      "importance": 22
+      "storyId": "sega:https://www.segabg.com/hot/maldivite-zabraniha-koleda",
+      "importance": 50
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50650",
@@ -1365,7 +1387,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMTU5LCJwdXIiOiJibG9iX2lkIn19--86900701261768f9ba24cf83dc0288ede7a80c5a/holdovers%20christams%20main%20456.jpg",
       "category": "culture",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50650",
-      "importance": 15
+      "importance": 12
     },
     {
       "id": "https://bntnews.bg/news/kashta-izgorya-navrah-badni-vecher-v-selo-lyubenec-snimki-1429158news.html",
@@ -1377,7 +1399,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/d08d085f95414e7c7e641606e33e6c73.jpg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/regioni/sliven/devet-dni-bez-voda-v-selo-liubenec-pozhar-unishtozhi-kyshta-navryh-bydni-vecher-2475526",
-      "importance": 60
+      "importance": 54
     },
     {
       "id": "https://www.segabg.com/hot/category-the-war/putin-vika-kazarmata-286-000-rusnaci-prez-2027-g",
@@ -1389,18 +1411,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/pexels-c-a-1484236-2859053.jpg",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-the-war/putin-vika-kazarmata-286-000-rusnaci-prez-2027-g",
-      "importance": 21
-    },
-    {
-      "id": "CBMiugFBVV95cUxOTmtqN0xSRDNhdGpnWVdfWlEzSy1jLVd0YmFBcEwzejhEMkg0WncxYmN5dFh6bElRWVE2bFRYcUZYcnFWWmhHSGF5Vmg1QzNtRm12NUlpQm9OZktqa0RjcnVuZ18xV3FyU1ZFUGxPb0tNSjR0UkZ5SjlGWFc5R2s1MzlYMGZ2b1ludFU3T3N1bndkeTdLLTBhSUdBaERVZXVWYlRXem9VWUhyQXVhbElESHFUMTZ2M2k4ZFE",
-      "title": "Днес цялата християнска вселена празнува Рождество Христово, каза Пловдивският митрополит Николай",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTmtqN0xSRDNhdGpnWVdfWlEzSy1jLVd0YmFBcEwzejhEMkg0WncxYmN5dFh6bElRWVE2bFRYcUZYcnFWWmhHSGF5Vmg1QzNtRm12NUlpQm9OZktqa0RjcnVuZ18xV3FyU1ZFUGxPb0tNSjR0UkZ5SjlGWFc5R2s1MzlYMGZ2b1ludFU3T3N1bndkeTdLLTBhSUdBaERVZXVWYlRXem9VWUhyQXVhbElESHFUMTZ2M2k4ZFE?oc=5",
-      "pubDate": "2026-12-25T11:55:03.000Z",
-      "sourceId": "bta",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/25/564202/",
-      "importance": 60
+      "importance": 18
     },
     {
       "id": "CBMivgFBVV95cUxOQ0wzb2NoQzJuYVVzWFMyVjhoYy1kRXZsV21iWElrdDV4OGxLR3N5cU9fSWJaX01wYUFMSUFFbE9FT1g3TS1ZTzFlUEVsLVgwSzhfcVhvalNkUnVScWhZNlU5REFhdDRCMmZ0NjRjSm0zTXFVYmNFa0xHOEtNQzBBWkZBWGNVeVpQSFY1dXlZc1BZRUdxSlpoSkNqZGlnMGJGX1hrN1h5ZGJwOEswUzloVWR0T0thNHRxYmVLSXNn",
@@ -1411,7 +1422,7 @@
       "sourceId": "bta",
       "category": "sport",
       "storyId": "bta:CBMivgFBVV95cUxOQ0wzb2NoQzJuYVVzWFMyVjhoYy1kRXZsV21iWElrdDV4OGxLR3N5cU9fSWJaX01wYUFMSUFFbE9FT1g3TS1ZTzFlUEVsLVgwSzhfcVhvalNkUnVScWhZNlU5REFhdDRCMmZ0NjRjSm0zTXFVYmNFa0xHOEtNQzBBWkZBWGNVeVpQSFY1dXlZc1BZRUdxSlpoSkNqZGlnMGJGX1hrN1h5ZGJwOEswUzloVWR0T0thNHRxYmVLSXNn",
-      "importance": 12
+      "importance": 9
     },
     {
       "id": "https://www.segabg.com/hot/category-education/uchenici-smg-obraha-medalite-na-svetovnoto-otborno-purvenstvo-po-matematika",
@@ -1423,7 +1434,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/pexels-karola-g-6256067.jpg",
       "category": "sport",
       "storyId": "sega:https://www.segabg.com/hot/category-education/uchenici-smg-obraha-medalite-na-svetovnoto-otborno-purvenstvo-po-matematika",
-      "importance": 16
+      "importance": 13
     },
     {
       "id": "CBMiuAFBVV95cUxQX1RqRGNtd2RzVmVOc3NtQXh5Rng4WXpKVmZvZTJVbG1vb0xzZXVUb3dCMHh5RFBHZl9udXNkeW9VQnJsOGNOSmpvakViY0ZpT3Z3NzBoWld3UFBCeWRndFo3cTBUSjRjSDhfdHcyTHVkZE5wRjNidVpONkdBS0lUYmdMakpQX3ppRFNwZmFVVk5mUkJXU2ZXNEk0dTRsV2c4SE5VRDVCY3ByMWw3RVBSMG54eTRqekly",
@@ -1432,9 +1443,9 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1RqRGNtd2RzVmVOc3NtQXh5Rng4WXpKVmZvZTJVbG1vb0xzZXVUb3dCMHh5RFBHZl9udXNkeW9VQnJsOGNOSmpvakViY0ZpT3Z3NzBoWld3UFBCeWRndFo3cTBUSjRjSDhfdHcyTHVkZE5wRjNidVpONkdBS0lUYmdMakpQX3ppRFNwZmFVVk5mUkJXU2ZXNEk0dTRsV2c4SE5VRDVCY3ByMWw3RVBSMG54eTRqekly?oc=5",
       "pubDate": "2026-12-25T11:46:35.000Z",
       "sourceId": "bta",
-      "category": "bulgaria",
+      "category": "sport",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564202/",
-      "importance": 60
+      "importance": 50
     },
     {
       "id": "http://nova.bg/news/view/2026/12/25/564171/",
@@ -1446,7 +1457,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798199063.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/25/564171/",
-      "importance": 22
+      "importance": 18
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/obviniha-shofiora-prichinil-katastrofata-sys-zaginali-myzh-i-bebe-2475525",
@@ -1458,19 +1469,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51433/51433139/990-552-myzh-i-bebe-zaginaha-pri-katastrofa.jpg",
       "category": "incidents",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/obviniha-shofiora-prichinil-katastrofata-sys-zaginali-myzh-i-bebe-2475525",
-      "importance": 86
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/25/564169/",
-      "title": "2027 г. носи пет дълги уикенда: Как да планираме отпуската, за да почиваме повече",
-      "summary": "Най-дългите паузи от работа ще бъдат около Великден и Коледа",
-      "link": "https://nova.bg/news/view/2026/12/25/564169/2027-%D0%B3-%D0%BD%D0%BE%D1%81%D0%B8-%D0%BF%D0%B5%D1%82-%D0%B4%D1%8A%D0%BB%D0%B3%D0%B8-%D1%83%D0%B8%D0%BA%D0%B5%D0%BD%D0%B4%D0%B0-%D0%BA%D0%B0%D0%BA-%D0%B4%D0%B0-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%B0%D0%BC%D0%B5-%D0%BE%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D1%82%D0%B0-%D0%B7%D0%B0-%D0%B4%D0%B0-%D0%BF%D0%BE%D1%87%D0%B8%D0%B2%D0%B0%D0%BC%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D1%87%D0%B5/",
-      "pubDate": "2026-12-25T11:25:06.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798198465.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/25/564169/",
-      "importance": 21
+      "importance": 76
     }
   ]
 }
