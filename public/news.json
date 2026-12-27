@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:56:10.583Z",
+  "generatedAt": "2026-12-27T21:22:55.882Z",
   "sources": [
     {
       "id": "boulevard",
@@ -55,6 +55,582 @@
   "errors": [],
   "items": [
     {
+      "id": "https://bntnews.bg/news/boliviya-registrira-13-zhertvi-na-goreshta-valna-svarzana-s-yavlenieto-super-el-ninyo-1429335news.html",
+      "title": "Боливия регистрира 13 жертви на гореща вълна, свързана с явлението \"Супер Ел Ниньо\"",
+      "summary": "Екстремно високите температури, свързани с породената от явлението \"Супер Ел Ниньо\" гореща вълна в южната част на Боливия, отнеха живота на 13 души през последните 3 дни, предаде Франс прес, като се п...",
+      "link": "https://bntnews.bg/news/boliviya-registrira-13-zhertvi-na-goreshta-valna-svarzana-s-yavlenieto-super-el-ninyo-1429335news.html",
+      "pubDate": "2026-12-27T21:14:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/433881493e2b8b89b07848fa436bde13.jpg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/boliviya-registrira-13-zhertvi-na-goreshta-valna-svarzana-s-yavlenieto-super-el-ninyo-1429335news.html",
+      "importance": 37
+    },
+    {
+      "id": "https://bntnews.bg/news/radomir-saichich-e-noviyat-prezident-na-sarbiya-1429357news.html",
+      "title": "Радомир Саичич е новият президент на Сърбия",
+      "summary": "Радомир Саичич получава 86,6% на изборите за президент в Сърбия. Тези данни съобщиха от студентския щаб. Саичич направи специален жест към студентите, като покани до себе си на трибуната онези от тя...",
+      "link": "https://bntnews.bg/news/radomir-saichich-e-noviyat-prezident-na-sarbiya-1429357news.html",
+      "pubDate": "2026-12-27T21:04:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/7907454486b36fc8f9cb974d96c922f9.jpeg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
+      "importance": 100
+    },
+    {
+      "id": "https://dariknews.bg/novini/sviat/radomir-saichich-s-ubeditelna-pobeda-na-izborite-v-syrbiia-pri-istoricheski-niska-izbiratelna-aktivnost-2475598",
+      "title": "Радомир Саичич с убедителна победа на изборите в Сърбия при исторически ниска избирателна активност",
+      "summary": "Кандидатът на студентското движение Радомир Саичич печели президентските избори в Сърбия на първи тур с 83,7% от гласовете, или около 1,8 милиона гласа, съобщи наблюдателната организация CRTA.",
+      "link": "https://dariknews.bg/novini/sviat/radomir-saichich-s-ubeditelna-pobeda-na-izborite-v-syrbiia-pri-istoricheski-niska-izbiratelna-aktivnost-2475598",
+      "pubDate": "2026-12-27T20:52:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51433/51433705/990-552-radomir-saichich.jpg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
+      "importance": 100
+    },
+    {
+      "id": "CBMiogFBVV95cUxOSlUxVy03VExqSXBOVklUejNSUkdYR2x2QXlaYW1IU0t1RTJNdmpmSGplNzBZYkx6SGpqazVPT0hfSTZOV1g2U3R0TGo2eTY1S1B2OVltdzNCeFJDb3RFQ2pNZmJQNXhxUFFTM2xNaktBY1FKLWJfb05YQnQ5dHRuRHhEc3dVX0N5SFJ2Yk9OVFhWRElvTVJJd0Q1c1hVQUU3RVE",
+      "title": "Броят на жертвите при блъсканицата в Камерун достигна 21",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlUxVy03VExqSXBOVklUejNSUkdYR2x2QXlaYW1IU0t1RTJNdmpmSGplNzBZYkx6SGpqazVPT0hfSTZOV1g2U3R0TGo2eTY1S1B2OVltdzNCeFJDb3RFQ2pNZmJQNXhxUFFTM2xNaktBY1FKLWJfb05YQnQ5dHRuRHhEc3dVX0N5SFJ2Yk9OVFhWRElvTVJJd0Q1c1hVQUU3RVE?oc=5",
+      "pubDate": "2026-12-27T20:50:37.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMiogFBVV95cUxOSlUxVy03VExqSXBOVklUejNSUkdYR2x2QXlaYW1IU0t1RTJNdmpmSGplNzBZYkx6SGpqazVPT0hfSTZOV1g2U3R0TGo2eTY1S1B2OVltdzNCeFJDb3RFQ2pNZmJQNXhxUFFTM2xNaktBY1FKLWJfb05YQnQ5dHRuRHhEc3dVX0N5SFJ2Yk9OVFhWRElvTVJJd0Q1c1hVQUU3RVE",
+      "importance": 31
+    },
+    {
+      "id": "https://bntnews.bg/news/uvelichavat-se-patnite-taksi-v-garciya-1429344news.html",
+      "title": "Увеличават се пътните такси в Гърция",
+      "summary": "Увеличават се цените на толтаксите по магистралата Солун – Атина и по още пет направления. По маршрута Солун – Атина цената за лек автомобил в едната посока сега е 36 евро и 70 цента. Новата цена е 38...",
+      "link": "https://bntnews.bg/news/uvelichavat-se-patnite-taksi-v-garciya-1429344news.html",
+      "pubDate": "2026-12-27T20:42:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/box/img/noimage_m.jpg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/uvelichavat-se-patnite-taksi-v-garciya-1429344news.html",
+      "importance": 36
+    },
+    {
+      "id": "CBMiT0FVX3lxTE9qNnhNaFNXTVZfY1dPTUFNLUx0QUUtajdZVDNKa2pUX0FqeW41cVFRUTJKaXJCbWVCcHlkeE9JUUh3eW9hbXE4LTFQalNGVDQ",
+      "title": "APTOPIX Buccaneers Falcons Football",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qNnhNaFNXTVZfY1dPTUFNLUx0QUUtajdZVDNKa2pUX0FqeW41cVFRUTJKaXJCbWVCcHlkeE9JUUh3eW9hbXE4LTFQalNGVDQ?oc=5",
+      "pubDate": "2026-12-27T20:38:11.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMiT0FVX3lxTE9qNnhNaFNXTVZfY1dPTUFNLUx0QUUtajdZVDNKa2pUX0FqeW41cVFRUTJKaXJCbWVCcHlkeE9JUUh3eW9hbXE4LTFQalNGVDQ",
+      "importance": 30
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564333/",
+      "title": "Продължителността на съня може да е свързана със скоростта, с която стареят отделните органи",
+      "summary": "Хората, които спят твърде малко или прекалено много, по-често имат органи с биологична възраст над очакваната за годините им",
+      "link": "https://nova.bg/news/view/2026/12/27/564333/%D0%BF%D1%80%D0%BE%D0%B4%D1%8A%D0%BB%D0%B6%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0-%D0%BD%D0%B0-%D1%81%D1%8A%D0%BD%D1%8F-%D0%BC%D0%BE%D0%B6%D0%B5-%D0%B4%D0%B0-%D0%B5-%D1%81%D0%B2%D1%8A%D1%80%D0%B7%D0%B0%D0%BD%D0%B0-%D1%81%D1%8A%D1%81-%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%82%D0%B0-%D1%81-%D0%BA%D0%BE%D1%8F%D1%82%D0%BE-%D1%81%D1%82%D0%B0%D1%80%D0%B5%D1%8F%D1%82-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%BD%D0%B8%D1%82%D0%B5-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8/",
+      "pubDate": "2026-12-27T20:35:51.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1749222774.jpg",
+      "category": "science",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564333/",
+      "importance": 31
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-foreign-country/radomir-saichich-specheli-prezidentskite-izbori-surbiya",
+      "title": "Радомир Саичич спечели президентските избори в Сърбия",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-foreign-country/radomir-saichich-specheli-prezidentskite-izbori-surbiya",
+      "pubDate": "2026-12-27T20:22:14.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/radomir_saichich.jpeg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
+      "importance": 100
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564241/",
+      "title": "Откриха четири нови вида паяци в Китай (ВИДЕО)",
+      "summary": "Насекомите са намерени в защитена планинска местност в Чунцин",
+      "link": "https://nova.bg/news/view/2026/12/27/564241/%D0%BE%D1%82%D0%BA%D1%80%D0%B8%D1%85%D0%B0-%D1%87%D0%B5%D1%82%D0%B8%D1%80%D0%B8-%D0%BD%D0%BE%D0%B2%D0%B8-%D0%B2%D0%B8%D0%B4%D0%B0-%D0%BF%D0%B0%D1%8F%D1%86%D0%B8-%D0%B2-%D0%BA%D0%B8%D1%82%D0%B0%D0%B9-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE/",
+      "pubDate": "2026-12-27T20:15:52.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798290995.jpg",
+      "category": "world",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564241/",
+      "importance": 34
+    },
+    {
+      "id": "https://bntnews.bg/news/rast-na-turistite-v-rim-mezhdu-koleda-i-nova-godina-spad-na-cenite-v-hotelite-1429343news.html",
+      "title": "Ръст на туристите в Рим между Коледа и Нова година, спад на цените в хотелите",
+      "summary": "Рим отчита 6% увеличение на посетителите между Коледа и Нова година. Наблюдава се и спад на цените на хотелските стаи. Данни на туристически съвет на област Лацио сочат, че между Коледа и 3 януари,...",
+      "link": "https://bntnews.bg/news/rast-na-turistite-v-rim-mezhdu-koleda-i-nova-godina-spad-na-cenite-v-hotelite-1429343news.html",
+      "pubDate": "2026-12-27T20:09:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/76d0878a84f21115d3553b54ee464531.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/rast-na-turistite-v-rim-mezhdu-koleda-i-nova-godina-spad-na-cenite-v-hotelite-1429343news.html",
+      "importance": 35
+    },
+    {
+      "id": "CBMiuwFBVV95cUxPcm5CSnlmdktfQmVOeER1cUFmWHRKTjBkWE90X3ZvZ2hZX1lxODdpa1VPeDR0QjNRWFVITEpIb1V2VklHNWlPazdiVkVjcUNWczB3dzVyS1B6WWl3Y2Nkb05yMzlST0dKaVl5RUZHV0NkRnVPM1llZlNvaE82bTJXRkMzMWU4SThybVE2Z1hnOERlRkU0WlNtUDBEa0tnMUMzeVdnTC1XeVNVN21sSjZUMm05ZXJYM2pSaHgw",
+      "title": "Учени предлагат ново обяснение защо някои бозайници имат вертикални зеници, базирано на изследване на над 700 вида",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcm5CSnlmdktfQmVOeER1cUFmWHRKTjBkWE90X3ZvZ2hZX1lxODdpa1VPeDR0QjNRWFVITEpIb1V2VklHNWlPazdiVkVjcUNWczB3dzVyS1B6WWl3Y2Nkb05yMzlST0dKaVl5RUZHV0NkRnVPM1llZlNvaE82bTJXRkMzMWU4SThybVE2Z1hnOERlRkU0WlNtUDBEa0tnMUMzeVdnTC1XeVNVN21sSjZUMm05ZXJYM2pSaHgw?oc=5",
+      "pubDate": "2026-12-27T20:00:00.000Z",
+      "sourceId": "bta",
+      "category": "science",
+      "storyId": "bta:CBMiuwFBVV95cUxPcm5CSnlmdktfQmVOeER1cUFmWHRKTjBkWE90X3ZvZ2hZX1lxODdpa1VPeDR0QjNRWFVITEpIb1V2VklHNWlPazdiVkVjcUNWczB3dzVyS1B6WWl3Y2Nkb05yMzlST0dKaVl5RUZHV0NkRnVPM1llZlNvaE82bTJXRkMzMWU4SThybVE2Z1hnOERlRkU0WlNtUDBEa0tnMUMzeVdnTC1XeVNVN21sSjZUMm05ZXJYM2pSaHgw",
+      "importance": 25
+    },
+    {
+      "id": "https://dariknews.bg/novini/bylgariia/trevozhno-preduprezhdenie-ot-diana-rusinova-svlachishte-mozhe-da-zatvori-am-hemus-video-2475595",
+      "title": "Тревожно предупреждение от Диана Русинова: Свлачище може да затвори АМ „Хемус“ (ВИДЕО)",
+      "summary": "Ново свличане на земна маса е установено в района на анкерираната стена на автомагистрала „Хемус“. За това сигнализира председателят на Европейския център за транспортни политики Диана Русинова в публикация във Facebook.",
+      "link": "https://dariknews.bg/novini/bylgariia/trevozhno-preduprezhdenie-ot-diana-rusinova-svlachishte-mozhe-da-zatvori-am-hemus-video-2475595",
+      "pubDate": "2026-12-27T19:53:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51070/51070716/990-552-svlachishte.jpg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/trevozhno-preduprezhdenie-ot-diana-rusinova-svlachishte-mozhe-da-zatvori-am-hemus-video-2475595",
+      "importance": 34
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564304/",
+      "title": "Коледна магия на четири лапи: Чихуахуа дефилираха в Мексико (ВИДЕО)",
+      "summary": "Над 120 кучета в празнични премени се събраха в мексиканската столица",
+      "link": "https://nova.bg/news/view/2026/12/27/564304/%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%87%D0%B5%D1%82%D0%B8%D1%80%D0%B8-%D0%BB%D0%B0%D0%BF%D0%B8-%D1%87%D0%B8%D1%85%D1%83%D0%B0%D1%85%D1%83%D0%B0-%D0%B4%D0%B5%D1%84%D0%B8%D0%BB%D0%B8%D1%80%D0%B0%D1%85%D0%B0-%D0%B2-%D0%BC%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%BE-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE/",
+      "pubDate": "2026-12-27T19:50:39.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798379226.jpg",
+      "category": "world",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564304/",
+      "importance": 33
+    },
+    {
+      "id": "https://bntnews.bg/news/izbornite-sekcii-v-sarbiya-zatvoriha-1429353news.html",
+      "title": "Изборните секции в Сърбия затвориха",
+      "summary": "Студентското движение обяви, че за президент са гласували повече от 2 милиона души",
+      "link": "https://bntnews.bg/news/izbornite-sekcii-v-sarbiya-zatvoriha-1429353news.html",
+      "pubDate": "2026-12-27T19:49:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/7faae47e5aad3bf21e8ab0a1b725bbbf.JPG",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
+      "importance": 100
+    },
+    {
+      "id": "https://bntnews.bg/news/novi-iziskvaniya-za-avtomobilnite-aptechki-v-garciya-vlizat-v-sila-ot-1-yanuari-2027-g-1429337news.html",
+      "title": "Нови изисквания за автомобилните аптечки в Гърция влизат в сила от 1 януари 2027 г.",
+      "summary": "Българските шофьори, които планират пътуване до Гърция след Нова година, трябва да обърнат специално внимание на оборудването за оказване на първа помощ в автомобилите си. От 1 януари 2027 г. южната н...",
+      "link": "https://bntnews.bg/news/novi-iziskvaniya-za-avtomobilnite-aptechki-v-garciya-vlizat-v-sila-ot-1-yanuari-2027-g-1429337news.html",
+      "pubDate": "2026-12-27T19:43:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/7603b4de82bd641fabc3dcfdcc2deabb.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/novi-iziskvaniya-za-avtomobilnite-aptechki-v-garciya-vlizat-v-sila-ot-1-yanuari-2027-g-1429337news.html",
+      "importance": 34
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-sport/karlos-nasar-e-nositel-na-golyamata-nagrada-na-bok",
+      "title": "Карлос Насар е носител на голямата награда на БОК",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-sport/karlos-nasar-e-nositel-na-golyamata-nagrada-na-bok",
+      "pubDate": "2026-12-27T19:38:00.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/a9e29647-9158-48c4-84f7-7a72a2ebf6eb.jpeg",
+      "category": "sport",
+      "storyId": "sega:https://www.segabg.com/hot/category-sport/karlos-nasar-e-nositel-na-golyamata-nagrada-na-bok",
+      "importance": 27
+    },
+    {
+      "id": "CBMiV0FVX3lxTE4zdGdDem5pVzF2cUc4aWhtcGNyWHJjZ2s1VUlKeWhjaGZHTmdBWExoMVdOdm5fdmpTS2V2TnlLdDNhZzZlczFGMVd5djJYaUtJMTdoX2tFRQ",
+      "title": "APTOPIX Britain Premier League Soccer",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdGdDem5pVzF2cUc4aWhtcGNyWHJjZ2s1VUlKeWhjaGZHTmdBWExoMVdOdm5fdmpTS2V2TnlLdDNhZzZlczFGMVd5djJYaUtJMTdoX2tFRQ?oc=5",
+      "pubDate": "2026-12-27T19:36:22.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMiV0FVX3lxTE4zdGdDem5pVzF2cUc4aWhtcGNyWHJjZ2s1VUlKeWhjaGZHTmdBWExoMVdOdm5fdmpTS2V2TnlLdDNhZzZlczFGMVd5djJYaUtJMTdoX2tFRQ",
+      "importance": 28
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-technologies/astronavtite-priklyuchiha-uspeshno-remonta-na-mks",
+      "title": "Астронавтите приключиха успешно ремонта на МКС",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-technologies/astronavtite-priklyuchiha-uspeshno-remonta-na-mks",
+      "pubDate": "2026-12-27T19:28:34.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2022/07/111_24_0.jpg",
+      "category": "bulgaria",
+      "storyId": "sega:https://www.segabg.com/hot/category-technologies/astronavtite-priklyuchiha-uspeshno-remonta-na-mks",
+      "importance": 32
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564332/",
+      "title": "Радомир Саичич печели президентските избори в Сърбия с 83,7% от гласовете",
+      "summary": "Това показват първоначалните данни на наблюдателната организация CRTA",
+      "link": "https://nova.bg/news/view/2026/12/27/564332/%D1%80%D0%B0%D0%B4%D0%BE%D0%BC%D0%B8%D1%80-%D1%81%D0%B0%D0%B8%D1%87%D0%B8%D1%87-%D0%BF%D0%B5%D1%87%D0%B5%D0%BB%D0%B8-%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D1%82%D0%B5-%D0%B8%D0%B7%D0%B1%D0%BE%D1%80%D0%B8-%D0%B2-%D1%81%D1%8A%D1%80%D0%B1%D0%B8%D1%8F-%D1%81-837-%D0%BE%D1%82-%D0%B3%D0%BB%D0%B0%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%B5/",
+      "pubDate": "2026-12-27T19:27:13.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798402616.jpeg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
+      "importance": 100
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564331/",
+      "title": "Седем спортисти бяха отличени от БОК като най-успешни през 2026 г.",
+      "summary": "В залата присъстваха министърът на спорта, ректорът на НСА, председателят на БОК, както и президентът на Република България",
+      "link": "https://nova.bg/news/view/2026/12/27/564331/%D1%81%D0%B5%D0%B4%D0%B5%D0%BC-%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D1%81%D1%82%D0%B8-%D0%B1%D1%8F%D1%85%D0%B0-%D0%BE%D1%82%D0%BB%D0%B8%D1%87%D0%B5%D0%BD%D0%B8-%D0%BE%D1%82-%D0%B1%D0%BE%D0%BA-%D0%BA%D0%B0%D1%82%D0%BE-%D0%BD%D0%B0%D0%B9-%D1%83%D1%81%D0%BF%D0%B5%D1%88%D0%BD%D0%B8-%D0%BF%D1%80%D0%B5%D0%B7-2026-%D0%B3/",
+      "pubDate": "2026-12-27T19:25:10.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798399189.jpeg",
+      "category": "sport",
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50676",
+      "importance": 75
+    },
+    {
+      "id": "https://dariknews.bg/novini/sviat/trymp-shte-izdade-ukaz-za-zabrana-na-parichnite-prevodi-ot-sasht-kym-somaliia-2475593",
+      "title": "Тръмп ще издаде указ за забрана на паричните преводи от САЩ към Сомалия",
+      "summary": "Президентът на САЩ Доналд Тръмп обяви днес, че скоро ще издаде указ за забрана на паричните преводи от САЩ към Сомалия и заяви, без да представи доказателства, че парите, изпращани в африканската страна от сомалийски имигранти, редовно достигат до „престъпници,",
+      "link": "https://dariknews.bg/novini/sviat/trymp-shte-izdade-ukaz-za-zabrana-na-parichnite-prevodi-ot-sasht-kym-somaliia-2475593",
+      "pubDate": "2026-12-27T19:19:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51396/51396740/990-552-donald-trymp.jpg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/trymp-shte-izdade-ukaz-za-zabrana-na-parichnite-prevodi-ot-sasht-kym-somaliia-2475593",
+      "importance": 33
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564330/",
+      "title": "Путин заяви готовност за възстановяване на отношенията с Европа",
+      "summary": "Руският президент изрази надежда, че мирът в Украйна ще бъде постигнат възможно най-скоро",
+      "link": "https://nova.bg/news/view/2026/12/27/564330/%D0%BF%D1%83%D1%82%D0%B8%D0%BD-%D0%B7%D0%B0%D1%8F%D0%B2%D0%B8-%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BD%D0%BE%D1%81%D1%82-%D0%B7%D0%B0-%D0%B2%D1%8A%D0%B7%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%D1%82%D0%B0-%D1%81-%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B0/",
+      "pubDate": "2026-12-27T19:12:46.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1794940850.jpeg",
+      "category": "world",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564330/",
+      "importance": 32
+    },
+    {
+      "id": "https://bntnews.bg/news/promenliva-oblachnost-i-bez-valezhi-v-nachaloto-na-novata-sedmica-1429349news.html",
+      "title": "Променлива облачност и без валежи в началото на новата седмица",
+      "summary": "През нощта облачността ще е разкъсана, над Северна България – предимно значителна, ниска слоеста и на отделни места ще преръмява. Почти тихо време. Минималните температури ще са между минус 3° и 2°, в...",
+      "link": "https://bntnews.bg/news/promenliva-oblachnost-i-bez-valezhi-v-nachaloto-na-novata-sedmica-1429349news.html",
+      "pubDate": "2026-12-27T19:12:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/a8d9da4242e70fb6c1c04e34542005f6.jpeg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/promenliva-oblachnost-i-bez-valezhi-v-nachaloto-na-novata-sedmica-1429349news.html",
+      "importance": 33
+    },
+    {
+      "id": "https://bntnews.bg/news/zhiveya-s-boga-afrikanec-ot-kot-d-39ivoar-sluzhi-v-carkvata-sveta-troica-v-svilengrad-1429328news.html",
+      "title": "\"Живея с Бога\": Африканец от Кот д'Ивоар служи в църквата \"Света Троица\" в Свиленград",
+      "summary": "Африканец от Кот д'Ивоар е част от празничните служения в църквата \"Света Троица\" в Свиленград. Преди половин година Идрис Дийн бе ръкоположен за иподякон от Старозагорския митрополит Киприян и днес п...",
+      "link": "https://bntnews.bg/news/zhiveya-s-boga-afrikanec-ot-kot-d-39ivoar-sluzhi-v-carkvata-sveta-troica-v-svilengrad-1429328news.html",
+      "pubDate": "2026-12-27T18:58:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/355f618d72d3010b28a1f716489fb8fa.jpeg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/zhiveya-s-boga-afrikanec-ot-kot-d-39ivoar-sluzhi-v-carkvata-sveta-troica-v-svilengrad-1429328news.html",
+      "importance": 32
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564322/",
+      "title": "Коледна елха под водата: Водолази с костюми на Дядо Коледа се гмурнаха в Охридското езеро (ВИДЕО)",
+      "summary": "Необичайната инициатива е част от ежегодна традиция в Северна Македония",
+      "link": "https://nova.bg/news/view/2026/12/27/564322/%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%BD%D0%B0-%D0%B5%D0%BB%D1%85%D0%B0-%D0%BF%D0%BE%D0%B4-%D0%B2%D0%BE%D0%B4%D0%B0%D1%82%D0%B0-%D0%B2%D0%BE%D0%B4%D0%BE%D0%BB%D0%B0%D0%B7%D0%B8-%D1%81-%D0%BA%D0%BE%D1%81%D1%82%D1%8E%D0%BC%D0%B8-%D0%BD%D0%B0-%D0%B4%D1%8F%D0%B4%D0%BE-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0-%D1%81%D0%B5-%D0%B3%D0%BC%D1%83%D1%80%D0%BD%D0%B0%D1%85%D0%B0-%D0%B2-%D0%BE%D1%85%D1%80%D0%B8%D0%B4%D1%81%D0%BA%D0%BE%D1%82%D0%BE-%D0%B5%D0%B7%D0%B5%D1%80%D0%BE-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE/",
+      "pubDate": "2026-12-27T18:50:06.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798393823.jpg",
+      "category": "bulgaria",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564322/",
+      "importance": 31
+    },
+    {
+      "id": "CBMivgFBVV95cUxPRURFTjZId2dQVTRuVFJXOUhlc3dFdDFvMFdwbTVqbVdaMVl2WU1HRGUzc013MVpYYVE2Z2pBNGoyQ1FDUUExbEpkeEJDV2k4Sy00Q29XdmhUV0RObERaakJaaWlHM2JpelFmUzBXZV9QUGhOYlFJQ3hHd1JoVTN0TzNMWFppeGhWYkQ2a2VHVUpnRG53ZjB6ckxkcjc5UEZYcUpwU3hESTVXaG1VN3ptWXF2OV9QVE5SNXp3SW5B",
+      "title": "Манчестър Юнайтед излезе от зоната на изпадащите след победа над Нотингам Форест",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRURFTjZId2dQVTRuVFJXOUhlc3dFdDFvMFdwbTVqbVdaMVl2WU1HRGUzc013MVpYYVE2Z2pBNGoyQ1FDUUExbEpkeEJDV2k4Sy00Q29XdmhUV0RObERaakJaaWlHM2JpelFmUzBXZV9QUGhOYlFJQ3hHd1JoVTN0TzNMWFppeGhWYkQ2a2VHVUpnRG53ZjB6ckxkcjc5UEZYcUpwU3hESTVXaG1VN3ptWXF2OV9QVE5SNXp3SW5B?oc=5",
+      "pubDate": "2026-12-27T18:42:00.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMivgFBVV95cUxPRURFTjZId2dQVTRuVFJXOUhlc3dFdDFvMFdwbTVqbVdaMVl2WU1HRGUzc013MVpYYVE2Z2pBNGoyQ1FDUUExbEpkeEJDV2k4Sy00Q29XdmhUV0RObERaakJaaWlHM2JpelFmUzBXZV9QUGhOYlFJQ3hHd1JoVTN0TzNMWFppeGhWYkQ2a2VHVUpnRG53ZjB6ckxkcjc5UEZYcUpwU3hESTVXaG1VN3ptWXF2OV9QVE5SNXp3SW5B",
+      "importance": 26
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564321/",
+      "title": "Новините на NOVA NEWS (27.12.2026 - 20:00)",
+      "summary": "Гледайте цялата емисия",
+      "link": "https://nova.bg/news/view/2026/12/27/564321/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-nova-news-27122026-2000/",
+      "pubDate": "2026-12-27T18:36:49.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798396535.jpg",
+      "category": "bulgaria",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564321/",
+      "importance": 0
+    },
+    {
+      "id": "https://bntnews.bg/news/chudo-za-koleda-semeistvo-podari-moderna-lineika-na-speshniya-centar-v-primorsko-1429327news.html",
+      "title": "Чудо за Коледа: Семейство подари модерна линейка на Спешния център в Приморско",
+      "summary": "В навечерието на Рождество Христово младо семейство от Бургас подари на Приморско модерна линейка, от която общината има нужда от години. Преди няколко месеца семейство Николови имали нужда от спешн...",
+      "link": "https://bntnews.bg/news/chudo-za-koleda-semeistvo-podari-moderna-lineika-na-speshniya-centar-v-primorsko-1429327news.html",
+      "pubDate": "2026-12-27T18:32:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/f30d49f213c7fc7cf80b9caa887ec432.jpeg",
+      "category": "bulgaria",
+      "storyId": "bnt:https://bntnews.bg/news/chudo-za-koleda-semeistvo-podari-moderna-lineika-na-speshniya-centar-v-primorsko-1429327news.html",
+      "importance": 31
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564165/",
+      "title": "„Епизод 365“: Най-важните събития през 2026 година (Част 2)",
+      "summary": "12 месеца, изпълнени с моменти, които промениха хода на историята. Вижте годината през погледа на NOVA в „Епизод 365”",
+      "link": "https://nova.bg/news/view/2026/12/27/564165/%D0%B5%D0%BF%D0%B8%D0%B7%D0%BE%D0%B4-365-%D0%BD%D0%B0%D0%B9-%D0%B2%D0%B0%D0%B6%D0%BD%D0%B8%D1%82%D0%B5-%D1%81%D1%8A%D0%B1%D0%B8%D1%82%D0%B8%D1%8F-%D0%BF%D1%80%D0%B5%D0%B7-2026-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0-%D1%87%D0%B0%D1%81%D1%82-2/",
+      "pubDate": "2026-12-27T18:25:25.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798396086.jpg",
+      "category": "bulgaria",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564165/",
+      "importance": 31
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564320/",
+      "title": "Новините на NOVA (27.12.2026 - централна)",
+      "summary": "Гледайте цялата емисия",
+      "link": "https://nova.bg/news/view/2026/12/27/564320/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-nova-27122026-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D0%BD%D0%B0/",
+      "pubDate": "2026-12-27T18:16:29.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798393471.jpg",
+      "category": "bulgaria",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564320/",
+      "importance": 0
+    },
+    {
+      "id": "CBMiT0FVX3lxTFBaM0VVVXloV21QdE40ZWs3eXJWdmYwRW9IZ1EyNW1TQzNyMGJhWFRURHlvSUp3OXBaQlYwdVpNRk9BcmptZG5ndjJCVlVzcGM",
+      "title": "Patriots Jets Football",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaM0VVVXloV21QdE40ZWs3eXJWdmYwRW9IZ1EyNW1TQzNyMGJhWFRURHlvSUp3OXBaQlYwdVpNRk9BcmptZG5ndjJCVlVzcGM?oc=5",
+      "pubDate": "2026-12-27T18:16:16.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMiT0FVX3lxTFBaM0VVVXloV21QdE40ZWs3eXJWdmYwRW9IZ1EyNW1TQzNyMGJhWFRURHlvSUp3OXBaQlYwdVpNRk9BcmptZG5ndjJCVlVzcGM",
+      "importance": 26
+    },
+    {
+      "id": "https://bntnews.bg/news/mezhdu-izborite-i-razruhata-sarbiya-glasuva-za-prezident-a-horata-v-barich-se-opitvat-da-vazstanovyat-domovete-si-1429332news.html",
+      "title": "Между изборите и разрухата: Сърбия гласува за президент, а хората в Барич се опитват да възстановят домовете си",
+      "summary": "В Сърбия се провеждат ключови избори за президент и макар всички прогнози да сочат като победител номинирания от студентите професор по химия от Белградския университет Радомир Саичич – въпроси не лип...",
+      "link": "https://bntnews.bg/news/mezhdu-izborite-i-razruhata-sarbiya-glasuva-za-prezident-a-horata-v-barich-se-opitvat-da-vazstanovyat-domovete-si-1429332news.html",
+      "pubDate": "2026-12-27T18:15:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/745992f0b572339eb5ccda2e7181bfd7.JPG",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
+      "importance": 100
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564323/",
+      "title": "Жителите на Барич гласуват на променени адреси на президентските избори в Сърбия",
+      "summary": "Промяната се наложи след взривовете във военния завод „Първа искра“ и последвалата евакуация на населението",
+      "link": "https://nova.bg/news/view/2026/12/27/564323/%D0%B6%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%B1%D0%B0%D1%80%D0%B8%D1%87-%D0%B3%D0%BB%D0%B0%D1%81%D1%83%D0%B2%D0%B0%D1%82-%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B8-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D1%82%D0%B5-%D0%B8%D0%B7%D0%B1%D0%BE%D1%80%D0%B8-%D0%B2-%D1%81%D1%8A%D1%80%D0%B1%D0%B8%D1%8F/",
+      "pubDate": "2026-12-27T18:00:04.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798312755.jpg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
+      "importance": 100
+    },
+    {
+      "id": "https://bntnews.bg/news/zhelyaznata-carkva-v-istanbul-–-zhivata-pamet-na-balgarskiya-duh-rumen-radev-pochete-praznika-i-otkri-muzei-na-carigradskite-1429331news.html",
+      "title": "Желязната църква в Истанбул – живата памет на българския дух: Румен Радев почете празника и откри музей на цариградските българи (ОБЗОР)",
+      "summary": "Премиерът присъства на тържествената служба в храма \"Свети Стефан\" край Златния рог",
+      "link": "https://bntnews.bg/news/zhelyaznata-carkva-v-istanbul-–-zhivata-pamet-na-balgarskiya-duh-rumen-radev-pochete-praznika-i-otkri-muzei-na-carigradskite-1429331news.html",
+      "pubDate": "2026-12-27T18:00:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/f95fa79a15e70937ec5c51837e2e8851.jpeg",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
+      "importance": 89
+    },
+    {
+      "id": "https://www.segabg.com/hot/aqua-splash-e-obyaven-za-cveta-na-2027-g",
+      "title": "Aqua Splash е обявен за цвета на 2027 г.",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/aqua-splash-e-obyaven-za-cveta-na-2027-g",
+      "pubDate": "2026-12-27T17:46:06.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/aqua.jpg",
+      "category": "bulgaria",
+      "storyId": "sega:https://www.segabg.com/hot/aqua-splash-e-obyaven-za-cveta-na-2027-g",
+      "importance": 29
+    },
+    {
+      "id": "https://bntnews.bg/news/silni-vetrove-v-egeisko-more-sazdadoha-smushteniya-v-dvizhenieto-na-feribotite-v-garciya-1429338news.html",
+      "title": "Силни ветрове в Егейско море създадоха смущения в движението на фериботите в Гърция",
+      "summary": "Силни ветрове предизвикаха смущения в изпълнението на курсовете на фериботите в Егейско море, особено за Цикладските острови, съобщи АНА-МПА. На места силата на вятъра достига до осма – девета степен...",
+      "link": "https://bntnews.bg/news/silni-vetrove-v-egeisko-more-sazdadoha-smushteniya-v-dvizhenieto-na-feribotite-v-garciya-1429338news.html",
+      "pubDate": "2026-12-27T17:43:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/45adf594b9c1b42b7731e867af475917.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/silni-vetrove-v-egeisko-more-sazdadoha-smushteniya-v-dvizhenieto-na-feribotite-v-garciya-1429338news.html",
+      "importance": 30
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564317/",
+      "title": "Над 550 хиляди годишни винетки изтичат през януари и февруари",
+      "summary": "От АПИ препоръчват да проверим валидността на винетките си",
+      "link": "https://nova.bg/news/view/2026/12/27/564317/%D0%BD%D0%B0%D0%B4-550-%D1%85%D0%B8%D0%BB%D1%8F%D0%B4%D0%B8-%D0%B3%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%B8-%D0%B2%D0%B8%D0%BD%D0%B5%D1%82%D0%BA%D0%B8-%D0%B8%D0%B7%D1%82%D0%B8%D1%87%D0%B0%D1%82-%D0%BF%D1%80%D0%B5%D0%B7-%D1%8F%D0%BD%D1%83%D0%B0%D1%80%D0%B8-%D0%B8-%D1%84%D0%B5%D0%B2%D1%80%D1%83%D0%B0%D1%80%D0%B8/",
+      "pubDate": "2026-12-27T17:40:00.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798393094.jpg",
+      "category": "bulgaria",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564317/",
+      "importance": 29
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564318/",
+      "title": "В памет на своето дете: Как една майка иска да помогне на семействата на стотици онкоболни деца",
+      "summary": "Историята на Боряна Галчина NOVA разказа в репортаж преди няколко месеца",
+      "link": "https://nova.bg/news/view/2026/12/27/564318/%D0%B2-%D0%BF%D0%B0%D0%BC%D0%B5%D1%82-%D0%BD%D0%B0-%D1%81%D0%B2%D0%BE%D0%B5%D1%82%D0%BE-%D0%B4%D0%B5%D1%82%D0%B5-%D0%BA%D0%B0%D0%BA-%D0%B5%D0%B4%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B9%D0%BA%D0%B0-%D0%B8%D1%81%D0%BA%D0%B0-%D0%B4%D0%B0-%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%81%D0%B5%D0%BC%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D1%81%D1%82%D0%BE%D1%82%D0%B8%D1%86%D0%B8-%D0%BE%D0%BD%D0%BA%D0%BE%D0%B1%D0%BE%D0%BB%D0%BD%D0%B8-%D0%B4%D0%B5%D1%86%D0%B0/",
+      "pubDate": "2026-12-27T17:38:04.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798392967.jpg",
+      "category": "bulgaria",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564318/",
+      "importance": 29
+    },
+    {
+      "id": "CBMiT0FVX3lxTE05dTQ5OUlNaUc5NWtOUVQwNjFwaFNKa2k1TWZweHl1R010dHNfM082ejJQa3JROXo0SFd6eDBfSXo5V0d6bzZBUC1YUWFseGM",
+      "title": "APTOPIX Israel Palestinians Gaza",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05dTQ5OUlNaUc5NWtOUVQwNjFwaFNKa2k1TWZweHl1R010dHNfM082ejJQa3JROXo0SFd6eDBfSXo5V0d6bzZBUC1YUWFseGM?oc=5",
+      "pubDate": "2026-12-27T17:33:22.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMiT0FVX3lxTE05dTQ5OUlNaUc5NWtOUVQwNjFwaFNKa2k1TWZweHl1R010dHNfM082ejJQa3JROXo0SFd6eDBfSXo5V0d6bzZBUC1YUWFseGM",
+      "importance": 24
+    },
+    {
+      "id": "CBMiT0FVX3lxTE9MTWxFTEdldUFKU2FLY3JMQjItZE1reGtyUVNrcWV6ZzlTc2k3VzNoMkxycjgyU1pPOVZhU1lPUFBMdHowdDJBcnNqck9Ebk0",
+      "title": "APTOPIX India Kashmir Snow",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MTWxFTEdldUFKU2FLY3JMQjItZE1reGtyUVNrcWV6ZzlTc2k3VzNoMkxycjgyU1pPOVZhU1lPUFBMdHowdDJBcnNqck9Ebk0?oc=5",
+      "pubDate": "2026-12-27T17:33:11.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMiT0FVX3lxTE9MTWxFTEdldUFKU2FLY3JMQjItZE1reGtyUVNrcWV6ZzlTc2k3VzNoMkxycjgyU1pPOVZhU1lPUFBMdHowdDJBcnNqck9Ebk0",
+      "importance": 24
+    },
+    {
+      "id": "https://bntnews.bg/news/slovashkiyat-premier-robert-fico-pristigna-v-moskva-za-sreshta-s-prezidenta-putin-1429341news.html",
+      "title": "Словашкият премиер Роберт Фицо пристигна в Москва за среща с президента Путин",
+      "summary": "Словашкият премиер Роберт Фицо пристигна в Москва за среща с руския президент Владимир Путин. Визитата беше потвърдена от председателя на партия \"Обединени славяни\" Петер Марчек. По думите му посещен...",
+      "link": "https://bntnews.bg/news/slovashkiyat-premier-robert-fico-pristigna-v-moskva-za-sreshta-s-prezidenta-putin-1429341news.html",
+      "pubDate": "2026-12-27T17:29:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/793b404d5e1438081a045096e939a5b7.jpg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/slovashkiyat-premier-robert-fico-pristigna-v-moskva-za-sreshta-s-prezidenta-putin-1429341news.html",
+      "importance": 30
+    },
+    {
+      "id": "https://dariknews.bg/novini/sviat/myzh-se-opita-da-ograbi-policejska-kola-dokato-uniformenite-sa-vytre-2475590",
+      "title": "Мъж се опита да ограби полицейска кола, докато униформените са вътре",
+      "summary": "За титлата „злополучен крадец“ претендира 43-годишен мъж в Солун, който се опитал да ограби багажника на полицейски автомобил, докато в него се намирали двама служители на реда, съобщава гръцката държавна телевизия ЕРТ.",
+      "link": "https://dariknews.bg/novini/sviat/myzh-se-opita-da-ograbi-policejska-kola-dokato-uniformenite-sa-vytre-2475590",
+      "pubDate": "2026-12-27T17:22:00.000Z",
+      "sourceId": "darik",
+      "imageUrl": "https://m.netinfo.bg/media/images/51164/51164432/990-552-gyrciia-policiia.jpg",
+      "category": "world",
+      "storyId": "darik:https://dariknews.bg/novini/sviat/myzh-se-opita-da-ograbi-policejska-kola-dokato-uniformenite-sa-vytre-2475590",
+      "importance": 30
+    },
+    {
+      "id": "https://bntnews.bg/news/trima-migranti-byaha-izvadeni-martvi-ot-moreto-krai-ostrov-krit-1429336news.html",
+      "title": "Трима мигранти бяха извадени мъртви от морето край остров Крит",
+      "summary": "Трима души са били извадени от водата без признаци на живот по време на спасителна операция на 25 морски мили южно от град Йерапетра на гръцкия остров Крит, съобщи АНА-МПА. Засега няма официално потв...",
+      "link": "https://bntnews.bg/news/trima-migranti-byaha-izvadeni-martvi-ot-moreto-krai-ostrov-krit-1429336news.html",
+      "pubDate": "2026-12-27T17:12:00.000Z",
+      "sourceId": "bnt",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/07f8cc22a4b9b4d1d402d667802ec3a6.jpeg",
+      "category": "world",
+      "storyId": "bnt:https://bntnews.bg/news/trima-migranti-byaha-izvadeni-martvi-ot-moreto-krai-ostrov-krit-1429336news.html",
+      "importance": 29
+    },
+    {
+      "id": "https://www.segabg.com/hot/category-economy/vazhnite-srokove-koito-tryabva-da-sledim-poslednite-dni-na-2026-g",
+      "title": "Важните срокове, които трябва да следим в последните дни на 2026 г.",
+      "summary": "",
+      "link": "https://www.segabg.com/hot/category-economy/vazhnite-srokove-koito-tryabva-da-sledim-poslednite-dni-na-2026-g",
+      "pubDate": "2026-12-27T17:09:32.000Z",
+      "sourceId": "sega",
+      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/nap1.jpeg",
+      "category": "economy",
+      "storyId": "sega:https://www.segabg.com/hot/category-economy/vazhnite-srokove-koito-tryabva-da-sledim-poslednite-dni-na-2026-g",
+      "importance": 27
+    },
+    {
+      "id": "CBMiiwFBVV95cUxQdkNEbGZwQTdEU0tyUXhkQ09JMGhUaHhDVEhVUDI5WXhsaERsY0hkcUJ0NVg4a2NaNjNqc0R5em5qaUNpemhMeU9oZ3psS0JYR2RfeXR5Z3cyNkd3bGZHSnB2VUhJekl6S05wUlJ0T0xzMzUwZFptVEp5cEE2NWpUQVlRY1RudW5uS25F",
+      "title": "Община Пловдив пусна обществена поръчка за проект за облагородяването на южния бряг на река Марица",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdkNEbGZwQTdEU0tyUXhkQ09JMGhUaHhDVEhVUDI5WXhsaERsY0hkcUJ0NVg4a2NaNjNqc0R5em5qaUNpemhMeU9oZ3psS0JYR2RfeXR5Z3cyNkd3bGZHSnB2VUhJekl6S05wUlJ0T0xzMzUwZFptVEp5cEE2NWpUQVlRY1RudW5uS25F?oc=5",
+      "pubDate": "2026-12-27T17:02:00.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMiiwFBVV95cUxQdkNEbGZwQTdEU0tyUXhkQ09JMGhUaHhDVEhVUDI5WXhsaERsY0hkcUJ0NVg4a2NaNjNqc0R5em5qaUNpemhMeU9oZ3psS0JYR2RfeXR5Z3cyNkd3bGZHSnB2VUhJekl6S05wUlJ0T0xzMzUwZFptVEp5cEE2NWpUQVlRY1RudW5uS25F",
+      "importance": 24
+    },
+    {
+      "id": "CBMiSkFVX3lxTE0yeVhqMjVOczJnM2RhRl81aEV0eHJtV3A3cWp1ajA4cmZ6UEFWd2ZPdHVVYjFwSGZzUVZkYUFXRHhNRnNrUGNMakd3",
+      "title": "Желязната църква „Свети Стефан“ в Истанбул е символ на силата на българския дух, каза премиерът Румен Радев на храмовия празник",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yeVhqMjVOczJnM2RhRl81aEV0eHJtV3A3cWp1ajA4cmZ6UEFWd2ZPdHVVYjFwSGZzUVZkYUFXRHhNRnNrUGNMakd3?oc=5",
+      "pubDate": "2026-12-27T17:02:00.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
+      "importance": 89
+    },
+    {
+      "id": "CBMiSkFVX3lxTE42dkowNnhyMGpnSk0wd2RBV2d0NlFrV01YQmZ4VlhQNjdHeHdVZ2pYUXpzZEk5SklsdEg5OUdtdlZpSUZaV01iS2lR",
+      "title": "Българският олимпийски комитет отличи най-успешните спортисти, треньори и млади таланти за 2026 година",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42dkowNnhyMGpnSk0wd2RBV2d0NlFrV01YQmZ4VlhQNjdHeHdVZ2pYUXpzZEk5SklsdEg5OUdtdlZpSUZaV01iS2lR?oc=5",
+      "pubDate": "2026-12-27T17:02:00.000Z",
+      "sourceId": "bta",
+      "category": "sport",
+      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50676",
+      "importance": 75
+    },
+    {
+      "id": "CBMiV0FVX3lxTE5MakJGRGxmckRBbmtwUzdoMDJJblhBUDFMaGxxNlVvUDMyM21Db3FkS3Z5aGVvNFJQRDdaeFo2bWVUMTNOOXRoTUNUazVvZGYxLUlwR1FyZw",
+      "title": "Canada World Junior Hockey",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MakJGRGxmckRBbmtwUzdoMDJJblhBUDFMaGxxNlVvUDMyM21Db3FkS3Z5aGVvNFJQRDdaeFo2bWVUMTNOOXRoTUNUazVvZGYxLUlwR1FyZw?oc=5",
+      "pubDate": "2026-12-27T17:02:00.000Z",
+      "sourceId": "bta",
+      "category": "bulgaria",
+      "storyId": "bta:CBMiV0FVX3lxTE5MakJGRGxmckRBbmtwUzdoMDJJblhBUDFMaGxxNlVvUDMyM21Db3FkS3Z5aGVvNFJQRDdaeFo2bWVUMTNOOXRoTUNUazVvZGYxLUlwR1FyZw",
+      "importance": 24
+    },
+    {
+      "id": "http://nova.bg/news/view/2026/12/27/564316/",
+      "title": "Любо Киров: Понякога щастието се намира в нещата, които правиш постоянно",
+      "summary": "Певецът с равносметка на успешната година, концертите, новата музика и вярата, която го води напред",
+      "link": "https://nova.bg/news/view/2026/12/27/564316/%D0%BB%D1%8E%D0%B1%D0%BE-%D0%BA%D0%B8%D1%80%D0%BE%D0%B2-%D0%BF%D0%BE%D0%BD%D1%8F%D0%BA%D0%BE%D0%B3%D0%B0-%D1%89%D0%B0%D1%81%D1%82%D0%B8%D0%B5%D1%82%D0%BE-%D1%81%D0%B5-%D0%BD%D0%B0%D0%BC%D0%B8%D1%80%D0%B0-%D0%B2-%D0%BD%D0%B5%D1%89%D0%B0%D1%82%D0%B0-%D0%BA%D0%BE%D0%B8%D1%82%D0%BE-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%88-%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BD%D0%BE/",
+      "pubDate": "2026-12-27T16:59:09.000Z",
+      "sourceId": "nova",
+      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798404638.jpg",
+      "category": "culture",
+      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564316/",
+      "importance": 22
+    },
+    {
       "id": "CBMiT0FVX3lxTE9TMjNQaEZPNjRYRmdUR3Y1RmdhTDZuWDhkMXFHTGE1UXdkc3Uwa0dMLXd2RnNTSE5LT1VTeWlJalVkZWp5eGIwc2htUXI0M3c",
       "title": "Cardinals Saints Football",
       "summary": "",
@@ -63,7 +639,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiT0FVX3lxTE9TMjNQaEZPNjRYRmdUR3Y1RmdhTDZuWDhkMXFHTGE1UXdkc3Uwa0dMLXd2RnNTSE5LT1VTeWlJalVkZWp5eGIwc2htUXI0M3c",
-      "importance": 32
+      "importance": 23
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564315/",
@@ -75,7 +651,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798388802.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564315/",
-      "importance": 36
+      "importance": 28
     },
     {
       "id": "https://bntnews.bg/news/dron-se-razbi-i-eksplodira-krai-naseleno-myasto-v-severna-moldova-1429334news.html",
@@ -87,7 +663,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/5e82df2e9bfacc370faab8149f52051c.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/dron-se-razbi-i-eksplodira-krai-naseleno-myasto-v-severna-moldova-1429334news.html",
-      "importance": 68
+      "importance": 60
     },
     {
       "id": "CBMiW0FVX3lxTE9reGtNNUdCWDVXTHJEM0ZJc0R1aEh1cTZUM3IxcGdUU0lCd256M0l4U1Y5VFlWWUtlRzZ2cW9UVTdCeW5rT1pWN3NMNncycHVQbWJBUEt3N1ItakE",
@@ -98,7 +674,7 @@
       "sourceId": "bta",
       "category": "incidents",
       "storyId": "bta:CBMiW0FVX3lxTE9reGtNNUdCWDVXTHJEM0ZJc0R1aEh1cTZUM3IxcGdUU0lCd256M0l4U1Y5VFlWWUtlRzZ2cW9UVTdCeW5rT1pWN3NMNncycHVQbWJBUEt3N1ItakE",
-      "importance": 28
+      "importance": 19
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564314/",
@@ -110,7 +686,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798386307.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564314/",
-      "importance": 35
+      "importance": 27
     },
     {
       "id": "https://bntnews.bg/news/naprezhenie-mezhdu-vashington-i-havana-gotvyat-li-sasht-voenna-operaciya-sreshtu-kuba-1429330news.html",
@@ -119,10 +695,10 @@
       "link": "https://bntnews.bg/news/naprezhenie-mezhdu-vashington-i-havana-gotvyat-li-sasht-voenna-operaciya-sreshtu-kuba-1429330news.html",
       "pubDate": "2026-12-27T16:08:00.000Z",
       "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1429/a6b9269e6a8d97881a172c027bdad87e.jpeg",
+      "imageUrl": "https://news.bnt.bg/f/news/m/1429/12be1fe56b98b0c89d2710607fc0eff5.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/naprezhenie-mezhdu-vashington-i-havana-gotvyat-li-sasht-voenna-operaciya-sreshtu-kuba-1429330news.html",
-      "importance": 83
+      "importance": 76
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564312/",
@@ -134,7 +710,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798385660.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/dron-se-razbi-i-eksplodira-krai-naseleno-myasto-v-severna-moldova-1429334news.html",
-      "importance": 68
+      "importance": 60
     },
     {
       "id": "https://www.segabg.com/hot/category-the-war/lipsata-na-dvigateli-prizemi-desetki-ukrainski-f-16",
@@ -146,7 +722,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/9f79bf14-74f0-488b-b97c-0bccdbc4d3b4.jpeg",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-the-war/lipsata-na-dvigateli-prizemi-desetki-ukrainski-f-16",
-      "importance": 34
+      "importance": 26
     },
     {
       "id": "https://bntnews.bg/news/36-godishen-mazh-pochina-sled-skandal-i-poboi-v-sofiya-dvama-dushi-sa-zadarzhani-snimki-1429333news.html",
@@ -157,8 +733,8 @@
       "sourceId": "bnt",
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/70415a76fe1c7b0f3265fe1d8f954be4.jpeg",
       "category": "incidents",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/zadyrzhaha-zapodozrian-za-pozhara-v-saraevski-restorant-pri-kojto-zaginaha-trima-dushi-2475586",
-      "importance": 90
+      "storyId": "darik:https://dariknews.bg/regioni/sofiia/namushkan-myzh-mezhdu-dva-kliuchovi-bulevarda-v-sofiia-ima-zadyrzhani-2475589",
+      "importance": 81
     },
     {
       "id": "https://dariknews.bg/regioni/sofiia/namushkan-myzh-mezhdu-dva-kliuchovi-bulevarda-v-sofiia-ima-zadyrzhani-2475589",
@@ -169,8 +745,8 @@
       "sourceId": "darik",
       "imageUrl": "https://m.netinfo.bg/media/images/51433/51433643/990-552-sofiia.jpg",
       "category": "incidents",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/zadyrzhaha-zapodozrian-za-pozhara-v-saraevski-restorant-pri-kojto-zaginaha-trima-dushi-2475586",
-      "importance": 90
+      "storyId": "darik:https://dariknews.bg/regioni/sofiia/namushkan-myzh-mezhdu-dva-kliuchovi-bulevarda-v-sofiia-ima-zadyrzhani-2475589",
+      "importance": 81
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50681",
@@ -181,19 +757,8 @@
       "sourceId": "boulevard",
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDA5NzcsInB1ciI6ImJsb2JfaWQifX0=--c15fe7520d022725a5dc6e78fcc99ffeeffdda76/%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B8%D1%8F_%D0%BC%D0%B2%D1%80_%D0%BF%D0%B0%D1%82%D1%80%D1%83%D0%BB%D0%BA%D0%B0.jpg",
       "category": "incidents",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/zadyrzhaha-zapodozrian-za-pozhara-v-saraevski-restorant-pri-kojto-zaginaha-trima-dushi-2475586",
-      "importance": 90
-    },
-    {
-      "id": "CBMixAFBVV95cUxOT2gydWRsbmgyUGMwYk1CWUg5cHZYanltS2FXSmlUMGhpRXA2NnNGdnJnN1Q5c0k1aW1IZVZwR3NxS0Z3MFdpZEJwbmdzSG1IQzNydURzS1hVSVBzZ0F5ZmlxM0Z5bDc2MERTaTJOYU5BVDEwY3M5clZqbjJqbldIQTkwNHlUMEF5bkFvN1pjT3RucWgwakJnNm1odVdYZklNZmxuR2I2TUNDMFd5eXRCbllRRS1mVXZTMkotU0tUVHBBZHN3",
-      "title": "Досегашният премиер на Република Сръбска Саво Минич пое функциите на президент на федеративната единица, очаква ново правителство до 15 декември",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2gydWRsbmgyUGMwYk1CWUg5cHZYanltS2FXSmlUMGhpRXA2NnNGdnJnN1Q5c0k1aW1IZVZwR3NxS0Z3MFdpZEJwbmdzSG1IQzNydURzS1hVSVBzZ0F5ZmlxM0Z5bDc2MERTaTJOYU5BVDEwY3M5clZqbjJqbldIQTkwNHlUMEF5bkFvN1pjT3RucWgwakJnNm1odVdYZklNZmxuR2I2TUNDMFd5eXRCbllRRS1mVXZTMkotU0tUVHBBZHN3?oc=5",
-      "pubDate": "2026-12-27T15:41:00.000Z",
-      "sourceId": "bta",
-      "category": "bulgaria",
-      "storyId": "bta:CBMixAFBVV95cUxOT2gydWRsbmgyUGMwYk1CWUg5cHZYanltS2FXSmlUMGhpRXA2NnNGdnJnN1Q5c0k1aW1IZVZwR3NxS0Z3MFdpZEJwbmdzSG1IQzNydURzS1hVSVBzZ0F5ZmlxM0Z5bDc2MERTaTJOYU5BVDEwY3M5clZqbjJqbldIQTkwNHlUMEF5bkFvN1pjT3RucWgwakJnNm1odVdYZklNZmxuR2I2TUNDMFd5eXRCbllRRS1mVXZTMkotU0tUVHBBZHN3",
-      "importance": 29
+      "storyId": "darik:https://dariknews.bg/regioni/sofiia/namushkan-myzh-mezhdu-dva-kliuchovi-bulevarda-v-sofiia-ima-zadyrzhani-2475589",
+      "importance": 81
     },
     {
       "id": "https://dariknews.bg/regioni/burgas/diado-koleda-pristigna-sys-syrf-ot-cherno-more-v-ahtopol-s-podaryci-i-poslanie-za-mir-2475588",
@@ -205,7 +770,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/51433/51433628/990-552-diado-koleda.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/burgas/diado-koleda-pristigna-sys-syrf-ot-cherno-more-v-ahtopol-s-podaryci-i-poslanie-za-mir-2475588",
-      "importance": 83
+      "importance": 75
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564311/",
@@ -217,19 +782,19 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798385192.jpg",
       "category": "culture",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564311/",
-      "importance": 28
+      "importance": 20
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564313/",
-      "title": "Мъж почина след намушкване в София, трима са задържани (СНИМКИ)",
+      "title": "Мъж почина след намушкване в София, има задържани (СНИМКИ)",
       "summary": "От полицията съобщиха, че оперативната работа продължава",
-      "link": "https://nova.bg/news/view/2026/12/27/564313/%D0%BC%D1%8A%D0%B6-%D0%BF%D0%BE%D1%87%D0%B8%D0%BD%D0%B0-%D1%81%D0%BB%D0%B5%D0%B4-%D0%BD%D0%B0%D0%BC%D1%83%D1%88%D0%BA%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B2-%D1%81%D0%BE%D1%84%D0%B8%D1%8F-%D1%82%D1%80%D0%B8%D0%BC%D0%B0-%D1%81%D0%B0-%D0%B7%D0%B0%D0%B4%D1%8A%D1%80%D0%B6%D0%B0%D0%BD%D0%B8-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%B8/",
+      "link": "https://nova.bg/news/view/2026/12/27/564313/%D0%BC%D1%8A%D0%B6-%D0%BF%D0%BE%D1%87%D0%B8%D0%BD%D0%B0-%D1%81%D0%BB%D0%B5%D0%B4-%D0%BD%D0%B0%D0%BC%D1%83%D1%88%D0%BA%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B2-%D1%81%D0%BE%D1%84%D0%B8%D1%8F-%D0%B8%D0%BC%D0%B0-%D0%B7%D0%B0%D0%B4%D1%8A%D1%80%D0%B6%D0%B0%D0%BD%D0%B8-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%B8/",
       "pubDate": "2026-12-27T15:36:09.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798388254.jpg",
       "category": "incidents",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/zadyrzhaha-zapodozrian-za-pozhara-v-saraevski-restorant-pri-kojto-zaginaha-trima-dushi-2475586",
-      "importance": 90
+      "storyId": "darik:https://dariknews.bg/regioni/sofiia/namushkan-myzh-mezhdu-dva-kliuchovi-bulevarda-v-sofiia-ima-zadyrzhani-2475589",
+      "importance": 81
     },
     {
       "id": "CBMiwAFBVV95cUxPNDEwVDQwY3BDcGI3YVA5Q2JFaTc2T19SZTcxV0tiaDd3MkN5U3gtekVzd0NfQ2R4VC1yVGJ5dXE3Tmo0R1J5SFprZG83UTVMT2tVN3Y4Q1FDMUVWc2ZMd1RFN1hRUG4zcnNJTVU4VE04dlBSdm16SlM4TldtVnFmYWZrTHJYOXRNRHVYQXh3SmY2RGg0RGVkNmh1djJxa3hXNHdJY1VDVkZ4b1ZLeTZ2M1FrQnBra0VINXpxMkxQZng",
@@ -240,7 +805,7 @@
       "sourceId": "bta",
       "category": "world",
       "storyId": "bta:CBMiwAFBVV95cUxPNDEwVDQwY3BDcGI3YVA5Q2JFaTc2T19SZTcxV0tiaDd3MkN5U3gtekVzd0NfQ2R4VC1yVGJ5dXE3Tmo0R1J5SFprZG83UTVMT2tVN3Y4Q1FDMUVWc2ZMd1RFN1hRUG4zcnNJTVU4VE04dlBSdm16SlM4TldtVnFmYWZrTHJYOXRNRHVYQXh3SmY2RGg0RGVkNmh1djJxa3hXNHdJY1VDVkZ4b1ZLeTZ2M1FrQnBra0VINXpxMkxQZng",
-      "importance": 29
+      "importance": 21
     },
     {
       "id": "https://bntnews.bg/news/uspeshna-operaciya-na-izrael-sreshtu-hizbula-v-livan-1429326news.html",
@@ -251,8 +816,8 @@
       "sourceId": "bnt",
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/c527f50f6fbd1566998f47650eb5fd64.jpg",
       "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/izrael-likvidira-visokopostaven-komandir-na-hizbula-2475573",
-      "importance": 83
+      "storyId": "bnt:https://bntnews.bg/news/uspeshna-operaciya-na-izrael-sreshtu-hizbula-v-livan-1429326news.html",
+      "importance": 27
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564308/",
@@ -264,7 +829,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798381857.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564308/",
-      "importance": 33
+      "importance": 26
     },
     {
       "id": "CBMiT0FVX3lxTE9kSm9kNkZ3Qmd2aHZ0OE5Ba0VpMEdDZ0pBNnN1OVh1cG5famJvQXVORHlhRE53MVAxRmhMVUN0OGU3RGU1Ym53M2JmSmozV2s",
@@ -275,7 +840,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiT0FVX3lxTE9kSm9kNkZ3Qmd2aHZ0OE5Ba0VpMEdDZ0pBNnN1OVh1cG5famJvQXVORHlhRE53MVAxRmhMVUN0OGU3RGU1Ym53M2JmSmozV2s",
-      "importance": 28
+      "importance": 21
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564310/",
@@ -287,30 +852,18 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798383974.jpg",
       "category": "culture",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564310/",
-      "importance": 27
+      "importance": 19
     },
     {
       "id": "CBMioAFBVV95cUxQamRuUHFfWUpSNVFwVktNSlA5RDRkN1NXNG1EdkZycFluS21FN3lJeWE5WDR6RHBwVjVjb3JfOHhFUVduQnBZSlBLQU5KaWVwa2hDWnRlQ0ZoenBSQ3JqQkZRWkhLUDItRWgxU3ZONXFIYTk3Nk9Bb0ZrRDQwNTM1alRQSTJ2ZUpPYXpLcU80Qm1rSzUxdE56NmJFcVRHZXFS",
       "title": "Баскетболният Славия се разделя с две свои състезателки",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamRuUHFfWUpSNVFwVktNSlA5RDRkN1NXNG1EdkZycFluS21FN3lJeWE5WDR6RHBwVjVjb3JfOHhFUVduQnBZSlBLQU5KaWVwa2hDWnRlQ0ZoenBSQ3JqQkZRWkhLUDItRWgxU3ZONXFIYTk3Nk9Bb0ZrRDQwNTM1alRQSTJ2ZUpPYXpLcU80Qm1rSzUxdE56NmJFcVRHZXFS?oc=5",
-      "pubDate": "2026-12-27T15:09:15.000Z",
+      "pubDate": "2026-12-27T15:09:00.000Z",
       "sourceId": "bta",
       "category": "sport",
       "storyId": "bta:CBMioAFBVV95cUxQamRuUHFfWUpSNVFwVktNSlA5RDRkN1NXNG1EdkZycFluS21FN3lJeWE5WDR6RHBwVjVjb3JfOHhFUVduQnBZSlBLQU5KaWVwa2hDWnRlQ0ZoenBSQ3JqQkZRWkhLUDItRWgxU3ZONXFIYTk3Nk9Bb0ZrRDQwNTM1alRQSTJ2ZUpPYXpLcU80Qm1rSzUxdE56NmJFcVRHZXFS",
-      "importance": 23
-    },
-    {
-      "id": "https://dariknews.bg/novini/sviat/dodik-predlaga-kojto-niama-brak-ili-deca-do-30-godini-vyn-ot-dyrzhavnata-administraciia-2475587",
-      "title": "Додик предлага: Който няма брак или деца до 30 години – вън от държавната администрация",
-      "summary": "Лидерът на Съюза на независимите социалдемократи (СНСД) в Република Сръбска Милорад Додик предложи държавната администрация да се освобождава от служители, които до навършване на 30-годишна възраст не са сключили брак и нямат деца. Според него хората, които не изпълняват тези ус",
-      "link": "https://dariknews.bg/novini/sviat/dodik-predlaga-kojto-niama-brak-ili-deca-do-30-godini-vyn-ot-dyrzhavnata-administraciia-2475587",
-      "pubDate": "2026-12-27T15:05:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51069/51069989/990-552-dodik.jpg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/dodik-predlaga-kojto-niama-brak-ili-deca-do-30-godini-vyn-ot-dyrzhavnata-administraciia-2475587",
-      "importance": 34
+      "importance": 16
     },
     {
       "id": "https://www.economic.bg/bg/a/view/praznichna-nazdravica-kakvi-riskove-krie-alkoholyt-za-decata",
@@ -322,19 +875,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157497/narrow_image/praznichna-nazdravica-kakvi-riskove-krie-alkoholyt-za-decata.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/praznichna-nazdravica-kakvi-riskove-krie-alkoholyt-za-decata",
-      "importance": 35
-    },
-    {
-      "id": "https://www.segabg.com/hot/category-foreign-country/aktivnostta-na-izborite-surbiya-za-prezident-e-mnogo-niska",
-      "title": "Активността на изборите в Сърбия за президент е много ниска",
-      "summary": "",
-      "link": "https://www.segabg.com/hot/category-foreign-country/aktivnostta-na-izborite-surbiya-za-prezident-e-mnogo-niska",
-      "pubDate": "2026-12-27T14:52:14.000Z",
-      "sourceId": "sega",
-      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/radomir_saichich.jpeg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/v-syrbiia-se-provezhdat-predsrochni-prezidentski-izbori-2475574",
-      "importance": 97
+      "importance": 28
     },
     {
       "id": "https://dariknews.bg/novini/sviat/zadyrzhaha-zapodozrian-za-pozhara-v-saraevski-restorant-pri-kojto-zaginaha-trima-dushi-2475586",
@@ -344,9 +885,9 @@
       "pubDate": "2026-12-27T14:50:00.000Z",
       "sourceId": "darik",
       "imageUrl": "https://m.netinfo.bg/media/images/44908/44908741/990-552-bosna-policiia-saraevo.jpg",
-      "category": "incidents",
+      "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/zadyrzhaha-zapodozrian-za-pozhara-v-saraevski-restorant-pri-kojto-zaginaha-trima-dushi-2475586",
-      "importance": 90
+      "importance": 58
     },
     {
       "id": "https://bntnews.bg/news/shteti-na-sgradi-sled-vzriva-na-ruskiya-dron-v-polsha-1429325news.html",
@@ -358,7 +899,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/e0f9defe5f6384ec807a0af04eae646f.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/shteti-na-sgradi-sled-vzriva-na-ruskiya-dron-v-polsha-1429325news.html",
-      "importance": 65
+      "importance": 26
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564197/",
@@ -370,7 +911,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798382367.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564197/",
-      "importance": 32
+      "importance": 25
     },
     {
       "id": "CBMiT0FVX3lxTE14Z01HRC1kaFpVbUVBUjV5dVN1MjVMZlZ0NFRXS2dnXzdrWjV6Rm45TmtsQ3I4ZExaZ045TjVKRUxmNmh0aEItS3pBVXFiYmc",
@@ -381,7 +922,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiT0FVX3lxTE14Z01HRC1kaFpVbUVBUjV5dVN1MjVMZlZ0NFRXS2dnXzdrWjV6Rm45TmtsQ3I4ZExaZ045TjVKRUxmNmh0aEItS3pBVXFiYmc",
-      "importance": 27
+      "importance": 20
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564307/",
@@ -393,7 +934,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798382539.jpg",
       "category": "sport",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564307/",
-      "importance": 26
+      "importance": 19
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50680",
@@ -405,7 +946,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxNTI5LCJwdXIiOiJibG9iX2lkIn19--3634e81225170d62a5b8549ce325b8d2b5011900/valerie%20paecht.jpg",
       "category": "world",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50680",
-      "importance": 31
+      "importance": 24
     },
     {
       "id": "https://bntnews.bg/news/kak-ukraina-se-opitva-da-izolira-krim-–-glavniya-trofei-na-vladimir-putin-1428936news.html",
@@ -417,7 +958,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1428/28efe97a527b5241a98e69fcfaeca461.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/kak-ukraina-se-opitva-da-izolira-krim-–-glavniya-trofei-na-vladimir-putin-1428936news.html",
-      "importance": 32
+      "importance": 25
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564306/",
@@ -427,9 +968,9 @@
       "pubDate": "2026-12-27T14:10:10.000Z",
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798189497.jpg",
-      "category": "incidents",
+      "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/sviat/zadyrzhaha-zapodozrian-za-pozhara-v-saraevski-restorant-pri-kojto-zaginaha-trima-dushi-2475586",
-      "importance": 90
+      "importance": 58
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/mitrofanova-i-novite-vlasti-izbyagvat-kontakt-posolstvoto",
@@ -441,7 +982,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/c4132e56-3b4e-4028-9463-645019e44418.jpeg",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/mitrofanova-i-novite-vlasti-izbyagvat-kontakt-posolstvoto",
-      "importance": 30
+      "importance": 24
     },
     {
       "id": "CBMixAFBVV95cUxOZ3g1UG14aXFDdDFicWtxdTN1LXc4UVVNem84YTZZRVZnVTFiam1uTGpvelhqUmJhTTR0UTRKdEhDcXNLaGtzblhmYU9GOVUwcFZIR3Nvc2FuVzhKQmxKOEMwQVQ2WEowZFE3ZU9UU0VkTmlZblZnZ05jVDZGejdEby1CVS1MLXh2VHNPMFlhNmFfWnZRenBkUGlwaDRRejVhQ2NMOG15VDlaZEloTWVlZ3dHejY2ZkQzaXZLM2Uycy1TbnZW",
@@ -452,7 +993,7 @@
       "sourceId": "bta",
       "category": "world",
       "storyId": "bta:CBMixAFBVV95cUxOZ3g1UG14aXFDdDFicWtxdTN1LXc4UVVNem84YTZZRVZnVTFiam1uTGpvelhqUmJhTTR0UTRKdEhDcXNLaGtzblhmYU9GOVUwcFZIR3Nvc2FuVzhKQmxKOEMwQVQ2WEowZFE3ZU9UU0VkTmlZblZnZ05jVDZGejdEby1CVS1MLXh2VHNPMFlhNmFfWnZRenBkUGlwaDRRejVhQ2NMOG15VDlaZEloTWVlZ3dHejY2ZkQzaXZLM2Uycy1TbnZW",
-      "importance": 26
+      "importance": 19
     },
     {
       "id": "CBMixAFBVV95cUxQbUkya3gxQkVTNXgwYk1mb0VRY3dxVG5fX3FPYkdhaDBMYzV6UzVtMW55WkFITEZqYllSa0lpY1MwNHNvbkI2ZHE4MkxMMWJ4emVlT0dKenk3WGUtNWZZaHp0ajJUWWlYS0F3WEJwZncxZ1ZCY0ROdUdrYWFtLUJQVFVIeldtT29VNmFjZV9uUXJoclRicERmVE9OeG9TSFFUa0xCT191UExralF4WjVnLWNqQVpKdjdSemY0NVZqUTJxYk90",
@@ -463,7 +1004,7 @@
       "sourceId": "bta",
       "category": "world",
       "storyId": "bta:CBMixAFBVV95cUxQbUkya3gxQkVTNXgwYk1mb0VRY3dxVG5fX3FPYkdhaDBMYzV6UzVtMW55WkFITEZqYllSa0lpY1MwNHNvbkI2ZHE4MkxMMWJ4emVlT0dKenk3WGUtNWZZaHp0ajJUWWlYS0F3WEJwZncxZ1ZCY0ROdUdrYWFtLUJQVFVIeldtT29VNmFjZV9uUXJoclRicERmVE9OeG9TSFFUa0xCT191UExralF4WjVnLWNqQVpKdjdSemY0NVZqUTJxYk90",
-      "importance": 26
+      "importance": 19
     },
     {
       "id": "https://bntnews.bg/news/dimitar-stoyanov-ochakvame-pone-oshte-1000-dushi-da-badat-naznacheni-v-armiyata-1429324news.html",
@@ -475,18 +1016,18 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/95ac9bc608f6c26f39fb4987d4d1a03c.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/pone-oshte-1000-dushi-se-ochakva-da-bydat-naznacheni-v-bylgarskata-armiia-2475581",
-      "importance": 63
+      "importance": 57
     },
     {
       "id": "CBMiwAFBVV95cUxPdkRac0ZuVlNVT1QwemdaeDlDTHcyU3BQWmdsVWdMRFFoM1I0OWhIREljSVY5cjhpSll4QTVOajRRcHNlb0lmYlNFWWNzYzdINy10QXc0eG9pUkRzeFByU3lRYy1jQkFtU0dMbUVOMl8zVElTVE44Yk45clFJVThRWnVsVHd2TF9MSFVHcWd1NkR2QkxpVkpvTnBYcU1wMndWdmg4djNDM1RpaTc1SXo5ekRwTGhsYzJ2VkNPVUd1OUU",
       "title": "При ниска избирателна активност преминават сръбските президентски избори в Босилеградска община",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdkRac0ZuVlNVT1QwemdaeDlDTHcyU3BQWmdsVWdMRFFoM1I0OWhIREljSVY5cjhpSll4QTVOajRRcHNlb0lmYlNFWWNzYzdINy10QXc0eG9pUkRzeFByU3lRYy1jQkFtU0dMbUVOMl8zVElTVE44Yk45clFJVThRWnVsVHd2TF9MSFVHcWd1NkR2QkxpVkpvTnBYcU1wMndWdmg4djNDM1RpaTc1SXo5ekRwTGhsYzJ2VkNPVUd1OUU?oc=5",
-      "pubDate": "2026-12-27T13:52:30.000Z",
+      "pubDate": "2026-12-27T13:52:00.000Z",
       "sourceId": "bta",
       "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/v-syrbiia-se-provezhdat-predsrochni-prezidentski-izbori-2475574",
-      "importance": 97
+      "storyId": "darik:https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
+      "importance": 100
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564305/",
@@ -498,7 +1039,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798379299.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564305/",
-      "importance": 30
+      "importance": 24
     },
     {
       "id": "https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
@@ -509,8 +1050,8 @@
       "sourceId": "darik",
       "imageUrl": "https://m.netinfo.bg/media/images/50126/50126918/990-552-vot-izbori-syrbiia.jpg",
       "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/v-syrbiia-se-provezhdat-predsrochni-prezidentski-izbori-2475574",
-      "importance": 97
+      "storyId": "darik:https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
+      "importance": 100
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/ivelin-mihaylov-i-drugi-velichie-sudyat-parlamenta-i-cik-za-blizo-1-mln-lv",
@@ -522,7 +1063,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/1670754c-0a3b-49fa-929a-43a4de97fbbd.jpeg",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/ivelin-mihaylov-i-drugi-velichie-sudyat-parlamenta-i-cik-za-blizo-1-mln-lv",
-      "importance": 29
+      "importance": 23
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564302/",
@@ -533,8 +1074,8 @@
       "sourceId": "nova",
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798377683.jpeg",
       "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/v-syrbiia-se-provezhdat-predsrochni-prezidentski-izbori-2475574",
-      "importance": 97
+      "storyId": "darik:https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
+      "importance": 100
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50679",
@@ -546,7 +1087,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxNTE5LCJwdXIiOiJibG9iX2lkIn19--d8f04cd873813f405c00069f70041191934c8569/%D0%B5%D1%80%D0%BD%D0%B5%D1%81%D1%82%D0%BE%20%D0%BA%D0%BE%D0%BB%D0%BD%D0%B0%D0%B3%D0%BE.jpg",
       "category": "sport",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50679",
-      "importance": 24
+      "importance": 18
     },
     {
       "id": "https://bntnews.bg/news/portret-na-angela-merkel-privlicha-pokolenieto-na-tiktok-v-berlinski-muzei-1429323news.html",
@@ -557,8 +1098,8 @@
       "sourceId": "bnt",
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/99cfe2475f6cf84ba1fc3a830e2e4d7d.jpg",
       "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/vylnata-na-merkel-v-tiktok-mladite-se-rediat-na-opashka-za-portreta-na-bivshiia-kancler-snimka-2475583",
-      "importance": 63
+      "storyId": "bnt:https://bntnews.bg/news/portret-na-angela-merkel-privlicha-pokolenieto-na-tiktok-v-berlinski-muzei-1429323news.html",
+      "importance": 24
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50676",
@@ -568,9 +1109,9 @@
       "pubDate": "2026-12-27T13:03:54.000Z",
       "sourceId": "boulevard",
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxNDY1LCJwdXIiOiJibG9iX2lkIn19--3d00ce9413ee422bb859ccb1b6262a7abdcc3a84/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%D1%81%D0%BF%D0%BE%D1%80%D1%82%20.png.png",
-      "category": "bulgaria",
+      "category": "sport",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50676",
-      "importance": 28
+      "importance": 75
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564301/",
@@ -582,7 +1123,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798376517.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/sviat/maldivite-otmeniha-zabranata-za-praznuvane-na-koleda-i-nova-godina-2475582",
-      "importance": 88
+      "importance": 82
     },
     {
       "id": "https://www.economic.bg/bg/a/view/kakvo-se-sluchi-s-italianskite-kyshti-za-1-evro",
@@ -594,19 +1135,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157545/narrow_image/city-sambuca-sicily-depositphotos-278820100-l.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/kakvo-se-sluchi-s-italianskite-kyshti-za-1-evro",
-      "importance": 31
-    },
-    {
-      "id": "https://dariknews.bg/novini/sviat/vylnata-na-merkel-v-tiktok-mladite-se-rediat-na-opashka-za-portreta-na-bivshiia-kancler-snimka-2475583",
-      "title": "„Вълната на Меркел“ в TikTok: Mладите се редят на опашка за портрета на бившия канцлер (СНИМКА)",
-      "summary": "Портретът на бившия германски канцлер Ангела Меркел ще може да бъде видян в берлинския музей \"Боде\" до следващата неделя, предаде ДПА. Броят на посетителите на музея се е удвоил след представянето на картината през юли. \"Изненада ме колко много млади хора имаше\", заяви",
-      "link": "https://dariknews.bg/novini/sviat/vylnata-na-merkel-v-tiktok-mladite-se-rediat-na-opashka-za-portreta-na-bivshiia-kancler-snimka-2475583",
-      "pubDate": "2026-12-27T12:51:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/50865/50865287/990-552-angela-merkel.jpg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/vylnata-na-merkel-v-tiktok-mladite-se-rediat-na-opashka-za-portreta-na-bivshiia-kancler-snimka-2475583",
-      "importance": 63
+      "importance": 25
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564300/",
@@ -618,7 +1147,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798374558.jpg",
       "category": "culture",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564300/",
-      "importance": 22
+      "importance": 17
     },
     {
       "id": "https://bntnews.bg/news/vlastite-na-maldivite-otmeniha-zabranata-za-praznuvane-na-koleda-i-nova-godina-1429322news.html",
@@ -630,7 +1159,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/551026ba0279bb52783af00efaf1a4b8.jpeg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/sviat/maldivite-otmeniha-zabranata-za-praznuvane-na-koleda-i-nova-godina-2475582",
-      "importance": 88
+      "importance": 82
     },
     {
       "id": "https://www.segabg.com/hot/category-bulgaria/voenniyat-ministur-ochakva-novi-1000-voenni-dogodina",
@@ -642,18 +1171,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/stoyan.jpg",
       "category": "bulgaria",
       "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/voenniyat-ministur-ochakva-novi-1000-voenni-dogodina",
-      "importance": 28
-    },
-    {
-      "id": "CBMiSkFVX3lxTE0yeVhqMjVOczJnM2RhRl81aEV0eHJtV3A3cWp1ajA4cmZ6UEFWd2ZPdHVVYjFwSGZzUVZkYUFXRHhNRnNrUGNMakd3",
-      "title": "Желязната църква „Свети Стефан“ в Истанбул е символ на силата на българския дух, каза премиерът Румен Радев на храмовия празник",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yeVhqMjVOczJnM2RhRl81aEV0eHJtV3A3cWp1ajA4cmZ6UEFWd2ZPdHVVYjFwSGZzUVZkYUFXRHhNRnNrUGNMakd3?oc=5",
-      "pubDate": "2026-12-27T12:33:00.000Z",
-      "sourceId": "bta",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
-      "importance": 93
+      "importance": 22
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564299/",
@@ -665,7 +1183,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798373983.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564299/",
-      "importance": 28
+      "importance": 22
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50678",
@@ -677,7 +1195,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxNDgxLCJwdXIiOiJibG9iX2lkIn19--aaf72b6df751c004e4d732fc87bd2ac4001b644b/stratotanker.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/naprezhenie-mezhdu-vashington-i-havana-gotvyat-li-sasht-voenna-operaciya-sreshtu-kuba-1429330news.html",
-      "importance": 83
+      "importance": 76
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564298/",
@@ -689,7 +1207,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798373434.jpg",
       "category": "world",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564298/",
-      "importance": 27
+      "importance": 22
     },
     {
       "id": "https://bntnews.bg/news/erdogan-pochete-pametta-na-malkata-tyurkan-ubita-po-vreme-na-vazroditelniya-proces-u-nas-1429317news.html",
@@ -701,7 +1219,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/cefaff55e95d37b676b8566a43443ee0.jpg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/erdogan-pochete-pametta-na-malkata-tyurkan-ubita-po-vreme-na-vazroditelniya-proces-u-nas-1429317news.html",
-      "importance": 28
+      "importance": 23
     },
     {
       "id": "https://www.segabg.com/hot/category-foreign-country/putin-zayavi-che-mezhdu-nego-i-trump-ima-himiya",
@@ -713,7 +1231,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/screenshot_2026-12-10_at_12.07.50.png",
       "category": "world",
       "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/putin-zayavi-che-mezhdu-nego-i-trump-ima-himiya",
-      "importance": 26
+      "importance": 21
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564297/",
@@ -725,7 +1243,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798370265.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564297/",
-      "importance": 27
+      "importance": 22
     },
     {
       "id": "CBMiV0FVX3lxTE9td1FNSzFUazdWcnNuTjVjNTJPTG9uOEl1bXpfVFNJNTdZNnZUcmJYeHoxelIwZlJrQ3dVTFFaX1NfbTVBVlB2UE9xZ00xOXh1dmFoWFVtcw",
@@ -736,7 +1254,7 @@
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiV0FVX3lxTE9td1FNSzFUazdWcnNuTjVjNTJPTG9uOEl1bXpfVFNJNTdZNnZUcmJYeHoxelIwZlJrQ3dVTFFaX1NfbTVBVlB2UE9xZ00xOXh1dmFoWFVtcw",
-      "importance": 22
+      "importance": 17
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50677",
@@ -748,18 +1266,18 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxNDE1LCJwdXIiOiJibG9iX2lkIn19--84483424b3ff46d05e6081644168214aa132224b/merz%20meloni%20tusk.jpg",
       "category": "bulgaria",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50677",
-      "importance": 26
+      "importance": 21
     },
     {
       "id": "CBMiwAFBVV95cUxNR2F5QndobE5lQmdCaVJJeVRHRGtyTktMWVYwWVhWcGcxZzNIazFsWXJMYTJCVlF1VEhMMFZXV0x3UDBvbnFQcWx3WlpxWjFRNzNya1RjcTdlb2hfazhVckhLbmtObDJ1aFZtb2F3dnRvQnJjOUtSdGd4X195SHNZYnZ6TGhDb0dPdVZYa0RSMlJ0dDJXWmgxZG9xYWptdmVkTkxXc09CSnJaSml0S0VjNWQ3RGhmSFJTNlZDeFl2cV8",
       "title": "Коледари, сурвакари и джамалджии прогониха злото с традиционни обичаи на Стефановден в Кюстендил",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2F5QndobE5lQmdCaVJJeVRHRGtyTktMWVYwWVhWcGcxZzNIazFsWXJMYTJCVlF1VEhMMFZXV0x3UDBvbnFQcWx3WlpxWjFRNzNya1RjcTdlb2hfazhVckhLbmtObDJ1aFZtb2F3dnRvQnJjOUtSdGd4X195SHNZYnZ6TGhDb0dPdVZYa0RSMlJ0dDJXWmgxZG9xYWptdmVkTkxXc09CSnJaSml0S0VjNWQ3RGhmSFJTNlZDeFl2cV8?oc=5",
-      "pubDate": "2026-12-27T11:29:33.000Z",
+      "pubDate": "2026-12-27T11:29:00.000Z",
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "bta:CBMiwAFBVV95cUxNR2F5QndobE5lQmdCaVJJeVRHRGtyTktMWVYwWVhWcGcxZzNIazFsWXJMYTJCVlF1VEhMMFZXV0x3UDBvbnFQcWx3WlpxWjFRNzNya1RjcTdlb2hfazhVckhLbmtObDJ1aFZtb2F3dnRvQnJjOUtSdGd4X195SHNZYnZ6TGhDb0dPdVZYa0RSMlJ0dDJXWmgxZG9xYWptdmVkTkxXc09CSnJaSml0S0VjNWQ3RGhmSFJTNlZDeFl2cV8",
-      "importance": 22
+      "importance": 17
     },
     {
       "id": "https://bntnews.bg/news/po-toplo-do-nova-godina-no-magli-shte-obhvanat-nizinite-i-kotlovinite-1429315news.html",
@@ -771,7 +1289,18 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/0fc1c019e1b4c0788d3380035ae2cb9f.JPG",
       "category": "bulgaria",
       "storyId": "bnt:https://bntnews.bg/news/po-toplo-do-nova-godina-no-magli-shte-obhvanat-nizinite-i-kotlovinite-1429315news.html",
-      "importance": 27
+      "importance": 22
+    },
+    {
+      "id": "CBMiwAFBVV95cUxPLWktR1NLbllod1RDWms4REJ0Sng3WXBYbm5ZeUg0LVlmWkZidmFJdnF6OUN3VXZ1c2R4c1lUcHZ5aENob1M1YjlQdFdBVHg1d1BIV2huZ0NjQ2V1LVpGTFpaNWY1MzFrZ2VuZ3Jmb1FkQktPWFR2NEpRTExidWV5b2lRcDYxU00tNDlMM0ZXbnVET3FBbHNNSldZRS1LSnFQRTZCbzgxbTBBUlpIb1B5XzVBc0U1ZFRZSjJGNWpWMFo",
+      "title": "Германските центрове за защита на потребителите очакват цените да останат високи и през 2027 година",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLWktR1NLbllod1RDWms4REJ0Sng3WXBYbm5ZeUg0LVlmWkZidmFJdnF6OUN3VXZ1c2R4c1lUcHZ5aENob1M1YjlQdFdBVHg1d1BIV2huZ0NjQ2V1LVpGTFpaNWY1MzFrZ2VuZ3Jmb1FkQktPWFR2NEpRTExidWV5b2lRcDYxU00tNDlMM0ZXbnVET3FBbHNNSldZRS1LSnFQRTZCbzgxbTBBUlpIb1B5XzVBc0U1ZFRZSjJGNWpWMFo?oc=5",
+      "pubDate": "2026-12-27T11:25:00.000Z",
+      "sourceId": "bta",
+      "category": "economy",
+      "storyId": "bta:CBMiwAFBVV95cUxPLWktR1NLbllod1RDWms4REJ0Sng3WXBYbm5ZeUg0LVlmWkZidmFJdnF6OUN3VXZ1c2R4c1lUcHZ5aENob1M1YjlQdFdBVHg1d1BIV2huZ0NjQ2V1LVpGTFpaNWY1MzFrZ2VuZ3Jmb1FkQktPWFR2NEpRTExidWV5b2lRcDYxU00tNDlMM0ZXbnVET3FBbHNNSldZRS1LSnFQRTZCbzgxbTBBUlpIb1B5XzVBc0U1ZFRZSjJGNWpWMFo",
+      "importance": 16
     },
     {
       "id": "CBMiW0FVX3lxTE55MmlFZWJ1R184ODdYNDdnRHplMkRabkE5V0FqcHBaUXZkZVU2OXFJSW1USGRraWV2ZHcxVHZLM0hIZDlDUEhTSmJ1LWVROHFkMnhYcnZhSzJmaUE",
@@ -782,7 +1311,7 @@
       "sourceId": "bta",
       "category": "incidents",
       "storyId": "bnt:https://bntnews.bg/news/v-karlovo-otdavat-pochit-na-zaginalite-balgarski-voennosluzheshti-v-borbata-s-terorizma-1429303news.html",
-      "importance": 72
+      "importance": 67
     },
     {
       "id": "https://bntnews.bg/news/turciya-i-armeniya-vazobnovyavat-tovarnite-zhp-prevozi-sled-30-godini-prekasvane-1428934news.html",
@@ -794,7 +1323,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1428/7d868248d61eeac5be0827bddbc5a83e.jpeg",
       "category": "world",
       "storyId": "bnt:https://bntnews.bg/news/turciya-i-armeniya-vazobnovyavat-tovarnite-zhp-prevozi-sled-30-godini-prekasvane-1428934news.html",
-      "importance": 27
+      "importance": 22
     },
     {
       "id": "https://www.segabg.com/hot/maldivite-naburzo-otmeniha-zabranata-za-praznuvane-na-koleda",
@@ -806,7 +1335,7 @@
       "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/holiday-maldives-paradise-3220774.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/sviat/maldivite-otmeniha-zabranata-za-praznuvane-na-koleda-i-nova-godina-2475582",
-      "importance": 88
+      "importance": 82
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564296/",
@@ -818,7 +1347,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798367994.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564296/",
-      "importance": 26
+      "importance": 21
     },
     {
       "id": "https://dariknews.bg/novini/sviat/maldivite-otmeniha-zabranata-za-praznuvane-na-koleda-i-nova-godina-2475582",
@@ -830,7 +1359,7 @@
       "imageUrl": "https://m.netinfo.bg/media/images/39157/39157765/990-552-plazh-maldivi.jpg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/sviat/maldivite-otmeniha-zabranata-za-praznuvane-na-koleda-i-nova-godina-2475582",
-      "importance": 88
+      "importance": 82
     },
     {
       "id": "https://www.economic.bg/bg/a/view/strahyt-ot-sykrashtenija-kara-slujitelite-da-rabotjat-shumno",
@@ -842,7 +1371,7 @@
       "imageUrl": "https://www.economic.bg/web/files/articles/157560/narrow_image/noshtni-imejli-s-megafon.jpg",
       "category": "economy",
       "storyId": "economic:https://www.economic.bg/bg/a/view/strahyt-ot-sykrashtenija-kara-slujitelite-da-rabotjat-shumno",
-      "importance": 28
+      "importance": 24
     },
     {
       "id": "https://dariknews.bg/novini/bylgariia/pone-oshte-1000-dushi-se-ochakva-da-bydat-naznacheni-v-bylgarskata-armiia-2475581",
@@ -854,18 +1383,18 @@
       "imageUrl": "https://m.netinfo.bg/media/images/50834/50834471/990-552-armiia.jpg",
       "category": "world",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/pone-oshte-1000-dushi-se-ochakva-da-bydat-naznacheni-v-bylgarskata-armiia-2475581",
-      "importance": 63
+      "importance": 57
     },
     {
-      "id": "CBMiZEFVX3lxTFBwSDdkczc3bFFkUGIyMkppT254d1UySzlHV0ZzTUpab3hhZEcwSlZ1NVlsZzg1ME5SQzFhSmFOQkRsZ3pyQ1paazM2b1VfalRkaGE3N2NWamg4Xzd2d1RqdGR2d3M",
+      "id": "CBMivgFBVV95cUxOSzZNR0ZucGtjcmJ1YmNCY1cwaF9LV0lKX2tLM2xxZkYtSUdJQnpuYlFkX3F3NFJiUTVhckl2VGlSS3JmU29CZlZBWnpqeThKRElkZ2dnTjZkY1JLeHBUS2tqOXFva2wtdGk2UFpmeUo0M18xNHMtX3ZiaG92b2V4elhzYXVhbTlNS200d2Q5SkdzYVQwdk1fTnZheWVxUkFGNGVyeUR6MGt3bkhpbWh0d2dqeTdMb0NmQjFPaEJn",
       "title": "Желязната църква „Свети Стефан“ в Истанбул е символ на силата на българския дух, каза премиерът Румен Радев на храмовия празник",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwSDdkczc3bFFkUGIyMkppT254d1UySzlHV0ZzTUpab3hhZEcwSlZ1NVlsZzg1ME5SQzFhSmFOQkRsZ3pyQ1paazM2b1VfalRkaGE3N2NWamg4Xzd2d1RqdGR2d3M?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzZNR0ZucGtjcmJ1YmNCY1cwaF9LV0lKX2tLM2xxZkYtSUdJQnpuYlFkX3F3NFJiUTVhckl2VGlSS3JmU29CZlZBWnpqeThKRElkZ2dnTjZkY1JLeHBUS2tqOXFva2wtdGk2UFpmeUo0M18xNHMtX3ZiaG92b2V4elhzYXVhbTlNS200d2Q5SkdzYVQwdk1fTnZheWVxUkFGNGVyeUR6MGt3bkhpbWh0d2dqeTdMb0NmQjFPaEJn?oc=5",
       "pubDate": "2026-12-27T10:57:00.000Z",
       "sourceId": "bta",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
-      "importance": 93
+      "importance": 89
     },
     {
       "id": "tag:boulevardbulgaria.bg,2005:Article/50675",
@@ -877,7 +1406,7 @@
       "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxNDA2LCJwdXIiOiJibG9iX2lkIn19--ed4461b165008fec31459d59b0eca5cd835a5a73/%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%20%D0%B0%D0%BD%D1%82%D0%B5%D0%BD%D0%B8.jpg",
       "category": "science",
       "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50675",
-      "importance": 21
+      "importance": 16
     },
     {
       "id": "https://bntnews.bg/news/dobrovolci-v-ahtopol-razvyavat-beli-znamena-za-mir-v-cherno-more-1429311news.html",
@@ -889,7 +1418,7 @@
       "imageUrl": "https://news.bnt.bg/f/news/m/1429/b223270fdf015f3f1d7ae67b7908d053.jpeg",
       "category": "bulgaria",
       "storyId": "darik:https://dariknews.bg/regioni/burgas/diado-koleda-pristigna-sys-syrf-ot-cherno-more-v-ahtopol-s-podaryci-i-poslanie-za-mir-2475588",
-      "importance": 83
+      "importance": 75
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564290/",
@@ -901,7 +1430,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798367646.jpg",
       "category": "sport",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564290/",
-      "importance": 20
+      "importance": 15
     },
     {
       "id": "CBMiW0FVX3lxTFA3eXJWOWtJUmRDOEVRbktVMXYzMGFPOXVxM01XeWpSSGFWMWRlcmlJc3hkeHV1aTVpTnlRay1hSW1zTDZueldJUG91d1VpOXNKdldBTGxmSTB6Sjg",
@@ -910,9 +1439,9 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3eXJWOWtJUmRDOEVRbktVMXYzMGFPOXVxM01XeWpSSGFWMWRlcmlJc3hkeHV1aTVpTnlRay1hSW1zTDZueldJUG91d1VpOXNKdldBTGxmSTB6Sjg?oc=5",
       "pubDate": "2026-12-27T10:34:57.000Z",
       "sourceId": "bta",
-      "category": "world",
-      "storyId": "bta:CBMiW0FVX3lxTFA3eXJWOWtJUmRDOEVRbktVMXYzMGFPOXVxM01XeWpSSGFWMWRlcmlJc3hkeHV1aTVpTnlRay1hSW1zTDZueldJUG91d1VpOXNKdldBTGxmSTB6Sjg",
-      "importance": 21
+      "category": "bulgaria",
+      "storyId": "darik:https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
+      "importance": 89
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564289/",
@@ -928,7 +1457,7 @@
     },
     {
       "id": "http://nova.bg/news/view/2026/12/27/564295/",
-      "title": "Стотици мотористи се включиха в инициативата „Мото Коледа“ във Велико Търново",
+      "title": "Стотици мотористи се включиха в инициативата \"Мото Коледа\" във Велико Търново",
       "summary": "Каузата и тази година е в подкрепа на деца, нуждаещи се от скъпоструващо лечение",
       "link": "https://nova.bg/news/view/2026/12/27/564295/%D1%81%D1%82%D0%BE%D1%82%D0%B8%D1%86%D0%B8-%D0%BC%D0%BE%D1%82%D0%BE%D1%80%D0%B8%D1%81%D1%82%D0%B8-%D1%81%D0%B5-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%85%D0%B0-%D0%B2-%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D1%82%D0%B8%D0%B2%D0%B0%D1%82%D0%B0-%D0%BC%D0%BE%D1%82%D0%BE-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0-%D0%B2%D1%8A%D0%B2-%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE-%D1%82%D1%8A%D1%80%D0%BD%D0%BE%D0%B2%D0%BE/",
       "pubDate": "2026-12-27T10:33:28.000Z",
@@ -936,539 +1465,7 @@
       "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798376866.jpg",
       "category": "bulgaria",
       "storyId": "nova:http://nova.bg/news/view/2026/12/27/564295/",
-      "importance": 25
-    },
-    {
-      "id": "CBMiW0FVX3lxTE0yOGlqZ09XcC05eFhaWHBhZnhjY2l4WDNpZ3FaT1lFZHFaN2Q0V3B2TFd1VDhvc0N3aEx4UTlVbjlvdDdhSzN6UGVUY1MtTk9XMUZsWklRNGxvYTg",
-      "title": "Русе - офицерски кандидат Антон Петров - почит",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOGlqZ09XcC05eFhaWHBhZnhjY2l4WDNpZ3FaT1lFZHFaN2Q0V3B2TFd1VDhvc0N3aEx4UTlVbjlvdDdhSzN6UGVUY1MtTk9XMUZsWklRNGxvYTg?oc=5",
-      "pubDate": "2026-12-27T10:29:39.000Z",
-      "sourceId": "bta",
-      "category": "bulgaria",
-      "storyId": "bta:CBMiW0FVX3lxTE0yOGlqZ09XcC05eFhaWHBhZnhjY2l4WDNpZ3FaT1lFZHFaN2Q0V3B2TFd1VDhvc0N3aEx4UTlVbjlvdDdhSzN6UGVUY1MtTk9XMUZsWklRNGxvYTg",
       "importance": 21
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564294/",
-      "title": "23 години от атентата в Кербала: В Карлово почетоха паметта на загиналите",
-      "summary": "Това е една от най-болезнените страници в историята на Българската армия, заяви военният министър Димитър Стоянов",
-      "link": "https://nova.bg/news/view/2026/12/27/564294/23-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8-%D0%BE%D1%82-%D0%B0%D1%82%D0%B5%D0%BD%D1%82%D0%B0%D1%82%D0%B0-%D0%B2-%D0%BA%D0%B5%D1%80%D0%B1%D0%B0%D0%BB%D0%B0-%D0%B2-%D0%BA%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D0%BE-%D0%BF%D0%BE%D1%87%D0%B5%D1%82%D0%BE%D1%85%D0%B0-%D0%BF%D0%B0%D0%BC%D0%B5%D1%82%D1%82%D0%B0-%D0%BD%D0%B0-%D0%B7%D0%B0%D0%B3%D0%B8%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B5/",
-      "pubDate": "2026-12-27T10:26:20.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798367517.jpg",
-      "category": "incidents",
-      "storyId": "bnt:https://bntnews.bg/news/v-karlovo-otdavat-pochit-na-zaginalite-balgarski-voennosluzheshti-v-borbata-s-terorizma-1429303news.html",
-      "importance": 72
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564292/",
-      "title": "Загина висш командир на военното крило на \"Хизбула\"",
-      "summary": "Това е станало при израелски въздушен удар",
-      "link": "https://nova.bg/news/view/2026/12/27/564292/%D0%B7%D0%B0%D0%B3%D0%B8%D0%BD%D0%B0-%D0%B2%D0%B8%D1%81%D1%88-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B8%D1%80-%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE%D1%82%D0%BE-%D0%BA%D1%80%D0%B8%D0%BB%D0%BE-%D0%BD%D0%B0-%D1%85%D0%B8%D0%B7%D0%B1%D1%83%D0%BB%D0%B0/",
-      "pubDate": "2026-12-27T10:24:42.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798366998.jpg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/izrael-likvidira-visokopostaven-komandir-na-hizbula-2475573",
-      "importance": 83
-    },
-    {
-      "id": "CBMivwFBVV95cUxPRXBNLWZsT0dIWEUyZVRtcmpMVXQ3RHFaajdEUUlOVGlXRFViQVZUQjU1TDFzSjNjNDdiX2k2d2VDRHN2T0wwWDdhUlVYd3FIaVgxWVo5NXBUbEZmMHhnT0dIVXBVa1JJek15R1BaWUxxTlhGMDVidDJjY1AtZGxISkJBX0R5NmJ6bTlWX2tHcmdEVmRjSjUwdlE2SkpzdVlyMnhFZTBGNTg1Y1BiSl9qbVZodXZpUDB3ZkxnTjJNZw",
-      "title": "Кибератаките в Гърция продължават, последните им обекти са верига супермаркети и дигитална банка",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRXBNLWZsT0dIWEUyZVRtcmpMVXQ3RHFaajdEUUlOVGlXRFViQVZUQjU1TDFzSjNjNDdiX2k2d2VDRHN2T0wwWDdhUlVYd3FIaVgxWVo5NXBUbEZmMHhnT0dIVXBVa1JJek15R1BaWUxxTlhGMDVidDJjY1AtZGxISkJBX0R5NmJ6bTlWX2tHcmdEVmRjSjUwdlE2SkpzdVlyMnhFZTBGNTg1Y1BiSl9qbVZodXZpUDB3ZkxnTjJNZw?oc=5",
-      "pubDate": "2026-12-27T10:24:00.000Z",
-      "sourceId": "bta",
-      "category": "world",
-      "storyId": "bta:CBMivwFBVV95cUxPRXBNLWZsT0dIWEUyZVRtcmpMVXQ3RHFaajdEUUlOVGlXRFViQVZUQjU1TDFzSjNjNDdiX2k2d2VDRHN2T0wwWDdhUlVYd3FIaVgxWVo5NXBUbEZmMHhnT0dIVXBVa1JJek15R1BaWUxxTlhGMDVidDJjY1AtZGxISkJBX0R5NmJ6bTlWX2tHcmdEVmRjSjUwdlE2SkpzdVlyMnhFZTBGNTg1Y1BiSl9qbVZodXZpUDB3ZkxnTjJNZw",
-      "importance": 20
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564293/",
-      "title": "Нарастващи спекулации, че САЩ се готвят за военна операция в Куба",
-      "summary": "В момента американските военни провеждат учения в Карибския басейн",
-      "link": "https://nova.bg/news/view/2026/12/27/564293/%D0%BD%D0%B0%D1%80%D0%B0%D1%81%D1%82%D0%B2%D0%B0%D1%89%D0%B8-%D1%81%D0%BF%D0%B5%D0%BA%D1%83%D0%BB%D0%B0%D1%86%D0%B8%D0%B8-%D1%87%D0%B5-%D1%81%D0%B0%D1%89-%D1%81%D0%B5-%D0%B3%D0%BE%D1%82%D0%B2%D1%8F%D1%82-%D0%B7%D0%B0-%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2-%D0%BA%D1%83%D0%B1%D0%B0/",
-      "pubDate": "2026-12-27T10:20:41.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798367035.jpg",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/naprezhenie-mezhdu-vashington-i-havana-gotvyat-li-sasht-voenna-operaciya-sreshtu-kuba-1429330news.html",
-      "importance": 83
-    },
-    {
-      "id": "CBMiugFBVV95cUxNbWJjUVc4YklfQVJZdG1Pb0R5S19hR0FKdXpsdFpuNWZCRV9LbjgtZzJzZDFkdU9oYWc3dHJaY3VJQ0FuUERNZFJFRm83NVdWaHdPQ3NsUnN5SzlIamp6R1BYM3BMN21BcXhrRFFLczNiX2hrTFhKNWlDSVFvenJuQ3VjSlc2MVlscWp4S25rRG02dFNkT0JBM3BEeXY3VWpvUjA5VjBNMVZBVndpRFNTTUg2NWt4a0pOZ1E",
-      "title": "Търговище ще бъде домакин на националния кинофестивал „Ученически обектив“ през 2027 година",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbWJjUVc4YklfQVJZdG1Pb0R5S19hR0FKdXpsdFpuNWZCRV9LbjgtZzJzZDFkdU9oYWc3dHJaY3VJQ0FuUERNZFJFRm83NVdWaHdPQ3NsUnN5SzlIamp6R1BYM3BMN21BcXhrRFFLczNiX2hrTFhKNWlDSVFvenJuQ3VjSlc2MVlscWp4S25rRG02dFNkT0JBM3BEeXY3VWpvUjA5VjBNMVZBVndpRFNTTUg2NWt4a0pOZ1E?oc=5",
-      "pubDate": "2026-12-27T10:20:25.000Z",
-      "sourceId": "bta",
-      "category": "science",
-      "storyId": "bta:CBMiugFBVV95cUxNbWJjUVc4YklfQVJZdG1Pb0R5S19hR0FKdXpsdFpuNWZCRV9LbjgtZzJzZDFkdU9oYWc3dHJaY3VJQ0FuUERNZFJFRm83NVdWaHdPQ3NsUnN5SzlIamp6R1BYM3BMN21BcXhrRFFLczNiX2hrTFhKNWlDSVFvenJuQ3VjSlc2MVlscWp4S25rRG02dFNkT0JBM3BEeXY3VWpvUjA5VjBNMVZBVndpRFNTTUg2NWt4a0pOZ1E",
-      "importance": 16
-    },
-    {
-      "id": "https://www.segabg.com/hot/category-bulgaria/noi-suvetva-mladite-kak-da-ne-sgreshat-kato-se-osiguryavat",
-      "title": "НОИ съветва младите как да не сгрешат, като се осигуряват",
-      "summary": "",
-      "link": "https://www.segabg.com/hot/category-bulgaria/noi-suvetva-mladite-kak-da-ne-sgreshat-kato-se-osiguryavat",
-      "pubDate": "2026-12-27T10:18:33.000Z",
-      "sourceId": "sega",
-      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/924861990_122123177325502618_4639889787125966912_n.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/pyrvata-rabota-pyrvata-greshka-noi-syvetva-mladite-kak-da-ne-dopusnat-greshki-s-osiguriavaneto-2475580",
-      "importance": 58
-    },
-    {
-      "id": "https://bntnews.bg/news/entusiasti-sabirat-boklucite-izhvarleni-na-plazha-v-arkutino-1429310news.html",
-      "title": "Ентусиасти събират боклуците, изхвърлени на плажа в Аркутино",
-      "summary": "Две инициативи за почистване на Черно море се провеждат днес. „Чистата Коледа“ събра доброволци, облечени в коледни костюми, които са на плажовете на Аркутино. Екоакция има и в Ахтопол. Докато мнозин...",
-      "link": "https://bntnews.bg/news/entusiasti-sabirat-boklucite-izhvarleni-na-plazha-v-arkutino-1429310news.html",
-      "pubDate": "2026-12-27T10:18:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1429/f05076220222ce5a79d32a1e5207a719.jpeg",
-      "category": "bulgaria",
-      "storyId": "bnt:https://bntnews.bg/news/entusiasti-sabirat-boklucite-izhvarleni-na-plazha-v-arkutino-1429310news.html",
-      "importance": 26
-    },
-    {
-      "id": "https://bntnews.bg/news/kzp-s-proverki-po-praznicite-v-bansko-1429307news.html",
-      "title": "КЗП с проверки по празниците в Банско",
-      "summary": "Проверки на Комисията за защита на потребителите и в празничните дни. Местата, в които проверяват инспекторите, са и зимните ни курорти. Днес проверки има в Банско. Открити ли са нарушения там? Наруш...",
-      "link": "https://bntnews.bg/news/kzp-s-proverki-po-praznicite-v-bansko-1429307news.html",
-      "pubDate": "2026-12-27T10:15:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1429/91f23c9a24212897a34a7f4ba4d8277b.jpeg",
-      "category": "bulgaria",
-      "storyId": "bnt:https://bntnews.bg/news/kzp-s-proverki-po-praznicite-v-bansko-1429307news.html",
-      "importance": 26
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564291/",
-      "title": "„Епизод 365” в аванс: Събитията на 2026-та, които разтърсиха света и промениха живота ни",
-      "summary": "Не пропускайте тази неделя след централната емисия новини",
-      "link": "https://nova.bg/news/view/2026/12/27/564291/%D0%B5%D0%BF%D0%B8%D0%B7%D0%BE%D0%B4-365-%D0%B2-%D0%B0%D0%B2%D0%B0%D0%BD%D1%81-%D1%81%D1%8A%D0%B1%D0%B8%D1%82%D0%B8%D1%8F%D1%82%D0%B0-%D0%BD%D0%B0-2026-%D1%82%D0%B0-%D0%BA%D0%BE%D0%B8%D1%82%D0%BE-%D1%80%D0%B0%D0%B7%D1%82%D1%8A%D1%80%D1%81%D0%B8%D1%85%D0%B0-%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D1%85%D0%B0-%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%B0-%D0%BD%D0%B8/",
-      "pubDate": "2026-12-27T10:14:52.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798366356.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564291/",
-      "importance": 25
-    },
-    {
-      "id": "https://bntnews.bg/news/v-karlovo-otdavat-pochit-na-zaginalite-balgarski-voennosluzheshti-v-borbata-s-terorizma-1429303news.html",
-      "title": "В Карлово отдават почит на загиналите български военнослужещи в борбата с тероризма",
-      "summary": "В Карлово отдават почит на загиналите български военнослужещи в борбата с тероризма по света. С панихида и почетен караул пред паметника, символ на тяхната саможертва днес се отбелязват 23 години от а...",
-      "link": "https://bntnews.bg/news/v-karlovo-otdavat-pochit-na-zaginalite-balgarski-voennosluzheshti-v-borbata-s-terorizma-1429303news.html",
-      "pubDate": "2026-12-27T10:08:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1429/a90aba90d12661d3d7b45d67bb1ac4d5.jpeg",
-      "category": "incidents",
-      "storyId": "bnt:https://bntnews.bg/news/v-karlovo-otdavat-pochit-na-zaginalite-balgarski-voennosluzheshti-v-borbata-s-terorizma-1429303news.html",
-      "importance": 72
-    },
-    {
-      "id": "https://www.segabg.com/hot/category-foreign-country/manipulaciya-na-gps-premesti-samolet-varna-krim",
-      "title": "Манипулация на GPS премести самолет от Варна в Крим",
-      "summary": "",
-      "link": "https://www.segabg.com/hot/category-foreign-country/manipulaciya-na-gps-premesti-samolet-varna-krim",
-      "pubDate": "2026-12-27T09:30:45.000Z",
-      "sourceId": "sega",
-      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/gps.jpg",
-      "category": "world",
-      "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/manipulaciya-na-gps-premesti-samolet-varna-krim",
-      "importance": 23
-    },
-    {
-      "id": "CBMiV0FVX3lxTE9vMVRkMjRGNmt1STJCX0hGWFFMV0ZVTGRKOWR3dDlTQjhsYkpGaTQtQzFhQ1l6WUpLV2VqNDlqNlhMczBzWkdxNUlES3V5Wk9PUWw1X253MA",
-      "title": "South Africa England Cricket",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vMVRkMjRGNmt1STJCX0hGWFFMV0ZVTGRKOWR3dDlTQjhsYkpGaTQtQzFhQ1l6WUpLV2VqNDlqNlhMczBzWkdxNUlES3V5Wk9PUWw1X253MA?oc=5",
-      "pubDate": "2026-12-27T09:18:05.000Z",
-      "sourceId": "bta",
-      "category": "bulgaria",
-      "storyId": "bta:CBMiV0FVX3lxTE9vMVRkMjRGNmt1STJCX0hGWFFMV0ZVTGRKOWR3dDlTQjhsYkpGaTQtQzFhQ1l6WUpLV2VqNDlqNlhMczBzWkdxNUlES3V5Wk9PUWw1X253MA",
-      "importance": 19
-    },
-    {
-      "id": "tag:boulevardbulgaria.bg,2005:Article/50674",
-      "title": "Дуа Липа, Charli xcx и защо всички искат сватба в Сицилия",
-      "summary": "",
-      "link": "https://boulevardbulgaria.bg/articles/dua-lipa-charli-xcx-i-zashto-vsichki-iskat-svatba-v-sitsiliya-kato-v-krastnikat",
-      "pubDate": "2026-12-27T09:13:10.000Z",
-      "sourceId": "boulevard",
-      "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMzkyLCJwdXIiOiJibG9iX2lkIn19--f464f4a4c0aa942ed2fe510289b6b7ba3f640310/sicily%20wedding.jpg",
-      "category": "bulgaria",
-      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50674",
-      "importance": 23
-    },
-    {
-      "id": "https://dariknews.bg/novini/bylgariia/pyrvata-rabota-pyrvata-greshka-noi-syvetva-mladite-kak-da-ne-dopusnat-greshki-s-osiguriavaneto-2475580",
-      "title": "Първата работа, първата грешка: НОИ съветва младите как да не допуснат грешки с осигуряването",
-      "summary": "Националният осигурителен институт (НОИ) разширява присъствието си в социалните мрежи, за да обясни на младите хора как да не допускат грешки с осигуряването и как да защитят трудовите си права. През ноември институтът стартира кампанията „Влез в играта! Осигури бъдещето си!“, насочена към учени",
-      "link": "https://dariknews.bg/novini/bylgariia/pyrvata-rabota-pyrvata-greshka-noi-syvetva-mladite-kak-da-ne-dopusnat-greshki-s-osiguriavaneto-2475580",
-      "pubDate": "2026-12-27T09:13:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51127/51127100/990-552-ofis-rabota-sluzhiteli.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/pyrvata-rabota-pyrvata-greshka-noi-syvetva-mladite-kak-da-ne-dopusnat-greshki-s-osiguriavaneto-2475580",
-      "importance": 58
-    },
-    {
-      "id": "CBMigwFBVV95cUxNNk9zZ0hHNm9CaXY3T3BRejRic3RSR1N5N3RJSHR0NW9oaTNoNnlTSnN5VHR0Rk5HWjZ3am9QMTI5VFE4ZUhTXzU1YUxsMTF1MHhSaVBUOGI1Vk1KVFRfVkxYQTIyZWVKUllHeDM1WEZhVkRWSmpnUGUyRFRvcGRxbE55RQ",
-      "title": "Андерлехт поиска Сержиньо от Левски",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNk9zZ0hHNm9CaXY3T3BRejRic3RSR1N5N3RJSHR0NW9oaTNoNnlTSnN5VHR0Rk5HWjZ3am9QMTI5VFE4ZUhTXzU1YUxsMTF1MHhSaVBUOGI1Vk1KVFRfVkxYQTIyZWVKUllHeDM1WEZhVkRWSmpnUGUyRFRvcGRxbE55RQ?oc=5",
-      "pubDate": "2026-12-27T09:08:55.000Z",
-      "sourceId": "bta",
-      "category": "sport",
-      "storyId": "bta:CBMigwFBVV95cUxNNk9zZ0hHNm9CaXY3T3BRejRic3RSR1N5N3RJSHR0NW9oaTNoNnlTSnN5VHR0Rk5HWjZ3am9QMTI5VFE4ZUhTXzU1YUxsMTF1MHhSaVBUOGI1Vk1KVFRfVkxYQTIyZWVKUllHeDM1WEZhVkRWSmpnUGUyRFRvcGRxbE55RQ",
-      "importance": 14
-    },
-    {
-      "id": "https://bntnews.bg/news/gruzinskoto-vino-poskapva-na-fona-na-spad-v-svetovnoto-potreblenie-1428932news.html",
-      "title": "Грузинското вино поскъпва на фона на спад в световното потребление",
-      "summary": "През цялата 2026 г. Националната агенция по виното на Грузия се съсредоточи върху повишаването на качеството, борбата с фалшифицирането, засилването на международното популяризиране и диверсифициранет...",
-      "link": "https://bntnews.bg/news/gruzinskoto-vino-poskapva-na-fona-na-spad-v-svetovnoto-potreblenie-1428932news.html",
-      "pubDate": "2026-12-27T09:07:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1428/e95d2f26dac5926371752665b39228d6.jpeg",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/gruzinskoto-vino-poskapva-na-fona-na-spad-v-svetovnoto-potreblenie-1428932news.html",
-      "importance": 24
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564288/",
-      "title": "Магична разходка в Полша (ВИДЕО)",
-      "summary": "Разказва „Дойче Веле”",
-      "link": "https://nova.bg/news/view/2026/12/27/564288/%D0%BC%D0%B0%D0%B3%D0%B8%D1%87%D0%BD%D0%B0-%D1%80%D0%B0%D0%B7%D1%85%D0%BE%D0%B4%D0%BA%D0%B0-%D0%B2-%D0%BF%D0%BE%D0%BB%D1%88%D0%B0-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE/",
-      "pubDate": "2026-12-27T09:01:32.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798364493.jpg",
-      "category": "world",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564288/",
-      "importance": 23
-    },
-    {
-      "id": "https://www.economic.bg/bg/a/view/shte-stigne-li-el-ninio-do-cenite-v-magazina",
-      "title": "Ще стигне ли Ел Ниньо до цените в магазина?",
-      "summary": "Ел Ниньо е затопляне на повърхностните води в централната и източната част на Тихия океан. То отслабва пасатите и мести дъждовете – едни райони остават без вода, други получават повече от нужното. Сегашният епизод е най-силният от началото на съвременните наблюдения през 1950 г. – това съобщава Световната метеорологична организация. Пикът му се очаква между декември и януари, а условията почти сигурно ще се запазят поне до март. Ударът върху реколтите е неравномерен Ел Ниньо не е обща спирачка за световното земеделие. В един и същ епизод Южна Африка и Австралия могат да загубят реколта, докато другаде добивите остават близо до нормата. Това личи от последните три силни епизода – 2009/10, 2015/16 и 2023/24 г. Мрежата за ранно предупреждение за глад (FEWS NET) сравнява реалното...",
-      "link": "https://www.economic.bg/bg/a/view/shte-stigne-li-el-ninio-do-cenite-v-magazina",
-      "pubDate": "2026-12-27T09:00:28.000Z",
-      "sourceId": "economic",
-      "imageUrl": "https://www.economic.bg/web/files/articles/157544/narrow_image/nino-text-made-dry-cracked-depositphotos-679715200-l.jpg",
-      "category": "economy",
-      "storyId": "economic:https://www.economic.bg/bg/a/view/shte-stigne-li-el-ninio-do-cenite-v-magazina",
-      "importance": 26
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564287/",
-      "title": "„На чисто”: Коледна инициатива за мир и почистване на морето",
-      "summary": "Тя събра хора от цялата страна на днес на плажа в Ахтопол",
-      "link": "https://nova.bg/news/view/2026/12/27/564287/%D0%BD%D0%B0-%D1%87%D0%B8%D1%81%D1%82%D0%BE-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%BD%D0%B0-%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D1%82%D0%B8%D0%B2%D0%B0-%D0%B7%D0%B0-%D0%BC%D0%B8%D1%80-%D0%B8-%D0%BF%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BC%D0%BE%D1%80%D0%B5%D1%82%D0%BE/",
-      "pubDate": "2026-12-27T08:57:01.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798362199.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/regioni/burgas/diado-koleda-pristigna-sys-syrf-ot-cherno-more-v-ahtopol-s-podaryci-i-poslanie-za-mir-2475588",
-      "importance": 83
-    },
-    {
-      "id": "https://dariknews.bg/novini/mitnichari-zadyrzhaha-blizo-12-tona-nedeklarirani-aziatski-hrani-na-kalotina-2475579",
-      "title": "Митничари задържаха близо 12 тона недекларирани азиатски храни на „Калотина“",
-      "summary": "Близо 12 000 кг недекларирани хранителни продукти задържаха митнически служители при проверка на товарен автомобил, влизащ в страната през митническия пункт „Калотина“, съобщиха от Агенция „Митници“. Камионът с чужда регистрация е пътувал от Германия за Гърция",
-      "link": "https://dariknews.bg/novini/mitnichari-zadyrzhaha-blizo-12-tona-nedeklarirani-aziatski-hrani-na-kalotina-2475579",
-      "pubDate": "2026-12-27T08:56:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51433/51433543/990-552-kalotina.jpg",
-      "category": "incidents",
-      "storyId": "darik:https://dariknews.bg/novini/mitnichari-zadyrzhaha-blizo-12-tona-nedeklarirani-aziatski-hrani-na-kalotina-2475579",
-      "importance": 54
-    },
-    {
-      "id": "CBMiwgFBVV95cUxQaHg0a2VqRGhOQ0RGaFpVV3JIY1BvdVpVODR5alFheTgtNGVpNVB3aDZvQ01LbktHekN0czhnR2VWamcwaTBQNXNBSmFBZGxZb3ZGV3pGRWROR19FaFhPZnpHQkhTMjJfcC12Vk1TS0VMcDNHeDFITkM0T1FWT2ZMa0Y5aEZQSDc5TXcxVzJKNkRVNk9SQjlZYWVBYk1UaFlyWUNRX0hNQkI3YzA5LTJFVDgyOUV6d01UbWRiM0hTOEpDQQ",
-      "title": "Контрабанда на близо 12 т азиатски пакетирани храни предотвратиха митнически служители на пункт \"Калотина\"",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaHg0a2VqRGhOQ0RGaFpVV3JIY1BvdVpVODR5alFheTgtNGVpNVB3aDZvQ01LbktHekN0czhnR2VWamcwaTBQNXNBSmFBZGxZb3ZGV3pGRWROR19FaFhPZnpHQkhTMjJfcC12Vk1TS0VMcDNHeDFITkM0T1FWT2ZMa0Y5aEZQSDc5TXcxVzJKNkRVNk9SQjlZYWVBYk1UaFlyWUNRX0hNQkI3YzA5LTJFVDgyOUV6d01UbWRiM0hTOEpDQQ?oc=5",
-      "pubDate": "2026-12-27T08:52:23.000Z",
-      "sourceId": "bta",
-      "category": "incidents",
-      "storyId": "darik:https://dariknews.bg/novini/mitnichari-zadyrzhaha-blizo-12-tona-nedeklarirani-aziatski-hrani-na-kalotina-2475579",
-      "importance": 54
-    },
-    {
-      "id": "https://bntnews.bg/news/premierat-rumen-radev-pozdravi-balgarskata-obshtnost-ot-carkvata-sveti-stefan-v-istanbul-1429298news.html",
-      "title": "Премиерът Румен Радев поздрави българската общност от църквата „Свети Стефан“ в Истанбул",
-      "summary": "Желязната църква „Свети Стефан“ в Истанбул е символ на българската вяра, на националното самоопределение и на стремежа към духовна независимост. Тя е свидетелство за силата на българския дух и за воля...",
-      "link": "https://bntnews.bg/news/premierat-rumen-radev-pozdravi-balgarskata-obshtnost-ot-carkvata-sveti-stefan-v-istanbul-1429298news.html",
-      "pubDate": "2026-12-27T08:45:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1429/38bb45adb8fd44a0157ecc55a0687de9.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
-      "importance": 93
-    },
-    {
-      "id": "https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
-      "title": "Радев от Желязната църква в Истанбул: Народ без храм и молитва на майчин език не може да просъществува",
-      "summary": "Желязната църква „Свети Стефан“ в Истанбул е символ на българската вяра, на националното самоопределение и на стремежа към духовна независимост. Това заяви министър-председателят Румен Радев, който участва днес в честванията по повод храмовия празник на българската църква. „Това място",
-      "link": "https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
-      "pubDate": "2026-12-27T08:44:00.000Z",
-      "sourceId": "darik",
-      "imageUrl": "https://m.netinfo.bg/media/images/51419/51419139/990-552-rumen-radev.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
-      "importance": 93
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564286/",
-      "title": "„Коледа на колела”: Любо и Мариана изминаха хиляди километри в търсене на коледния дух из Европа",
-      "summary": "Четири държави, седем коледни базара, 20 дни и 3 000 евро бюджет",
-      "link": "https://nova.bg/news/view/2026/12/27/564286/%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B5%D0%BB%D0%B0-%D0%BB%D1%8E%D0%B1%D0%BE-%D0%B8-%D0%BC%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D0%B0-%D0%B8%D0%B7%D0%BC%D0%B8%D0%BD%D0%B0%D1%85%D0%B0-%D1%85%D0%B8%D0%BB%D1%8F%D0%B4%D0%B8-%D0%BA%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8-%D0%B2-%D1%82%D1%8A%D1%80%D1%81%D0%B5%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D1%8F-%D0%B4%D1%83%D1%85-%D0%B8%D0%B7-%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B0/",
-      "pubDate": "2026-12-27T08:43:04.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798361596.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564286/",
-      "importance": 23
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564285/",
-      "title": "Филип Буков и неговата баба Жана – за семейството и традициите",
-      "summary": "Двамата споделиха пред зрителите как прекарват Коледа и разкриха непознати досега моменти от живота на актьора",
-      "link": "https://nova.bg/news/view/2026/12/27/564285/%D1%84%D0%B8%D0%BB%D0%B8%D0%BF-%D0%B1%D1%83%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%BD%D0%B5%D0%B3%D0%BE%D0%B2%D0%B0%D1%82%D0%B0-%D0%B1%D0%B0%D0%B1%D0%B0-%D0%B6%D0%B0%D0%BD%D0%B0-%D0%B7%D0%B0-%D1%81%D0%B5%D0%BC%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE-%D0%B8-%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%B8%D1%82%D0%B5/",
-      "pubDate": "2026-12-27T08:31:56.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798360680.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564285/",
-      "importance": 23
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564164/",
-      "title": "Зов за помощ: 40-годишна жена от Кочериново се бори със злокачествен меланом",
-      "summary": "Тя има 15-годишен син, който е до нея и се моли тя отново да се събуди",
-      "link": "https://nova.bg/news/view/2026/12/27/564164/%D0%B7%D0%BE%D0%B2-%D0%B7%D0%B0-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89-40-%D0%B3%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%B0-%D0%B6%D0%B5%D0%BD%D0%B0-%D0%BE%D1%82-%D0%BA%D0%BE%D1%87%D0%B5%D1%80%D0%B8%D0%BD%D0%BE%D0%B2%D0%BE-%D1%81%D0%B5-%D0%B1%D0%BE%D1%80%D0%B8-%D1%81%D1%8A%D1%81-%D0%B7%D0%BB%D0%BE%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD-%D0%BC%D0%B5%D0%BB%D0%B0%D0%BD%D0%BE%D0%BC/",
-      "pubDate": "2026-12-27T08:16:01.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798359300.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564164/",
-      "importance": 23
-    },
-    {
-      "id": "CBMingFBVV95cUxOakFiakI2QlVTTXBXd3c0cmpWNjZELVpvbTNYVFpCY1dBZVB6UVpIOUpqOVJ0blZtSGdURVVBZGUtS0ctcTdELVVKR0pGeWlaSlNXWS1rcmU1dXNZWU5IaEU5aVJ3ZVRDUUc1cEU1Qi1OSmQwV3N0RndPRjVCT0NhajhRQTNieHpkSHB1ZVF5eDBHMXNHbWtzUEdvWlo2dw",
-      "title": "Тиерно Бари: „Феновете обичат Евертън повече от себе си“",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOakFiakI2QlVTTXBXd3c0cmpWNjZELVpvbTNYVFpCY1dBZVB6UVpIOUpqOVJ0blZtSGdURVVBZGUtS0ctcTdELVVKR0pGeWlaSlNXWS1rcmU1dXNZWU5IaEU5aVJ3ZVRDUUc1cEU1Qi1OSmQwV3N0RndPRjVCT0NhajhRQTNieHpkSHB1ZVF5eDBHMXNHbWtzUEdvWlo2dw?oc=5",
-      "pubDate": "2026-12-27T08:13:53.000Z",
-      "sourceId": "bta",
-      "category": "bulgaria",
-      "storyId": "bta:CBMingFBVV95cUxOakFiakI2QlVTTXBXd3c0cmpWNjZELVpvbTNYVFpCY1dBZVB6UVpIOUpqOVJ0blZtSGdURVVBZGUtS0ctcTdELVVKR0pGeWlaSlNXWS1rcmU1dXNZWU5IaEU5aVJ3ZVRDUUc1cEU1Qi1OSmQwV3N0RndPRjVCT0NhajhRQTNieHpkSHB1ZVF5eDBHMXNHbWtzUEdvWlo2dw",
-      "importance": 18
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564284/",
-      "title": "Мими Иванова: Не се чувствам на 80 и имам сили за още много неща",
-      "summary": "Изпълнителката признава, че понякога изпитва несигурност въпреки постигнатото през дългата си кариера",
-      "link": "https://nova.bg/news/view/2026/12/27/564284/%D0%BC%D0%B8%D0%BC%D0%B8-%D0%B8%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0-%D0%BD%D0%B5-%D1%81%D0%B5-%D1%87%D1%83%D0%B2%D1%81%D1%82%D0%B2%D0%B0%D0%BC-%D0%BD%D0%B0-80-%D0%B8-%D0%B8%D0%BC%D0%B0%D0%BC-%D1%81%D0%B8%D0%BB%D0%B8-%D0%B7%D0%B0-%D0%BE%D1%89%D0%B5-%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BD%D0%B5%D1%89%D0%B0/",
-      "pubDate": "2026-12-27T08:07:24.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798358810.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564284/",
-      "importance": 23
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564279/",
-      "title": "Глория: Музиката ме спасява и ми помага да виждам живота по различен начин",
-      "summary": "Попфолк звездата за ценностите, които стоят зад творчеството ѝ, и за посланията, които иска да отправя към публиката",
-      "link": "https://nova.bg/news/view/2026/12/27/564279/%D0%B3%D0%BB%D0%BE%D1%80%D0%B8%D1%8F-%D0%BC%D1%83%D0%B7%D0%B8%D0%BA%D0%B0%D1%82%D0%B0-%D0%BC%D0%B5-%D1%81%D0%BF%D0%B0%D1%81%D1%8F%D0%B2%D0%B0-%D0%B8-%D0%BC%D0%B8-%D0%BF%D0%BE%D0%BC%D0%B0%D0%B3%D0%B0-%D0%B4%D0%B0-%D0%B2%D0%B8%D0%B6%D0%B4%D0%B0%D0%BC-%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%B0-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%B5%D0%BD-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD/",
-      "pubDate": "2026-12-27T07:59:52.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798358377.jpg",
-      "category": "culture",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564279/",
-      "importance": 17
-    },
-    {
-      "id": "https://www.segabg.com/hot/category-bulgaria/demerdzhiev-naznachih-mnogo-policai-turski-proizhod-dori-direktori",
-      "title": "Демерджиев: Назначих много полицаи с турски произход, дори директори",
-      "summary": "",
-      "link": "https://www.segabg.com/hot/category-bulgaria/demerdzhiev-naznachih-mnogo-policai-turski-proizhod-dori-direktori",
-      "pubDate": "2026-12-27T07:57:15.000Z",
-      "sourceId": "sega",
-      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/viber_image_2026-12-27_09-40-33-938.jpg",
-      "category": "incidents",
-      "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/demerdzhiev-naznachih-mnogo-policai-turski-proizhod-dori-direktori",
-      "importance": 19
-    },
-    {
-      "id": "https://bntnews.bg/news/amerikanski-voenen-korab-e-zabelyazan-krai-kuba-na-fona-na-narastvashtoto-naprezhenie-mezhdu-vashington-i-havana-1429297news.html",
-      "title": "Американски военен кораб е забелязан край Куба на фона на нарастващото напрежение между Вашингтон и Хавана",
-      "summary": "Американски военен кораб беше забелязан край бреговете на Куба на фона на нарастващи опасения от евентуален военен удар от страна на Съединените щати. Видеоклип, споделен в социалните мрежи, показва в...",
-      "link": "https://bntnews.bg/news/amerikanski-voenen-korab-e-zabelyazan-krai-kuba-na-fona-na-narastvashtoto-naprezhenie-mezhdu-vashington-i-havana-1429297news.html",
-      "pubDate": "2026-12-27T07:53:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1429/dfe6ef5e3b7a0084f5ef8132782a16c6.jpeg",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/amerikanski-voenen-korab-e-zabelyazan-krai-kuba-na-fona-na-narastvashtoto-naprezhenie-mezhdu-vashington-i-havana-1429297news.html",
-      "importance": 23
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564283/",
-      "title": "Премиерът и министърът на културата посетиха българската църква „Свети Стефан” в Истанбул",
-      "summary": "Негово Високопреосвещенство Русенският митрополит Наум отслужва литургията в храма",
-      "link": "https://nova.bg/news/view/2026/12/27/564283/%D0%BF%D1%80%D0%B5%D0%BC%D0%B8%D0%B5%D1%80%D1%8A%D1%82-%D0%B8-%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%8A%D1%80%D1%8A%D1%82-%D0%BD%D0%B0-%D0%BA%D1%83%D0%BB%D1%82%D1%83%D1%80%D0%B0%D1%82%D0%B0-%D0%BF%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D1%85%D0%B0-%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%82%D0%B0-%D1%86%D1%8A%D1%80%D0%BA%D0%B2%D0%B0-%D1%81%D0%B2%D0%B5%D1%82%D0%B8-%D1%81%D1%82%D0%B5%D1%84%D0%B0%D0%BD-%D0%B2-%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B1%D1%83%D0%BB/",
-      "pubDate": "2026-12-27T07:53:00.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798358155.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
-      "importance": 93
-    },
-    {
-      "id": "tag:boulevardbulgaria.bg,2005:Article/50673",
-      "title": "Девет жертви преди концерт на Tiakola: Кой е френският рапър от трагедията в Камерун",
-      "summary": "",
-      "link": "https://boulevardbulgaria.bg/articles/devet-zhertvi-predi-kontsert-na-tiakola-koy-e-frenskiyat-rapar-ot-tragediyata-v-kamerun",
-      "pubDate": "2026-12-27T07:47:36.000Z",
-      "sourceId": "boulevard",
-      "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMzc0LCJwdXIiOiJibG9iX2lkIn19--5931494af7dd464ceeeda56408e74a234931845a/tiakola.jpg",
-      "category": "culture",
-      "storyId": "boulevard:tag:boulevardbulgaria.bg,2005:Article/50673",
-      "importance": 16
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564282/",
-      "title": "Грип, COVID и няколко други респираторни вируси има в момента в страната",
-      "summary": "Кога ще е пикът",
-      "link": "https://nova.bg/news/view/2026/12/27/564282/%D0%B3%D1%80%D0%B8%D0%BF-covid-%D0%B8-%D0%BD%D1%8F%D0%BA%D0%BE%D0%BB%D0%BA%D0%BE-%D0%B4%D1%80%D1%83%D0%B3%D0%B8-%D1%80%D0%B5%D1%81%D0%BF%D0%B8%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B8-%D0%B2%D0%B8%D1%80%D1%83%D1%81%D0%B8-%D0%B8%D0%BC%D0%B0-%D0%B2-%D0%BC%D0%BE%D0%BC%D0%B5%D0%BD%D1%82%D0%B0-%D0%B2-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B0%D1%82%D0%B0/",
-      "pubDate": "2026-12-27T07:46:47.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798355640.jpg",
-      "category": "science",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564282/",
-      "importance": 18
-    },
-    {
-      "id": "CBMimwFBVV95cUxNemtOME15OG9MMGNnSFpEcWFLeWI5Q1czczFDaHZHVHFqcnRmX2ROZlRWSEZMUXdnMGN3MnFHeTVOb0RkMjBEUTJkaEhmMUhpNWlpZHppV1I2M0pOWldrRWU5eTFzUTZrSHFOc2RKbnh5Tm5iRjNNbFZoaW44VWVJaU9oSUZPYWNEajhsRlpnZnZ1d2tHZ1FieDJncw",
-      "title": "Бивш треньор на ЦСКА ще работи в елита на Гърция",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemtOME15OG9MMGNnSFpEcWFLeWI5Q1czczFDaHZHVHFqcnRmX2ROZlRWSEZMUXdnMGN3MnFHeTVOb0RkMjBEUTJkaEhmMUhpNWlpZHppV1I2M0pOWldrRWU5eTFzUTZrSHFOc2RKbnh5Tm5iRjNNbFZoaW44VWVJaU9oSUZPYWNEajhsRlpnZnZ1d2tHZ1FieDJncw?oc=5",
-      "pubDate": "2026-12-27T07:41:51.000Z",
-      "sourceId": "bta",
-      "category": "sport",
-      "storyId": "bta:CBMimwFBVV95cUxNemtOME15OG9MMGNnSFpEcWFLeWI5Q1czczFDaHZHVHFqcnRmX2ROZlRWSEZMUXdnMGN3MnFHeTVOb0RkMjBEUTJkaEhmMUhpNWlpZHppV1I2M0pOWldrRWU5eTFzUTZrSHFOc2RKbnh5Tm5iRjNNbFZoaW44VWVJaU9oSUZPYWNEajhsRlpnZnZ1d2tHZ1FieDJncw",
-      "importance": 13
-    },
-    {
-      "id": "https://www.segabg.com/hot/category-foreign-country/izrael-desetki-policai-sa-raneni-protivnici-na-ayzenkot",
-      "title": "В Израел десетки полицаи са ранени от противници на Айзенкот",
-      "summary": "",
-      "link": "https://www.segabg.com/hot/category-foreign-country/izrael-desetki-policai-sa-raneni-protivnici-na-ayzenkot",
-      "pubDate": "2026-12-27T07:32:03.000Z",
-      "sourceId": "sega",
-      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2026/12/izrael.jpeg",
-      "category": "world",
-      "storyId": "sega:https://www.segabg.com/hot/category-foreign-country/izrael-desetki-policai-sa-raneni-protivnici-na-ayzenkot",
-      "importance": 21
-    },
-    {
-      "id": "tag:boulevardbulgaria.bg,2005:Article/50672",
-      "title": "Израел уби военния ръководител на \"Хизбула\", докато Нетаняху провокира бунт срещу новата власт",
-      "summary": "",
-      "link": "https://boulevardbulgaria.bg/articles/izrael-ubi-voenniya-rakovoditel-na-hizbula-dokato-netanyahu-vodi-protesti-sreshtu-novata-vlast",
-      "pubDate": "2026-12-27T07:27:01.000Z",
-      "sourceId": "boulevard",
-      "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMzY3LCJwdXIiOiJibG9iX2lkIn19--b25fa7234b5b004dc47fd03e4e1dd083ac665322/%D0%B8%D0%B7%D1%80%D0%B0%D0%B5%D0%BB%20%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D0%B8%D1%82.jpg",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/izrael-ubi-vissh-voenen-na-hizbula-1429292news.html",
-      "importance": 54
-    },
-    {
-      "id": "http://nova.bg/news/view/2026/12/27/564278/",
-      "title": "Васил Найденов: Нямаме право да хвърляме живота си на вятъра",
-      "summary": "Вярвам в доброто и вярвам, че във всеки един от нас съществува това добро, казва певецът",
-      "link": "https://nova.bg/news/view/2026/12/27/564278/%D0%B2%D0%B0%D1%81%D0%B8%D0%BB-%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D0%BD%D0%BE%D0%B2-%D0%BD%D1%8F%D0%BC%D0%B0%D0%BC%D0%B5-%D0%BF%D1%80%D0%B0%D0%B2%D0%BE-%D0%B4%D0%B0-%D1%85%D0%B2%D1%8A%D1%80%D0%BB%D1%8F%D0%BC%D0%B5-%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%B0-%D1%81%D0%B8-%D0%BD%D0%B0-%D0%B2%D1%8F%D1%82%D1%8A%D1%80%D0%B0/",
-      "pubDate": "2026-12-27T07:25:05.000Z",
-      "sourceId": "nova",
-      "imageUrl": "https://nstatic.nova.bg/public/pics/nova/article/396x223_1798356414.jpg",
-      "category": "bulgaria",
-      "storyId": "nova:http://nova.bg/news/view/2026/12/27/564278/",
-      "importance": 22
-    },
-    {
-      "id": "https://bntnews.bg/news/sarbiya-izbira-nov-prezident-dnes-1429293news.html",
-      "title": "Сърбия избира нов президент днес",
-      "summary": "Точно в 7.00 часа местно време започна гласуването за президент в Сърбия. Трима са кандидатите, сред които сърбите ще изберат кой ще замени на поста Александър Вучич. Това са проф. Радомир Саичич, из...",
-      "link": "https://bntnews.bg/news/sarbiya-izbira-nov-prezident-dnes-1429293news.html",
-      "pubDate": "2026-12-27T07:25:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1429/3b17afced964a5f1ba605ca616892cb8.jpeg",
-      "category": "world",
-      "storyId": "darik:https://dariknews.bg/novini/sviat/v-syrbiia-se-provezhdat-predsrochni-prezidentski-izbori-2475574",
-      "importance": 97
-    },
-    {
-      "id": "https://bntnews.bg/news/izrael-ubi-vissh-voenen-na-hizbula-1429292news.html",
-      "title": "Израел уби висш военен на „Хизбула“",
-      "summary": "Голям протест срещу новото правителство в Тел Авив",
-      "link": "https://bntnews.bg/news/izrael-ubi-vissh-voenen-na-hizbula-1429292news.html",
-      "pubDate": "2026-12-27T07:15:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1429/6806b9778284b2d47d130eddbbb3c754.jpg",
-      "category": "world",
-      "storyId": "bnt:https://bntnews.bg/news/izrael-ubi-vissh-voenen-na-hizbula-1429292news.html",
-      "importance": 54
-    },
-    {
-      "id": "tag:boulevardbulgaria.bg,2005:Article/50671",
-      "title": "Румен Радев е на посещение в Истанбул (обновена)",
-      "summary": "",
-      "link": "https://boulevardbulgaria.bg/articles/rumen-radev-e-na-poseshtenie-v-istanbul",
-      "pubDate": "2026-12-27T07:14:08.000Z",
-      "sourceId": "boulevard",
-      "imageUrl": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxNTAxLCJwdXIiOiJibG9iX2lkIn19--502d8ff897fa999a5d948676b8df61abd9ef76cd/2.jpg",
-      "category": "bulgaria",
-      "storyId": "darik:https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
-      "importance": 93
-    },
-    {
-      "id": "https://www.segabg.com/hot/category-bulgaria/2026-e-nay-hladnata-i-duzhdovna-za-poslednite-5-godini",
-      "title": "2026-а е най-хладната и дъждовна за последните 5 години",
-      "summary": "",
-      "link": "https://www.segabg.com/hot/category-bulgaria/2026-e-nay-hladnata-i-duzhdovna-za-poslednite-5-godini",
-      "pubDate": "2026-12-27T07:10:25.000Z",
-      "sourceId": "sega",
-      "imageUrl": "https://www.segabg.com/sites/default/files/_sega//styles/focal_medium/public/2019/07/img_1187.jpg",
-      "category": "bulgaria",
-      "storyId": "sega:https://www.segabg.com/hot/category-bulgaria/2026-e-nay-hladnata-i-duzhdovna-za-poslednite-5-godini",
-      "importance": 21
-    },
-    {
-      "id": "https://bntnews.bg/news/dvizhenieto-v-zonata-na-svlachishteto-po-patya-shiroka-laka-stoikite-ostava-ogranicheno-v-ednata-lenta-1429291news.html",
-      "title": "Движението в зоната на свлачището по пътя Широка лъка - Стойките остава ограничено в едната лента",
-      "summary": "Движението в зоната на свлачището по пътя Широка лъка – Стойките е ограничено в едната лента, съобщиха от Областното пътно управление в Смолян. Засегнатият от свлачището пътен участък е напълно разчис...",
-      "link": "https://bntnews.bg/news/dvizhenieto-v-zonata-na-svlachishteto-po-patya-shiroka-laka-stoikite-ostava-ogranicheno-v-ednata-lenta-1429291news.html",
-      "pubDate": "2026-12-27T07:05:00.000Z",
-      "sourceId": "bnt",
-      "imageUrl": "https://news.bnt.bg/f/news/m/1429/9a1ea5c666bf38e0b8be94ba050351d2.jpg",
-      "category": "bulgaria",
-      "storyId": "bnt:https://bntnews.bg/news/dvizhenieto-v-zonata-na-svlachishteto-po-patya-shiroka-laka-stoikite-ostava-ogranicheno-v-ednata-lenta-1429291news.html",
-      "importance": 22
-    },
-    {
-      "id": "https://www.economic.bg/bg/a/view/dve-bylgarii-v-edna-klasacija",
-      "title": "Две Българии в една класация",
-      "summary": "Хората и фирмите напредват. Държавата стои на място. Едната България забогатява бързо. Между 2015 и 2026 г. резултатът на страната в индекса „Богатството на народите“ се повишава от 454 на 546 точки – сред най-големите подобрения в класацията. И въпреки това България остава последна сред 24-те държави от ЕС в индекса. Причината за това разминаване е в самата структура на напредъка – частната икономика расте, но качеството на публичните услуги остава ниско. Международните класации за 2026 г. показват колко различни са темповете, с които се развиват икономиката и институциите. Първата България: с малко постига повече Българите оценяват живота си все по-високо: от 4,2 на 5,7 по десетобалната скала на Световния доклад за щастието за десет издания. В ЕС още сме в дъното, но посоката е...",
-      "link": "https://www.economic.bg/bg/a/view/dve-bylgarii-v-edna-klasacija",
-      "pubDate": "2026-12-27T07:01:34.000Z",
-      "sourceId": "economic",
-      "imageUrl": "https://www.economic.bg/web/files/articles/157553/narrow_image/frankfurt-germany-may-2017-the-depositphotos-156068626-l.jpg",
-      "category": "economy",
-      "storyId": "economic:https://www.economic.bg/bg/a/view/dve-bylgarii-v-edna-klasacija",
-      "importance": 24
     }
   ]
 }
